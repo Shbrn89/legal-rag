@@ -1,0 +1,10 @@
+numpy
+pypdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+anthropic
+python-dotenv
+fastapi
+uvicorn
+gradio
