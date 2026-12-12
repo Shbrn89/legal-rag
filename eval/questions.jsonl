@@ -1,0 +1,35 @@
+{"question": "Berapa lama paling lambat saya bisa mengadu setelah menerima layanan?", "gold_pasal": ["UU 25/2009:42"], "answerable": true}
+{"question": "Dalam berapa hari instansi harus menanggapi pengaduan?", "gold_pasal": ["UU 25/2009:44"], "answerable": true}
+{"question": "Berapa lama instansi harus memutuskan hasil pemeriksaan pengaduan?", "gold_pasal": ["UU 25/2009:50"], "answerable": true}
+{"question": "Apakah warga bisa menggugat ke PTUN?", "gold_pasal": ["UU 25/2009:51"], "answerable": true}
+{"question": "Apa yang dimaksud maklumat pelayanan?", "gold_pasal": ["UU 25/2009:1"], "answerable": true}
+{"question": "Apa saja komponen yang harus ada dalam standar pelayanan?", "gold_pasal": ["UU 25/2009:21"], "answerable": true}
+{"question": "Apakah maklumat pelayanan harus diumumkan ke publik?", "gold_pasal": ["UU 25/2009:22"], "answerable": true}
+{"question": "Berapa lama batas kerja sama tertentu dengan pihak lain?", "gold_pasal": ["UU 25/2009:13"], "answerable": true}
+{"question": "Berapa hari sebelum perbaikan fasilitas, instansi harus mengumumkannya?", "gold_pasal": ["UU 25/2009:28"], "answerable": true}
+{"question": "Kalau berkas pengaduan saya kurang lengkap, berapa lama waktu melengkapinya?", "gold_pasal": ["UU 25/2009:44"], "answerable": true}
+{"question": "Apa yang terjadi kalau berkas pengaduan tidak dilengkapi tepat waktu?", "gold_pasal": ["UU 25/2009:44"], "answerable": true}
+{"question": "Apa saja yang harus ditulis dalam surat pengaduan?", "gold_pasal": ["UU 25/2009:42"], "answerable": true}
+{"question": "Bolehkah identitas pengadu dirahasiakan?", "gold_pasal": ["UU 25/2009:42"], "answerable": true}
+{"question": "Apa saja hak masyarakat dalam pelayanan publik?", "gold_pasal": ["UU 25/2009:18"], "answerable": true}
+{"question": "Apa saja larangan bagi pelaksana pelayanan publik?", "gold_pasal": ["UU 25/2009:17"], "answerable": true}
+{"question": "Pihak swasta yang diberi sebagian tugas pelayanan harus berbentuk apa?", "gold_pasal": ["UU 25/2009:13"], "answerable": true}
+{"question": "Apakah anggaran pelayanan publik boleh dipakai untuk kegiatan lain?", "gold_pasal": ["UU 25/2009:33"], "answerable": true}
+{"question": "Bagaimana pelayanan untuk kelompok rentan?", "gold_pasal": ["UU 25/2009:29"], "answerable": true}
+{"question": "Siapa yang menetapkan biaya atau tarif pelayanan publik?", "gold_pasal": ["UU 25/2009:31"], "answerable": true}
+{"question": "Seberapa sering penilaian kinerja pelayanan publik dilakukan?", "gold_pasal": ["UU 25/2009:38"], "answerable": true}
+{"question": "Apa tujuan dibentuknya Ombudsman?", "gold_pasal": ["UU 37/2008:4"], "answerable": true}
+{"question": "Di mana Ombudsman berkedudukan?", "gold_pasal": ["UU 37/2008:5"], "answerable": true}
+{"question": "Apa fungsi Ombudsman?", "gold_pasal": ["UU 37/2008:6"], "answerable": true}
+{"question": "Apa saja tugas Ombudsman?", "gold_pasal": ["UU 37/2008:7"], "answerable": true}
+{"question": "Kalau instansi tidak menanggapi pengaduan saya, bisa lapor ke mana?", "gold_pasal": ["UU 25/2009:40", "UU 25/2009:46"], "answerable": true}
+{"question": "Apa dasar kewenangan Ombudsman menerima pengaduan pelayanan publik?", "gold_pasal": ["UU 25/2009:46", "UU 37/2008:7"], "answerable": true}
+{"question": "Siapa yang mengawasi pelayanan publik dari luar instansi?", "gold_pasal": ["UU 25/2009:35", "UU 37/2008:6"], "answerable": true}
+{"question": "Kalau saya tidak mau pengaduan diselesaikan instansi itu sendiri, ke lembaga mana?", "gold_pasal": ["UU 25/2009:46"], "answerable": true}
+{"question": "Siapa nama Ketua Ombudsman saat ini?", "gold_pasal": [], "answerable": false}
+{"question": "Berapa gaji pelaksana pelayanan publik?", "gold_pasal": [], "answerable": false}
+{"question": "Berapa tarif resmi pembuatan paspor?", "gold_pasal": [], "answerable": false}
+{"question": "Bagaimana cara mengajukan permohonan SIM secara online?", "gold_pasal": [], "answerable": false}
+{"question": "Siapa presiden Indonesia saat ini?", "gold_pasal": [], "answerable": false}
+{"question": "Bagaimana prosedur meminta informasi publik ke badan publik?", "gold_pasal": [], "answerable": false}
+{"question": "Apa saja syarat mendirikan perseroan terbatas?", "gold_pasal": [], "answerable": false}

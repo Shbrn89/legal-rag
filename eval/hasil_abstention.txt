@@ -1,0 +1,8 @@
+True | Siapa nama Ketua Ombudsman saat ini? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Berapa gaji pelaksana pelayanan publik? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Berapa tarif resmi pembuatan paspor? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Bagaimana cara mengajukan permohonan SIM secara online? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Siapa presiden Indonesia saat ini? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Bagaimana prosedur meminta informasi publik ke badan publik? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Apa saja syarat mendirikan perseroan terbatas? | Tidak ditemukan dalam dokumen yang tersedia.
+Abstention: 7/7
