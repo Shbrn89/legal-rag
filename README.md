@@ -1,10 +1,3 @@
----
-title: Indonesian Legal RAG
-emoji: ⚖️
-sdk: gradio
-app_file: app.py
----
-
 # Indonesian Legal RAG
 
 Tanya-jawab bahasa Indonesia atas UU 25/2009 (Pelayanan Publik) dan UU 37/2008 (Ombudsman RI), dengan sitasi pasal.
