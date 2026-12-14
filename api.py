@@ -8,7 +8,7 @@ R = Retriever()
 
 class Q(BaseModel):
     question: str
-    k: int = 5
+    k: int = 8
 
 @app.post('/ask')
 def ask(q: Q):

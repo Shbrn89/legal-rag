@@ -2,11 +2,12 @@
  {
   "id": 0,
   "uu": "UU 25/2009",
-  "bab": "I",
-  "pasal": "1",
+  "bab": null,
+  "pasal": "judul",
   "ayat": null,
-  "label": "UU 25/2009 Pasal 1",
-  "text": "UU 25/2009 Pasal 1: Dalam Undang-Undang ini yang dimaksud dengan:"
+  "label": "UU 25/2009 (judul dan konsiderans)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik",
+  "text": "UU 25/2009 (judul dan konsiderans): UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 25 TAHUN 2009 TENTANG PELAYANAN PUBLIK DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA, Menimbang : a. bahwa negara berkewajiban melayani setiap warga negara dan penduduk untuk memenuhi hak dan kebutuhan dasarnya dalam kerangka pelayanan publik yang merupakan amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. bahwa membangun kepercayaan masyarakat atas pelayanan publik yang dilakukan penyelenggara pelayanan publik merupakan kegiatan yang harus dilakukan seiring dengan harapan dan tuntutan seluruh warga negara dan penduduk tentang peningkatan pelayanan publik; c. bahwa sebagai upaya untuk mempertegas hak dan kewajiban setiap warga negara dan penduduk serta terwujudnya tanggung jawab negara dan korporasi dalam penyelenggaraan pelayanan publik, diperlukan norma hukum yang memberi pengaturan secara jelas; d. bahwa sebagai upaya untuk meningkatkan kualitas dan menjamin penyediaan pelayanan publik sesuai dengan asas-asas umum pemerintahan dan korporasi yang baik serta untuk memberi perlindungan bagi setiap warga negara dan penduduk dari penyalahgunaan wewenang di dalam penyelenggaraan pelayanan publik, diperlukan pengaturan hukum yang mendukungnya; e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu dibentuk Undang-Undang tentang Pelayanan Publik; Mengingat : 1. Pasal 5 ayat (1), Pasal 18A ayat (2), Pasal 20, Pasal 27, Pasal 28A, Pasal 28B, Pasal 28C, Pasal 2"
  },
  {
   "id": 1,
@@ -15,7 +16,8 @@
   "pasal": "1",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 1 ayat (1)",
-  "text": "UU 25/2009 Pasal 1 ayat (1): (1) Pelayanan publik adalah kegiatan atau rangkaian kegiatan dalam rangka pemenuhan kebutuhan pelayanan sesuai dengan peraturan perundang- undangan bagi setiap warga negara dan penduduk atas barang, jasa, dan/atau pelayanan administratif yang disediakan oleh penyelenggara pelayanan publik."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (1): Dalam Undang-Undang ini yang dimaksud dengan: (1) Pelayanan publik adalah kegiatan atau rangkaian kegiatan dalam rangka pemenuhan kebutuhan pelayanan sesuai dengan peraturan perundang-undangan bagi setiap warga negara dan penduduk atas barang, jasa, dan/atau pelayanan administratif yang disediakan oleh penyelenggara pelayanan publik."
  },
  {
   "id": 2,
@@ -24,7 +26,8 @@
   "pasal": "1",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 1 ayat (2)",
-  "text": "UU 25/2009 Pasal 1 ayat (2): (2) Penyelenggara pelayanan publik yang selanjutnya disebut Penyelenggara adalah setiap institusi penyelenggara negara, korporasi, lembaga independen yang dibentuk berdasarkan undang- undang untuk kegiatan pelayanan publik, dan badan hukum lain yang dibentuk semata-mata untuk kegiatan pelayanan publik."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (2): Dalam Undang-Undang ini yang dimaksud dengan: (2) Penyelenggara pelayanan publik yang selanjutnya disebut Penyelenggara adalah setiap institusi penyelenggara negara, korporasi, lembaga independen yang dibentuk berdasarkan undang-undang untuk kegiatan pelayanan publik, dan badan hukum lain yang dibentuk semata-mata untuk kegiatan pelayanan publik."
  },
  {
   "id": 3,
@@ -33,7 +36,8 @@
   "pasal": "1",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 1 ayat (3)",
-  "text": "UU 25/2009 Pasal 1 ayat (3): (3) Atasan satuan kerja penyelenggara adalah pimpinan satuan kerja yang membawahi secara langsung satu atau lebih satuan kerja yang melaksanakan pelayanan publik ."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (3): Dalam Undang-Undang ini yang dimaksud dengan: (3) Atasan satuan kerja penyelenggara adalah pimpinan satuan kerja yang membawahi secara langsung satu atau lebih satuan kerja yang melaksanakan pelayanan publik ."
  },
  {
   "id": 4,
@@ -42,7 +46,8 @@
   "pasal": "1",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 1 ayat (4)",
-  "text": "UU 25/2009 Pasal 1 ayat (4): (4) Organisasi penyelenggara pelayanan publik yang selanjutnya disebut Organisasi Penyelenggara adalah satuan kerja penyelenggara pelayanan publik yang berada di lingkungan institusi penyelenggara negara, korporasi, lembaga independen yang dibentuk berdasarkan undang- undang untuk kegiatan pelayanan publik, dan badan hukum lain yang dibentuk semata-mata untuk kegiatan pelayanan publik."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (4): Dalam Undang-Undang ini yang dimaksud dengan: (4) Organisasi penyelenggara pelayanan publik yang selanjutnya disebut Organisasi Penyelenggara adalah satuan kerja penyelenggara pelayanan publik yang berada di lingkungan institusi penyelenggara negara, korporasi, lembaga independen yang dibentuk berdasarkan undang-undang untuk kegiatan pelayanan publik, dan badan hukum lain yang dibentuk semata-mata untuk kegiatan pelayanan publik."
  },
  {
   "id": 5,
@@ -51,7 +56,8 @@
   "pasal": "1",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 1 ayat (5)",
-  "text": "UU 25/2009 Pasal 1 ayat (5): (5) Pelaksana pelayanan publik yang selanjutnya disebut Pelaksana adalah pejabat, pegawai, petugas, dan setiap orang yang bekerja di dalam organisasi penyelenggara yang bertugas melaksanakan tindakan atau serangkaian tindakan pelayanan publik."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (5): Dalam Undang-Undang ini yang dimaksud dengan: (5) Pelaksana pelayanan publik yang selanjutnya disebut Pelaksana adalah pejabat, pegawai, petugas, dan setiap orang yang bekerja di dalam organisasi penyelenggara yang bertugas melaksanakan tindakan atau serangkaian tindakan pelayanan publik."
  },
  {
   "id": 6,
@@ -60,7 +66,8 @@
   "pasal": "1",
   "ayat": "6",
   "label": "UU 25/2009 Pasal 1 ayat (6)",
-  "text": "UU 25/2009 Pasal 1 ayat (6): (6) Masyarakat adalah seluruh pihak, baik warga negara maupun penduduk sebagai orang- perseorangan, kelompok, maupun badan hukum yang berkedudukan sebagai penerima manfaat pelayanan publik, baik secara langsung maupun tidak langsung."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (6): Dalam Undang-Undang ini yang dimaksud dengan: (6) Masyarakat adalah seluruh pihak, baik warga negara maupun penduduk sebagai orang-perseorangan, kelompok, maupun badan hukum yang berkedudukan sebagai penerima manfaat pelayanan publik, baik secara langsung maupun tidak langsung."
  },
  {
   "id": 7,
@@ -69,7 +76,8 @@
   "pasal": "1",
   "ayat": "7",
   "label": "UU 25/2009 Pasal 1 ayat (7)",
-  "text": "UU 25/2009 Pasal 1 ayat (7): (7) Standar pelayanan adalah tolok ukur yang dipergunakan sebagai pedoman penyelenggaraan pelayanan dan acuan penilaian kualitas pelayanan sebagai kewajiban dan janji penyelenggara kepada masyarakat dalam rangka pelayanan yang berkualitas, cepat, mudah, terjangkau, dan terukur."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (7): Dalam Undang-Undang ini yang dimaksud dengan: (7) Standar pelayanan adalah tolok ukur yang dipergunakan sebagai pedoman penyelenggaraan pelayanan dan acuan penilaian kualitas pelayanan sebagai kewajiban dan janji penyelenggara kepada masyarakat dalam rangka pelayanan yang berkualitas, cepat, mudah, terjangkau, dan terukur."
  },
  {
   "id": 8,
@@ -78,7 +86,8 @@
   "pasal": "1",
   "ayat": "8",
   "label": "UU 25/2009 Pasal 1 ayat (8)",
-  "text": "UU 25/2009 Pasal 1 ayat (8): (8) Maklumat pelayanan adalah pernyataan tertulis yang berisi keseluruhan rincian kewajiban dan janji yang terdapat dalam standar pelayanan."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (8): Dalam Undang-Undang ini yang dimaksud dengan: (8) Maklumat pelayanan adalah pernyataan tertulis yang berisi keseluruhan rincian kewajiban dan janji yang terdapat dalam standar pelayanan."
  },
  {
   "id": 9,
@@ -87,7 +96,8 @@
   "pasal": "1",
   "ayat": "9",
   "label": "UU 25/2009 Pasal 1 ayat (9)",
-  "text": "UU 25/2009 Pasal 1 ayat (9): (9) Sistem informasi pelayanan publik yang selanjutnya disebut Sistem Informasi adalah rangkaian kegiatan yang meliputi penyimpanan dan pengelolaan informasi serta mekanisme penyampaian informasi dari penyelenggara kepada masyarakat dan sebaliknya dalam bentuk lisan, tulisan Latin, tulisan dalam huruf Braile, bahasa gambar, dan/atau bahasa lokal, serta disajikan secara manual ataupun elektronik."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (9): Dalam Undang-Undang ini yang dimaksud dengan: (9) Sistem informasi pelayanan publik yang selanjutnya disebut Sistem Informasi adalah rangkaian kegiatan yang meliputi penyimpanan dan pengelolaan informasi serta mekanisme penyampaian informasi dari penyelenggara kepada masyarakat dan sebaliknya dalam bentuk lisan, tulisan Latin, tulisan dalam huruf Braile, bahasa gambar, dan/atau bahasa lokal, serta disajikan secara manual ataupun elektronik."
  },
  {
   "id": 10,
@@ -96,7 +106,8 @@
   "pasal": "1",
   "ayat": "10",
   "label": "UU 25/2009 Pasal 1 ayat (10)",
-  "text": "UU 25/2009 Pasal 1 ayat (10): (10) Mediasi adalah penyelesaian sengketa pelayanan publik antarpara pihak melalui bantuan, baik oleh ombudsman sendiri maupun melalui mediator yang dibentuk oleh ombudsman."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (10): Dalam Undang-Undang ini yang dimaksud dengan: (10) Mediasi adalah penyelesaian sengketa pelayanan publik antarpara pihak melalui bantuan, baik oleh ombudsman sendiri maupun melalui mediator yang dibentuk oleh ombudsman."
  },
  {
   "id": 11,
@@ -105,7 +116,8 @@
   "pasal": "1",
   "ayat": "11",
   "label": "UU 25/2009 Pasal 1 ayat (11)",
-  "text": "UU 25/2009 Pasal 1 ayat (11): (11) Ajudikasi adalah proses penyelesaian sengketa pelayanan publik antarpara pihak yang diputus oleh ombudsman."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (11): Dalam Undang-Undang ini yang dimaksud dengan: (11) Ajudikasi adalah proses penyelesaian sengketa pelayanan publik antarpara pihak yang diputus oleh ombudsman."
  },
  {
   "id": 12,
@@ -114,7 +126,8 @@
   "pasal": "1",
   "ayat": "12",
   "label": "UU 25/2009 Pasal 1 ayat (12)",
-  "text": "UU 25/2009 Pasal 1 ayat (12): (12) Menteri adalah menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (12): Dalam Undang-Undang ini yang dimaksud dengan: (12) Menteri adalah menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara."
  },
  {
   "id": 13,
@@ -123,7 +136,8 @@
   "pasal": "1",
   "ayat": "13",
   "label": "UU 25/2009 Pasal 1 ayat (13)",
-  "text": "UU 25/2009 Pasal 1 ayat (13): (13) Ombudsman adalah lembaga negara yang mempunyai kewenangan mengawasi penyelenggaraan pelayanan publik, baik yang diselenggarakan oleh penyelenggara negara dan pemerintahan termasuk yang diselenggarakan oleh badan usaha milik negara, badan usaha milik daerah, dan badan hukum milik negara serta badan swasta, maupun perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB I KETENTUAN UMUM",
+  "text": "UU 25/2009 Pasal 1 ayat (13): Dalam Undang-Undang ini yang dimaksud dengan: (13) Ombudsman adalah lembaga negara yang mempunyai kewenangan mengawasi penyelenggaraan pelayanan publik, baik yang diselenggarakan oleh penyelenggara negara dan pemerintahan termasuk yang diselenggarakan oleh badan usaha milik negara, badan usaha milik daerah, dan badan hukum milik negara serta badan swasta, maupun perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah."
  },
  {
   "id": 14,
@@ -132,6 +146,7 @@
   "pasal": "2",
   "ayat": null,
   "label": "UU 25/2009 Pasal 2",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 2: Undang-undang tentang pelayanan publik dimaksudkan untuk memberikan kepastian hukum dalam hubungan antara masyarakat dan penyelenggara dalam pelayanan publik."
  },
  {
@@ -141,6 +156,7 @@
   "pasal": "3",
   "ayat": null,
   "label": "UU 25/2009 Pasal 3",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 3: Tujuan undang-undang tentang pelayanan publik adalah: a. terwujudnya batasan dan hubungan yang jelas tentang hak, tanggung jawab, kewajiban, dan kewenangan seluruh pihak yang terkait dengan penyelenggaraan pelayanan publik; b. terwujudnya sistem penyelenggaraan pelayanan publik yang layak sesuai dengan asas-asas umum pemerintahan dan korporasi yang baik; c. terpenuhinya penyelenggaraan pelayanan publik sesuai dengan peraturan perundang-undangan; dan d. terwujudnya perlindungan dan kepastian hukum bagi masyarakat dalam penyelenggaraan pelayanan publik. Penjelasan: Pemberian pelayanan publik tidak boleh menyimpang dari peraturan perundang-undangan."
  },
  {
@@ -150,6 +166,7 @@
   "pasal": "4",
   "ayat": null,
   "label": "UU 25/2009 Pasal 4",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 4: Penyelenggaraan pelayanan publik berasaskan: a. kepentingan umum; b. kepastian hukum; c. kesamaan hak; d. keseimbangan hak dan kewajiban; e. keprofesionalan; f. partisipatif; g. persamaan perlakuan/tidak diskriminatif; h. keterbukaan; i. akuntabilitas; j. fasilitas dan perlakuan khusus bagi kelompok rentan; k. ketepatan waktu; dan l. kecepatan, kemudahan, dan keterjangkauan. Penjelasan: Pemberian pelayanan tidak boleh mengutamakan kepentingan pribadi dan/atau golongan. Jaminan terwujudnya hak dan kewajiban dalam penyelenggaraan pelayanan. Pemberian pelayanan tidak membedakan suku, ras, agama, golongan, gender, dan status ekonomi. Pemenuhan hak harus sebanding dengan kewajiban yang harus dilaksanakan, baik oleh pemberi maupun penerima pelayanan. Pelaksana pelayanan harus memiliki kompetensi yang sesuai dengan bidang tugas. Peningkatan peran serta masyarakat dalam penyelenggaraan pelayanan dengan memperhatikan aspirasi, kebutuhan, dan harapan masyarakat. Setiap warga negara berhak memperoleh pelayanan yang adil. Setiap penerima pelayanan dapat dengan mudah mengakses dan memperoleh informasi mengenai pelayanan yang diinginkan. Proses penyelenggaraan pelayanan harus dapat dipertanggungjawabkan sesuai dengan ketentuan peraturan perundang-undangan. Pemberian kemudahan terhadap kelompok rentan sehingga tercipta keadilan dalam pelayanan. Penyelesaian setiap jenis pelayanan dilakukan tepat waktu sesuai dengan standar pelayanan. Setiap jenis pelayanan dilakukan secara cepat, mudah, dan terjangkau."
  },
  {
@@ -159,6 +176,7 @@
   "pasal": "5",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 5 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (1): (1) Ruang lingkup pelayanan publik meliputi pelayanan barang publik dan jasa publik serta pelayanan administratif yang diatur dalam peraturan perundang-undangan."
  },
  {
@@ -168,6 +186,7 @@
   "pasal": "5",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 5 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (2): (2) Ruang lingkup sebagaimana dimaksud pada ayat"
  },
  {
@@ -177,6 +196,7 @@
   "pasal": "5",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 5 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (1): (1) meliputi pendidikan, pengajaran, pekerjaan dan usaha, tempat tinggal, komunikasi dan informasi, lingkungan hidup, kesehatan, jaminan sosial, energi, perbankan, perhubungan, sumber daya alam, pariwisata, dan sektor strategis lainnya."
  },
  {
@@ -186,7 +206,8 @@
   "pasal": "5",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 5 ayat (3)",
-  "text": "UU 25/2009 Pasal 5 ayat (3): (3) Pelayanan barang publik sebagaimana dimaksud pada ayat (1) meliputi: a. pengadaan dan penyaluran barang publik yang dilakukan oleh instansi pemerintah yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah; b. pengadaan dan penyaluran barang publik yang dilakukan oleh suatu badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan; dan c. pengadaan dan penyaluran barang publik yang pembiayaannya tidak bersumber dari anggaran pendapatan dan belanja negara atau anggaran pendapatan dan belanja daerah atau badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan, tetapi ketersediaannya menjadi misi negara yang ditetapkan dalam peraturan perundang- undangan."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
+  "text": "UU 25/2009 Pasal 5 ayat (3): (3) Pelayanan barang publik sebagaimana dimaksud pada ayat (1) meliputi: a. pengadaan dan penyaluran barang publik yang dilakukan oleh instansi pemerintah yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah; b. pengadaan dan penyaluran barang publik yang dilakukan oleh suatu badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan; dan c. pengadaan dan penyaluran barang publik yang pembiayaannya tidak bersumber dari anggaran pendapatan dan belanja negara atau anggaran pendapatan dan belanja daerah atau badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan, tetapi ketersediaannya menjadi misi negara yang ditetapkan dalam peraturan perundang-undangan."
  },
  {
   "id": 21,
@@ -195,7 +216,8 @@
   "pasal": "5",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 5 ayat (4)",
-  "text": "UU 25/2009 Pasal 5 ayat (4): (4) Pelayanan atas jasa publik sebagaimana dimaksud pada ayat (1) meliputi: a. penyediaan jasa publik oleh instansi pemerintah yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah; b. penyediaan jasa publik oleh suatu badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan; dan c. penyediaan jasa publik yang pembiayaannya tidak bersumber dari anggaran pendapatan dan belanja negara atau anggaran pendapatan dan belanja daerah atau badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan, tetapi ketersediaannya menjadi misi negara yang ditetapkan dalam peraturan perundang- undangan."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
+  "text": "UU 25/2009 Pasal 5 ayat (4): (4) Pelayanan atas jasa publik sebagaimana dimaksud pada ayat (1) meliputi: a. penyediaan jasa publik oleh instansi pemerintah yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah; b. penyediaan jasa publik oleh suatu badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan; dan c. penyediaan jasa publik yang pembiayaannya tidak bersumber dari anggaran pendapatan dan belanja negara atau anggaran pendapatan dan belanja daerah atau badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan, tetapi ketersediaannya menjadi misi negara yang ditetapkan dalam peraturan perundang-undangan."
  },
  {
   "id": 22,
@@ -204,6 +226,7 @@
   "pasal": "5",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 5 ayat (5)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (5): (5) Pelayanan publik sebagaimana dimaksud pada ayat"
  },
  {
@@ -213,6 +236,7 @@
   "pasal": "5",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 5 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (1): (1) harus memenuhi skala kegiatan yang didasarkan pada ukuran besaran biaya tertentu yang digunakan dan jaringan yang dimiliki dalam kegiatan pelayanan publik untuk dikategorikan sebagai penyelenggara pelayanan publik."
  },
  {
@@ -222,6 +246,7 @@
   "pasal": "5",
   "ayat": "6",
   "label": "UU 25/2009 Pasal 5 ayat (6)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (6): (6) Ruang lingkup sebagaimana dimaksud pada ayat"
  },
  {
@@ -231,6 +256,7 @@
   "pasal": "5",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 5 ayat (5)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (5): (5) diatur lebih lanjut dalam peraturan pemerintah."
  },
  {
@@ -240,6 +266,7 @@
   "pasal": "5",
   "ayat": "7",
   "label": "UU 25/2009 Pasal 5 ayat (7)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5 ayat (7): (7) Pelayanan administratif sebagaimana dimaksud pada ayat (1) meliputi: a. tindakan administratif pemerintah yang diwajibkan oleh negara dan diatur dalam peraturan perundang-undangan dalam rangka mewujudkan perlindungan pribadi, keluarga, kehormatan, martabat, dan harta benda warga negara. b. tindakan administratif oleh instansi nonpemerintah yang diwajibkan oleh negara dan diatur dalam peraturan perundang-undangan serta diterapkan berdasarkan perjanjian dengan penerima pelayanan"
  },
  {
@@ -249,6 +276,7 @@
   "pasal": "5",
   "ayat": null,
   "label": "UU 25/2009 Pasal 5",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB II MAKSUD, TUJUAN, ASAS, DAN RUANG LINGKUP",
   "text": "UU 25/2009 Pasal 5: Penjelasan: Barang publik yang disediakan oleh instansi pemerintah dengan menggunakan anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah ditujukan untuk mendukung program dan tugas instansi tersebut, sebagai contoh: 1. penyediaan obat untuk flu burung yang pengadaannya menggunakan anggaran pendapatan dan belanja negara di Departemen Kesehatan; 2. kapal penumpang yang dikelola oleh PT (Persero) PELNI untuk memperlancar pelayanan perhubungan antar pulau yang pengadaannya menggunakan anggaran pendapatan dan belanja negara di Departemen Perhubungan; dan 3. penyediaan infrastruktur transportasi perkotaan yang pengadaannya menggunakan anggaran pendapatan dan belanja daerah. Barang publik yang ketersediaannya merupakan hasil dari kegiatan badan usaha milik negara dan/atau badan usaha milik daerah yang mendapat pelimpahan tugas untuk menyelenggarakan pelayanan publik ( public service obligation ), sebagai contoh: 1. listrik hasil pengelolaan PT (Persero) PLN; dan 2. air bersih hasil pengelolaan perusahaan daerah air minum. Misi negara adalah kebijakan untuk mengatasi permasalahan tertentu, kegiatan tertentu, atau mencapai tujuan tertentu yang berkenaan dengan kepentingan dan manfaat orang banyak, sebagai contoh: 1. kebijakan menugaskan PT (Persero) Pertamina dalam menyalurkan bahan bakar minyak jenis premium dengan harga yang sama untuk eceran di seluruh Indonesia; 2. kebijakan memberikan subsidi agar harga pupuk dijual lebih murah guna mendorong petani berproduksi; 3. kebijakan memberantas atau mengurangi penyakit gondok yang dilakukan melalui pemberian yodium pada setiap garam (di luar garam industri); 4. kebijakan menjamin harga jual gabah di tingkat petani melalui penetapan harga pembelian gabah yang dibeli oleh Perum Badan Usaha Logistik; 5. kebijakan pengamanan cadangan pangan melalui pengamanan harga pangan pokok, pengelolaan cadangan dan distribusi pangan kepada golongan masyarakat tertentu; dan 6. kebijakan pengadaan tabung gas tiga kilo gram untuk kelompok masyarakat tertentu dalam rangka konversi minyak tanah ke gas. Jasa publik dalam ketentuan ini sebagai contoh, antara lain pelayanan kesehatan (rumah sakit dan puskesmas), pelayanan pendidikan (sekolah dasar, sekolah menengah pertama, sekolah menengah atas, dan perguruan tinggi), pelayanan navigasi laut (mercu suar dan lampu suar), pelayanan peradilan, pelayanan kelalulintasan (lampu lalu lintas), pelayanan keamanan (jasa kepolisian), dan pelayanan pasar. Jasa publik dalam ketentuan ini adalah jasa yang dihasilkan oleh badan usaha milik negara/badan usaha milik daerah yang mendapat pelimpahan tugas untuk menyelenggarakan pelayanan publik ( public service obligation ), sebagai contoh, antara lain jasa pelayanan transportasi angkutan udara/laut/darat yang dilakukan oleh PT (Persero) Garuda Indonesia, PT (Persero) Merpati Airlines, PT (Persero) Pelni, PT (Persero) KAI, dan PT (Persero) DAMRI, serta jasa penyediaan air bersih yang dilakukan oleh perusahaan daerah air minum. Misi negara adalah kebijakan untuk mengatasi permasalahan tertentu, kegiatan tertentu, atau mencapai tujuan tertentu yang berkenaan dengan kepentingan dan manfaat orang banyak, sebagai contoh: 1. jasa pelayanan kesehatan bagi masyarakat miskin oleh rumah sakit swasta; 2. jasa penyelenggaraan pendidikan oleh pihak swasta harus mengikuti ketentuan penyelenggaraan pendidikan nasional; 3. jasa pelayanan angkutan bus antarkota atau dalam kota, rute dan tarifnya ditentukan oleh pemerintah; 4. jasa pelayanan angkutan udara kelas ekonomi, tarif batas atasnya ditetapkan oleh pemerintah; 5. jasa pendirian panti sosial; dan 6. jasa pelayanan keamanan. Skala kegiatan didasarkan besaran biaya tertentu yang digunakan dan merupakan jaringan yang dimiliki dalam kegiatan pelayanan sebagai ukuran untuk dikategorikan sebagai pelayanan publik. Tindakan administratif pemerintah merupakan pelayanan pemberian dokumen oleh pemerintah, antara lain yang dimulai dari seseorang yang lahir memperoleh akta kelahiran hingga meninggal dan memperoleh akta kematian, termasuk segala hal ihwal yang diperlukan oleh penduduk dalam menjalani kehidupannya, seperti memperoleh izin mendirikan bangunan, izin usaha, sertifikat tanah, dan surat nikah. Tindakan administratif nonpemerintah merupakan pelayanan pemberian dokumen oleh instansi di luar pemerintah, antara lain urusan perbankan, asuransi, kesehatan, keamanan, pengelolaan kawasan industri, dan pengelolaan kegiatan sosial."
  },
  {
@@ -258,6 +286,7 @@
   "pasal": "6",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 6 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 6 ayat (1): (1) Guna menjamin kelancaran penyelenggaraan pelayanan publik diperlukan pembina dan penanggung jawab."
  },
  {
@@ -267,6 +296,7 @@
   "pasal": "6",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 6 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 6 ayat (2): (2) Pembina sebagaimana dimaksud pada ayat (1) terdiri atas: a. pimpinan lembaga negara, pimpinan kementerian, pimpinan lembaga pemerintah nonkementerian, pimpinan lembaga komisi negara atau yang sejenis, dan pimpinan lembaga lainnya; b. gubernur pada tingkat provinsi; c. bupati pada tingkat kabupaten; dan d. walikota pada tingkat kota."
  },
  {
@@ -276,6 +306,7 @@
   "pasal": "6",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 6 ayat (3)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 6 ayat (3): (3) Pembina sebagaimana dimaksud pada ayat (2) mempunyai tugas melakukan pembinaan, pengawasan, dan evaluasi terhadap pelaksanaan tugas dari penanggung jawab."
  },
  {
@@ -285,6 +316,7 @@
   "pasal": "6",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 6 ayat (4)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 6 ayat (4): (4) Pembina sebagaimana dimaksud pada ayat (2) huruf a, kecuali pimpinan lembaga negara dan pimpinan lembaga komisi negara atau yang sejenis yang dibentuk berdasarkan undang-undang, wajib melaporkan hasil perkembangan kinerja pelayanan publik kepada Presiden dan Dewan Perwakilan Rakyat."
  },
  {
@@ -294,6 +326,7 @@
   "pasal": "6",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 6 ayat (5)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 6 ayat (5): (5) Pembina sebagaimana dimaksud pada ayat (2) huruf b wajib melaporkan hasil perkembangan kinerja pelayanan publik masing-masing kepada Dewan Perwakilan Rakyat Daerah Provinsi dan menteri."
  },
  {
@@ -303,7 +336,8 @@
   "pasal": "6",
   "ayat": "6",
   "label": "UU 25/2009 Pasal 6 ayat (6)",
-  "text": "UU 25/2009 Pasal 6 ayat (6): (6) Pembina sebagaimana dimaksud pada ayat (2) huruf c dan huruf d wajib melaporkan hasil perkembangan kinerja pelayanan publik masing- masing kepada Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dan gubernur."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
+  "text": "UU 25/2009 Pasal 6 ayat (6): (6) Pembina sebagaimana dimaksud pada ayat (2) huruf c dan huruf d wajib melaporkan hasil perkembangan kinerja pelayanan publik masing-masing kepada Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dan gubernur."
  },
  {
   "id": 34,
@@ -312,7 +346,8 @@
   "pasal": "6",
   "ayat": null,
   "label": "UU 25/2009 Pasal 6",
-  "text": "UU 25/2009 Pasal 6: Penjelasan: Pembina di lingkungan lembaga negara adalah ketua atau nama lain setiap lembaga negara. Lembaga negara meliputi Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Konstitusi, Mahkamah Agung, Komisi Yudisial, dan Badan Pemeriksa Keuangan sebagaimana dimaksud dalam Undang Undang Dasar Negara Republik Indonesia Tahun 1945. Lembaga komisi negara atau yang sejenis adalah lembaga yang dibentuk berdasarkan undang-undang dan bersifat mandiri serta tidak memiliki hubungan organik dengan lembaga negara dan instansi pemerintah dalam melaksanakan tugas dan wewenangnya, antara lain Komisi Pemberantasan Korupsi, Ombudsman Republik Indonesia, Komisi Pemilihan Umum, dan Komisi Pengawas Persaingan Usaha. Kementerian adalah kementerian negara sebagaimana dimaksud dalam Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara. Lembaga pemerintah nonkementerian adalah lembaga pemerintah yang dibentuk berdasarkan peraturan perundang-undangan, antara lain Lembaga Administrasi Negara, Badan Kepegawaian Negara, Badan Pengawasan Keuangan dan Pembangunan, Badan Pusat Statistik, dan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia. Lembaga lainnya, seperti Palang Merah Indonesia dan Lembaga Sensor Film. Laporan dapat disampaikan secara berkala sekurang- kurangnya 1 (satu) tahun sekali dan/atau sewaktu-waktu."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
+  "text": "UU 25/2009 Pasal 6: Penjelasan: Pembina di lingkungan lembaga negara adalah ketua atau nama lain setiap lembaga negara. Lembaga negara meliputi Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Mahkamah Konstitusi, Mahkamah Agung, Komisi Yudisial, dan Badan Pemeriksa Keuangan sebagaimana dimaksud dalam Undang Undang Dasar Negara Republik Indonesia Tahun 1945. Lembaga komisi negara atau yang sejenis adalah lembaga yang dibentuk berdasarkan undang-undang dan bersifat mandiri serta tidak memiliki hubungan organik dengan lembaga negara dan instansi pemerintah dalam melaksanakan tugas dan wewenangnya, antara lain Komisi Pemberantasan Korupsi, Ombudsman Republik Indonesia, Komisi Pemilihan Umum, dan Komisi Pengawas Persaingan Usaha. Kementerian adalah kementerian negara sebagaimana dimaksud dalam Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara. Lembaga pemerintah nonkementerian adalah lembaga pemerintah yang dibentuk berdasarkan peraturan perundang-undangan, antara lain Lembaga Administrasi Negara, Badan Kepegawaian Negara, Badan Pengawasan Keuangan dan Pembangunan, Badan Pusat Statistik, dan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia. Lembaga lainnya, seperti Palang Merah Indonesia dan Lembaga Sensor Film. Laporan dapat disampaikan secara berkala sekurang-kurangnya 1 (satu) tahun sekali dan/atau sewaktu-waktu."
  },
  {
   "id": 35,
@@ -321,6 +356,7 @@
   "pasal": "7",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 7 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 7 ayat (1): (1) Penanggung jawab adalah pimpinan kesekretariatan lembaga sebagaimana dimaksud dalam Pasal 6 ayat (2) atau pejabat yang ditunjuk pembina."
  },
  {
@@ -330,6 +366,7 @@
   "pasal": "7",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 7 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 7 ayat (2): (2) Penanggung jawab mempunyai tugas: a. mengoordinasikan kelancaran penyelenggaraan pelayanan publik sesuai dengan standar pelayanan pada setiap satuan kerja; b. melakukan evaluasi penyelenggaraan pelayanan publik; dan c. melaporkan kepada pembina pelaksanaan penyelenggaraan pelayanan publik di seluruh satuan kerja unit pelayanan publik."
  },
  {
@@ -339,6 +376,7 @@
   "pasal": "7",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 7 ayat (3)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 7 ayat (3): (3) Menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara bertugas: a. merumuskan kebijakan nasional tentang pelayanan publik; b. memfasilitasi lembaga terkait sebagaimana dimaksud pada ayat (1) untuk menyelesaikan permasalahan yang terjadi antarpenyelenggara yang tidak dapat diselesaikan dengan mekanisme yang ada; dan c. melakukan pemantauan dan evaluasi kinerja penyelenggaraan pelayanan publik."
  },
  {
@@ -348,6 +386,7 @@
   "pasal": "7",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 7 ayat (4)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 7 ayat (4): (4) Menteri sebagaimana dimaksud pada ayat (3) wajib: a. mengumumkan kebijakan nasional tentang pelayanan publik, hasil pemantauan dan evaluasi kinerja, serta hasil koordinasi; b. membuat peringkat kinerja penyelenggara secara berkala; dan c. memberikan penghargaan kepada penyelenggara sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -357,6 +396,7 @@
   "pasal": "7",
   "ayat": null,
   "label": "UU 25/2009 Pasal 7",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 7: Penjelasan: Penanggung jawab terdiri atas: a. pimpinan kesekretariatan pada lembaga negara dan kementerian, sekretaris utama pada lembaga pemerintah nonkementerian, sekretaris jenderal atau sekretaris, atau sebutan lain pada lembaga komisi negara atau yang sejenis, Wakil Jaksa Agung, dan Wakil Kepala Kepolisian Negara Republik Indonesia; b. sekretaris daerah pada pemerintah provinsi; c. sekretaris daerah pada pemerintah kabupaten; dan d. sekretaris daerah pada pemerintah kota. Perumusan kebijakan nasional tentang pelayanan publik merupakan upaya untuk memperbaiki, melengkapi, dan mengembangkan kebijakan dalam rangka meningkatkan kualitas pelayanan."
  },
  {
@@ -366,6 +406,7 @@
   "pasal": "8",
   "ayat": null,
   "label": "UU 25/2009 Pasal 8",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 8: (1) Organisasi penyelenggara berkewajiban menyelenggarakan pelayanan publik sesuai dengan tujuan pembentukan. (2) Penyelenggaraan pelayanan publik sebagaimana dimaksud pada ayat (1), sekurang-kurangnya meliputi: a. pelaksanaan pelayanan; b. pengelolaan pengaduan masyarakat; c. pengelolaan informasi; d. pengawasan internal; e. penyuluhan kepada masyarakat; dan f. pelayanan konsultasi. (3) Penyelenggara dan seluruh bagian organisasi penyelenggara bertanggung jawab atas ketidakmampuan, pelanggaran, dan kegagalan penyelenggaraan pelayanan."
  },
  {
@@ -375,6 +416,7 @@
   "pasal": "9",
   "ayat": null,
   "label": "UU 25/2009 Pasal 9",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 9: (1) Dalam rangka mempermudah penyelenggaraan berbagai bentuk pelayanan publik, dapat dilakukan penyelenggaraan sistem pelayanan terpadu. (2) Pengaturan mengenai sistem pelayanan terpadu sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam peraturan pemerintah. Penjelasan: Sistem pelayanan terpadu merupakan satu kesatuan pengelolaan dalam pemberian pelayanan yang dilaksanakan dalam satu tempat dan dikontrol oleh sistem pengendalian manajemen guna mempermudah, mempercepat, dan mengurangi biaya."
  },
  {
@@ -384,6 +426,7 @@
   "pasal": "10",
   "ayat": null,
   "label": "UU 25/2009 Pasal 10",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 10: (1) Penyelenggara berkewajiban melaksanakan evaluasi terhadap kinerja pelaksana di lingkungan organisasi secara berkala dan berkelanjutan. (2) Berdasarkan hasil evaluasi sebagaimana dimaksud pada ayat (1), penyelenggara berkewajiban melakukan upaya peningkatan kapasitas pelaksana. (3) Evaluasi terhadap kinerja pelaksana sebagaimana dimaksud pada ayat (1) dilakukan dengan indikator yang jelas dan terukur dengan memperhatikan perbaikan prosedur dan/atau penyempurnaan organisasi sesuai dengan asas pelayanan publik dan peraturan perundang-undangan. Penjelasan: Secara berkala dan berkelanjutan merupakan periode yang dilakukan dalam waktu 3 (tiga) bulan, 6 (enam) bulan, 12 (dua belas) bulan, atau 24 (dua puluh empat) bulan sekali yang diatur sesuai dengan standar pelayanan yang ditetapkan."
  },
  {
@@ -393,6 +436,7 @@
   "pasal": "11",
   "ayat": null,
   "label": "UU 25/2009 Pasal 11",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 11: (1) Penyelenggara berkewajiban melakukan penyeleksian dan promosi pelaksana secara transparan, tidak diskriminatif, dan adil sesuai dengan peraturan perundang-undangan. (2) Penyelenggara wajib memberikan penghargaan kepada pelaksana yang memiliki prestasi kerja. (3) Penyelenggara wajib memberikan hukuman kepada pelaksana yang melakukan pelanggaran ketentuan internal penyelenggara. (4) Ketentuan lebih lanjut mengenai mekanisme pemberian penghargaan dan hukuman ditentukan oleh penyelenggara. Penjelasan: Ketentuan internal penyelenggara merupakan ketentuan yang mengatur peningkatan kinerja pelaksana, misalnya ketentuan disiplin, etika, prosedur, dan instruksi kerja."
  },
  {
@@ -402,6 +446,7 @@
   "pasal": "12",
   "ayat": null,
   "label": "UU 25/2009 Pasal 12",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 12: (1) Dalam rangka meningkatkan efisiensi dan efektivitas pelayanan, dapat dilakukan kerja sama antarpenyelenggara. (2) Kerja sama antarpenyelenggara sebagaimana dimaksud pada ayat (1) meliputi kegiatan yang berkaitan dengan teknis operasional pelayanan dan/atau pendukung pelayanan. (3) Dalam hal penyelenggara yang memiliki lingkup kewenangan dan tugas pelayanan publik tidak dapat dilakukan sendiri karena keterbatasan sumber daya dan/atau dalam keadaan darurat, penyelenggara dapat meminta bantuan kepada penyelenggara lain yang mempunyai kapasitas memadai. (4) Dalam keadaan darurat, permintaan penyelenggara lain wajib dipenuhi oleh penyelenggara pemberi bantuan sesuai dengan tugas dan fungsi organisasi penyelenggara yang bersangkutan berdasarkan peraturan perundang-undangan. Penjelasan: Teknis operasional pelayanan merupakan kegiatan yang terkait langsung dengan pelaksanaan pelayanan, antara lain penyediaan sumber daya pelayanan, seperti teknologi, peralatan dan sumber daya lain, serta standar operasional prosedur (SOP). Pendukung pelayanan merupakan kegiatan yang tidak terkait langsung dengan operasional pelayanan tetapi diperlukan dalam pelaksanaan pelayanan, antara lain penelitian dan pengembangan serta pendidikan dan pelatihan. Dalam keadaan darurat pemberi bantuan dapat mengeluarkan surat penugasan kepada pihak terkait untuk melaksanakan pemberian bantuan. Keadaan darurat merupakan keadaan yang ditetapkan oleh instansi yang bertanggung jawab. Dalam menetapkan kejadian sebagai keadaan darurat, dilakukan sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -411,6 +456,7 @@
   "pasal": "13",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 13 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 13 ayat (1): (1) Penyelenggara dapat melakukan kerja sama dalam bentuk penyerahan sebagian tugas penyelenggaraan pelayanan publik kepada pihak lain dengan ketentuan: a. perjanjian kerja sama penyelenggaraan pelayanan publik dituangkan sesuai dengan peraturan perundang-undangan dan dalam pelaksanaannya didasarkan pada standar pelayanan; b. penyelenggara berkewajiban menginformasikan perjanjian kerja sama kepada masyarakat; c. tanggung jawab pelaksanaan kerja sama berada pada penerima kerja sama, sedangkan tanggung jawab penyelenggaraan secara menyeluruh berada pada penyelenggara; d. informasi tentang identitas pihak lain dan identitas penyelenggara sebagai penanggung jawab kegiatan harus dicantumkan oleh penyelenggara pada tempat yang jelas dan mudah diketahui masyarakat; dan e. penyelenggara dan pihak lain wajib mencantumkan alamat tempat mengadu dan sarana untuk menampung keluhan masyarakat yang mudah diakses, antara lain telepon, pesan layanan singkat ( short message service (sms)), laman ( website ), pos-el (e-mail ), dan kotak pengaduan."
  },
  {
@@ -420,6 +466,7 @@
   "pasal": "13",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 13 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 13 ayat (2): (2) Pihak lain sebagaimana dimaksud pada ayat (1) wajib berbadan hukum Indonesia sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -429,6 +476,7 @@
   "pasal": "13",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 13 ayat (3)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 13 ayat (3): (3) Kerja sama sebagaimana dimaksud pada ayat (1) dan ayat (2) tidak menambah beban bagi masyarakat."
  },
  {
@@ -438,6 +486,7 @@
   "pasal": "13",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 13 ayat (4)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 13 ayat (4): (4) Selain kerja sama sebagaimana dimaksud pada ayat (1), penyelenggara dapat melakukan kerja sama tertentu dengan pihak lain untuk menyelenggarakan pelayanan publik."
  },
  {
@@ -447,6 +496,7 @@
   "pasal": "13",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 13 ayat (5)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 13 ayat (5): (5) Kerja sama sebagaimana dimaksud pada ayat (4) tidak boleh lebih dari 14 (empat belas) hari dan tidak boleh dilakukan pengulangan."
  },
  {
@@ -456,6 +506,7 @@
   "pasal": "13",
   "ayat": null,
   "label": "UU 25/2009 Pasal 13",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB III PEMBINA, ORGANISASI PENYELENGGARA, DAN PENATAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 13: Penjelasan: Penyerahan sebagian tugas merupakan pemberian sebagian tugas kepada pihak lain dari seluruh tugas penyelenggaraan pelayanan, kecuali yang menurut undang-undang harus dilaksanakan sendiri oleh penyelenggara, misalnya pelayanan KTP, SIM, paspor, sertifikat tanah, dan pelayanan perizinan lain. Pihak lain adalah pihak di luar penyelenggara yang diserahi atau diberi sebagian tugas oleh penyelenggara pelayanan. Pengertian kerja sama juga termasuk penunjukan operator pelaksana atau kontraktor yang diberi hak menjalankan fungsi penyelenggara, misalnya pengelolaan parkir dan air minum yang diserahkan kepada swasta. Materi perjanjian kerja sama yang wajib diinformasikan adalah hal-hal penting yang perlu diketahui oleh masyarakat, misalnya apa yang dikerjakan, siapa yang mengerjakan, jangka waktu kerja sama, dan pekerjaan yang dilaksanakan sesuai dengan standar pelayanan yang penginformasiannya merupakan bagian dari maklumat pelayanan. Informasi tentang identitas pihak lain dan identitas penyelenggara sebagai penanggung jawab kegiatan meliputi nama, alamat, telepon, pesan layanan singkat (short message service (sms)), dan laman ( website ). Tidak menambah beban bagi masyarakat dimaksudkan tidak memberikan tambahan biaya, prosedur yang berbelit, waktu penyelesaian yang lebih lama, atau hambatan akses. Kerja sama tertentu merupakan kerja sama yang tidak melalui prosedur sebagaimana dimaksud pada ayat (1) huruf a dan huruf b yang bukan bersifat darurat yang harus diselesaikan dalam waktu tertentu, misalnya pengamanan pada saat penerimaan tamu negara, transportasi pada masa liburan lebaran, dan pengamanan pada saat pemilihan umum."
  },
  {
@@ -465,6 +516,7 @@
   "pasal": "14",
   "ayat": null,
   "label": "UU 25/2009 Pasal 14",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IV HAK, KEWAJIBAN, DAN LARANGAN",
   "text": "UU 25/2009 Pasal 14: Penyelenggara memiliki hak: a. memberikan pelayanan tanpa dihambat pihak lain yang bukan tugasnya; b. melakukan kerja sama; c. mempunyai anggaran pembiayaan penyelenggaraan pelayananan publik; d. melakukan pembelaan terhadap pengaduan dan tuntutan yang tidak sesuai dengan kenyataan dalam penyelenggaraan pelayanan publik; dan e. menolak permintaan pelayanan yang bertentangan dengan peraturan perundang-undangan."
  },
  {
@@ -474,6 +526,7 @@
   "pasal": "15",
   "ayat": null,
   "label": "UU 25/2009 Pasal 15",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IV HAK, KEWAJIBAN, DAN LARANGAN",
   "text": "UU 25/2009 Pasal 15: Penyelenggara berkewajiban: a. menyusun dan menetapkan standar pelayanan; b. menyusun, menetapkan, dan memublikasikan maklumat pelayanan; c. menempatkan pelaksana yang kompeten; d. menyediakan sarana, prasarana, dan/atau fasilitas pelayanan publik yang mendukung terciptanya iklim pelayanan yang memadai; e. memberikan pelayanan yang berkualitas sesuai dengan asas penyelenggaraan pelayanan publik; f. melaksanakan pelayanan sesuai dengan standar pelayanan; g. berpartisipasi aktif dan mematuhi peraturan perundang-undangan yang terkait dengan penyelenggaraan pelayanan publik; h. memberikan pertanggungjawaban terhadap pelayanan yang diselenggarakan; i. membantu masyarakat dalam memahami hak dan tanggung jawabnya; j. bertanggung jawab dalam pengelolaan organisasi penyelenggara pelayanan publik; k. memberikan pertanggungjawaban sesuai dengan hukum yang berlaku apabila mengundurkan diri atau melepaskan tanggung jawab atas posisi atau jabatan; dan l. memenuhi panggilan atau mewakili organisasi untuk hadir atau melaksanakan perintah suatu tindakan hukum atas permintaan pejabat yang berwenang dari lembaga negara atau instansi pemerintah yang berhak, berwenang, dan sah sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -483,7 +536,8 @@
   "pasal": "16",
   "ayat": null,
   "label": "UU 25/2009 Pasal 16",
-  "text": "UU 25/2009 Pasal 16: Pelaksana berkewajiban: a. melakukan kegiatan pelayanan sesuai dengan penugasan yang diberikan oleh penyelenggara; b. memberikan pertanggungjawaban atas pelaksanaan pelayanan sesuai dengan peraturan perundang-undangan; c. memenuhi panggilan untuk hadir atau melaksanakan perintah suatu tindakan hukum atas permintaan pejabat yang berwenang dari lembaga negara atau instansi pemerintah yang berhak, berwenang, dan sah sesuai dengan peraturan perundang-undangan; d. memberikan pertanggungjawaban apabila mengundurkan diri atau melepaskan tanggung jawab sesuai dengan peraturan perundang- undangan; dan e. melakukan evaluasi dan membuat laporan keuangan dan kinerja kepada penyelenggara secara berkala."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IV HAK, KEWAJIBAN, DAN LARANGAN",
+  "text": "UU 25/2009 Pasal 16: Pelaksana berkewajiban: a. melakukan kegiatan pelayanan sesuai dengan penugasan yang diberikan oleh penyelenggara; b. memberikan pertanggungjawaban atas pelaksanaan pelayanan sesuai dengan peraturan perundang-undangan; c. memenuhi panggilan untuk hadir atau melaksanakan perintah suatu tindakan hukum atas permintaan pejabat yang berwenang dari lembaga negara atau instansi pemerintah yang berhak, berwenang, dan sah sesuai dengan peraturan perundang-undangan; d. memberikan pertanggungjawaban apabila mengundurkan diri atau melepaskan tanggung jawab sesuai dengan peraturan perundang-undangan; dan e. melakukan evaluasi dan membuat laporan keuangan dan kinerja kepada penyelenggara secara berkala."
  },
  {
   "id": 54,
@@ -492,6 +546,7 @@
   "pasal": "17",
   "ayat": null,
   "label": "UU 25/2009 Pasal 17",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IV HAK, KEWAJIBAN, DAN LARANGAN",
   "text": "UU 25/2009 Pasal 17: Pelaksana dilarang: a. merangkap sebagai komisaris atau pengurus organisasi usaha bagi pelaksana yang berasal dari lingkungan instansi pemerintah, badan usaha milik negara, dan badan usaha milik daerah; b. meninggalkan tugas dan kewajiban, kecuali mempunyai alasan yang jelas, rasional, dan sah sesuai dengan peraturan perundang-undangan; c. menambah pelaksana tanpa persetujuan penyelenggara; d. membuat perjanjian kerja sama dengan pihak lain tanpa persetujuan penyelenggara; dan e. melanggar asas penyelenggaraan pelayanan publik."
  },
  {
@@ -501,6 +556,7 @@
   "pasal": "18",
   "ayat": null,
   "label": "UU 25/2009 Pasal 18",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IV HAK, KEWAJIBAN, DAN LARANGAN",
   "text": "UU 25/2009 Pasal 18: Masyarakat berhak: a. mengetahui kebenaran isi standar pelayanan; b. mengawasi pelaksanaan standar pelayanan; c. mendapat tanggapan terhadap pengaduan yang diajukan; d. mendapat advokasi, perlindungan, dan/atau pemenuhan pelayanan; e. memberitahukan kepada pimpinan penyelenggara untuk memperbaiki pelayanan apabila pelayanan yang diberikan tidak sesuai dengan standar pelayanan; f. memberitahukan kepada pelaksana untuk memperbaiki pelayanan apabila pelayanan yang diberikan tidak sesuai dengan standar pelayanan; g. mengadukan pelaksana yang melakukan penyimpangan standar pelayanan dan/atau tidak memperbaiki pelayanan kepada penyelenggara dan ombudsman; h. mengadukan penyelenggara yang melakukan penyimpangan standar pelayanan dan/atau tidak memperbaiki pelayanan kepada pembina penyelenggara dan ombudsman; dan i. mendapat pelayanan yang berkualitas sesuai dengan asas dan tujuan pelayanan."
  },
  {
@@ -510,6 +566,7 @@
   "pasal": "19",
   "ayat": null,
   "label": "UU 25/2009 Pasal 19",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IV HAK, KEWAJIBAN, DAN LARANGAN",
   "text": "UU 25/2009 Pasal 19: Masyarakat berkewajiban: a. mematuhi dan memenuhi ketentuan sebagaimana dipersyaratkan dalam standar pelayanan; b. ikut menjaga terpeliharanya sarana, prasarana, dan/atau fasilitas pelayanan publik; dan c. berpartisipasi aktif dan mematuhi peraturan yang terkait dengan penyelenggaraan pelayanan publik."
  },
  {
@@ -519,6 +576,7 @@
   "pasal": "20",
   "ayat": null,
   "label": "UU 25/2009 Pasal 20",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 20: (1) Penyelenggara berkewajiban menyusun dan menetapkan standar pelayanan dengan memperhatikan kemampuan penyelenggara, kebutuhan masyarakat, dan kondisi lingkungan. (2) Dalam menyusun dan menetapkan standar pelayanan sebagaimana dimaksud pada ayat (1), penyelenggara wajib mengikutsertakan masyarakat dan pihak terkait. (3) Penyelenggara berkewajiban menerapkan standar pelayanan sebagaimana dimaksud pada ayat (1). (4) Pengikutsertaan masyarakat dan pihak terkait sebagaimana dimaksud pada ayat (2) dilakukan dengan prinsip tidak diskriminatif, terkait langsung dengan jenis pelayanan, memiliki kompetensi dan mengutamakan musyawarah, serta memperhatikan keberagaman. (5) Penyusunan standar pelayanan sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan dengan pedoman tertentu yang diatur lebih lanjut dalam peraturan pemerintah. Penjelasan: Kemampuan penyelenggara berupa dukungan pendanaan, pelaksana, sarana, prasarana, dan/atau fasilitas pelayanan. Pihak terkait merupakan pihak yang dianggap kompeten dalam memberikan masukan terhadap penyusunan standar pelayanan. Keberagaman berupa pengikutsertaan masyarakat yang mewakili berbagai unsur dan profesi, antara lain tokoh masyarakat, akademisi, dunia usaha, dan lembaga swadaya masyarakat."
  },
  {
@@ -528,7 +586,8 @@
   "pasal": "21",
   "ayat": null,
   "label": "UU 25/2009 Pasal 21",
-  "text": "UU 25/2009 Pasal 21: Komponen standar pelayanan sekurang-kurangnya meliputi: a. dasar hukum; b. persyaratan; c. sistem, mekanisme, dan prosedur; d. jangka waktu penyelesaian; e. biaya/tarif; f. produk pelayanan; g. sarana, prasarana, dan/atau fasilitas; h. kompetensi pelaksana; i. pengawasan internal; j. penanganan pengaduan, saran, dan masukan; k. jumlah pelaksana; l. jaminan pelayanan yang memberikan kepastian pelayanan dilaksanakan sesuai dengan standar pelayanan; m. jaminan keamanan dan keselamatan pelayanan dalam bentuk komitmen untuk memberikan rasa aman, bebas dari bahaya, dan risiko keragu- raguan; dan n. evaluasi kinerja pelaksana. Penjelasan: Peraturan perundang-undangan yang menjadi dasar penyelenggaraan pelayanan. Syarat yang harus dipenuhi dalam pengurusan suatu jenis pelayanan, baik persyaratan teknis maupun administratif. Tata cara pelayanan yang dibakukan bagi pemberi dan penerima pelayanan, termasuk pengaduan. Jangka waktu yang diperlukan untuk menyelesaikan seluruh proses pelayanan dari setiap jenis pelayanan. Ongkos yang dikenakan kepada penerima layanan dalam mengurus dan/atau memperoleh pelayanan dari penyelenggara yang besarnya ditetapkan berdasarkan kesepakatan antara penyelenggara dan masyarakat. Hasil pelayanan yang diberikan dan diterima sesuai dengan ketentuan yang telah ditetapkan. Peralatan dan fasilitas yang diperlukan dalam penyelenggaraan pelayanan, termasuk peralatan dan fasilitas pelayanan bagi kelompok rentan. Kemampuan yang harus dimiliki oleh pelaksana meliputi pengetahuan, keahlian, keterampilan, dan pengalaman. Pengendalian yang dilakukan oleh pimpinan satuan kerja atau atasan langsung pelaksana. Tata cara pelaksanaan penanganan pengaduan dan tindak lanjut. Tersedianya pelaksana sesuai dengan beban kerja. Kepastian memberikan rasa aman dan bebas dari bahaya, risiko, dan keragu-raguan. Penilaian untuk mengetahui seberapa jauh pelaksanaan kegiatan sesuai dengan standar pelayanan."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
+  "text": "UU 25/2009 Pasal 21: Komponen standar pelayanan sekurang-kurangnya meliputi: a. dasar hukum; b. persyaratan; c. sistem, mekanisme, dan prosedur; d. jangka waktu penyelesaian; e. biaya/tarif; f. produk pelayanan; g. sarana, prasarana, dan/atau fasilitas; h. kompetensi pelaksana; i. pengawasan internal; j. penanganan pengaduan, saran, dan masukan; k. jumlah pelaksana; l. jaminan pelayanan yang memberikan kepastian pelayanan dilaksanakan sesuai dengan standar pelayanan; m. jaminan keamanan dan keselamatan pelayanan dalam bentuk komitmen untuk memberikan rasa aman, bebas dari bahaya, dan risiko keragu-raguan; dan n. evaluasi kinerja pelaksana. Penjelasan: Peraturan perundang-undangan yang menjadi dasar penyelenggaraan pelayanan. Syarat yang harus dipenuhi dalam pengurusan suatu jenis pelayanan, baik persyaratan teknis maupun administratif. Tata cara pelayanan yang dibakukan bagi pemberi dan penerima pelayanan, termasuk pengaduan. Jangka waktu yang diperlukan untuk menyelesaikan seluruh proses pelayanan dari setiap jenis pelayanan. Ongkos yang dikenakan kepada penerima layanan dalam mengurus dan/atau memperoleh pelayanan dari penyelenggara yang besarnya ditetapkan berdasarkan kesepakatan antara penyelenggara dan masyarakat. Hasil pelayanan yang diberikan dan diterima sesuai dengan ketentuan yang telah ditetapkan. Peralatan dan fasilitas yang diperlukan dalam penyelenggaraan pelayanan, termasuk peralatan dan fasilitas pelayanan bagi kelompok rentan. Kemampuan yang harus dimiliki oleh pelaksana meliputi pengetahuan, keahlian, keterampilan, dan pengalaman. Pengendalian yang dilakukan oleh pimpinan satuan kerja atau atasan langsung pelaksana. Tata cara pelaksanaan penanganan pengaduan dan tindak lanjut. Tersedianya pelaksana sesuai dengan beban kerja. Kepastian memberikan rasa aman dan bebas dari bahaya, risiko, dan keragu-raguan. Penilaian untuk mengetahui seberapa jauh pelaksanaan kegiatan sesuai dengan standar pelayanan."
  },
  {
   "id": 59,
@@ -537,6 +596,7 @@
   "pasal": "22",
   "ayat": null,
   "label": "UU 25/2009 Pasal 22",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 22: (1) Penyelenggara berkewajiban menyusun dan menetapkan maklumat pelayanan yang merupakan pernyataan kesanggupan penyelenggara dalam melaksanakan pelayanan sesuai dengan standar pelayanan sebagaimana dimaksud dalam Pasal 21. (2) Maklumat pelayanan sebagaimana dimaksud pada ayat (1) wajib dipublikasikan secara jelas dan luas. Penjelasan: Dipublikasikan secara jelas dan luas merupakan penginformasian kepada khalayak sehingga mudah diketahui, dilihat, dibaca, dan diakses."
  },
  {
@@ -546,6 +606,7 @@
   "pasal": "23",
   "ayat": null,
   "label": "UU 25/2009 Pasal 23",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 23: (1) Dalam rangka memberikan dukungan informasi terhadap penyelenggaraan pelayanan publik perlu diselenggarakan sistem informasi yang bersifat nasional. (2) Menteri mengelola sistem informasi yang bersifat nasional. (3) Sistem informasi sebagaimana dimaksud pada ayat (2) berisi semua informasi pelayanan publik yang berasal dari penyelenggara pada setiap tingkatan. (4) Penyelenggara berkewajiban mengelola sistem informasi yang terdiri atas sistem informasi elektronik atau nonelektronik, sekurang-kurangnya meliputi: a. profil penyelenggara ; b. profil pelaksana; c. standar pelayanan; d. maklumat pelayanan; e. pengelolaan pengaduan; dan f. penilaian kinerja (5) Penyelenggara berkewajiban menyediakan informasi sebagaimana dimaksud pada ayat (4) kepada masyarakat secara terbuka dan mudah diakses. Penjelasan: Sistem informasi yang bersifat nasional berisi informasi seluruh penyelenggaraan pelayanan yang diperlukan untuk merumuskan kebijakan nasional tentang pelayanan publik. Sistem informasi elektronik merupakan penerapan teknologi informasi yang berbasis jaringan telekomunikasi dan media elektronik, yang berfungsi merancang, memroses, menganalisis, menampilkan, dan/atau menyebarkan informasi elektronik. Profil penyelenggara meliputi nama, penanggung jawab, pelaksana, struktur organisasi, anggaran penyelenggaraan, alamat pengaduan, nomor telepon, dan pos-el ( email ). Profil pelaksana meliputi pelaksana yang bertanggung jawab, pelaksana, anggaran pelaksanaan, alamat pengaduan, nomor telepon, dan pos-el ( email ). Standar pelayanan berisi informasi yang lengkap tentang keterangan yang menjelaskan lebih rinci isi standar pelayanan tersebut. Pengelolaan pengaduan merupakan proses penanganan pengaduan mulai dari tahap penyeleksian, penelaahan, dan pengklasifikasian sampai dengan kepastian penyelesaian pengaduan. Penilaian kinerja merupakan hasil pelaksanaan penilaian penyelenggaraan pelayanan yang dilakukan oleh penyelenggara sendiri, bersama dengan pihak lain, atau oleh pihak lain atas permintaan penyelenggara untuk mengetahui gambaran kinerja pelayanan dengan menggunakan metode penilaian tertentu."
  },
  {
@@ -555,6 +616,7 @@
   "pasal": "24",
   "ayat": null,
   "label": "UU 25/2009 Pasal 24",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 24: Dokumen, akta, dan sejenisnya yang berupa produk elektronik atau nonelektronik dalam penyelenggaraan pelayanan publik dinyatakan sah sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -564,7 +626,8 @@
   "pasal": "25",
   "ayat": null,
   "label": "UU 25/2009 Pasal 25",
-  "text": "UU 25/2009 Pasal 25: (1) Penyelenggara dan pelaksana berkewajiban mengelola sarana, prasarana, dan/atau fasilitas pelayanan publik secara efektif, efisien, transparan, akuntabel, dan berkesinambungan serta bertanggung jawab terhadap pemeliharaan dan/atau penggantian sarana, prasarana, dan/atau fasilitas pelayanan publik. (2) Pelaksana wajib memberikan laporan kepada penyelenggara mengenai kondisi dan kebutuhan sarana, prasarana, dan/atau fasilitas pelayanan publik serta pelaksana sesuai dengan tuntutan kebutuhan standar pelayanan. (3) Atas laporan kondisi dan kebutuhan sebagaimana dimaksud pada ayat (2), penyelenggara melakukan analisis dan menyusun daftar kebutuhan sarana, prasarana, dan/atau fasilitas pelayanan publik dan pelaksana. (4) Atas analisis dan daftar kebutuhan sebagaimana dimaksud pada ayat (3), penyelenggara melakukan pengadaan sesuai dengan peraturan perundang- undangan dengan mempertimbangkan prinsip efektivitas, efisiensi, transparansi, akuntabilitas, dan berkesinambungan. Penjelasan: Dalam melakukan pengelolaan sarana, prasarana, dan/atau fasilitas pelayanan, penyelenggara melaksanakan perencanaan, pengadaan, pemeliharaan serta inventarisasi sarana, prasarana, dan/atau fasilitas pelayanan secara sistematis, transparan, lengkap, dan akurat. Pelaksana yang wajib memberikan laporan adalah pejabat yang bertanggung jawab memberikan laporan kepada penyelenggara."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
+  "text": "UU 25/2009 Pasal 25: (1) Penyelenggara dan pelaksana berkewajiban mengelola sarana, prasarana, dan/atau fasilitas pelayanan publik secara efektif, efisien, transparan, akuntabel, dan berkesinambungan serta bertanggung jawab terhadap pemeliharaan dan/atau penggantian sarana, prasarana, dan/atau fasilitas pelayanan publik. (2) Pelaksana wajib memberikan laporan kepada penyelenggara mengenai kondisi dan kebutuhan sarana, prasarana, dan/atau fasilitas pelayanan publik serta pelaksana sesuai dengan tuntutan kebutuhan standar pelayanan. (3) Atas laporan kondisi dan kebutuhan sebagaimana dimaksud pada ayat (2), penyelenggara melakukan analisis dan menyusun daftar kebutuhan sarana, prasarana, dan/atau fasilitas pelayanan publik dan pelaksana. (4) Atas analisis dan daftar kebutuhan sebagaimana dimaksud pada ayat (3), penyelenggara melakukan pengadaan sesuai dengan peraturan perundang-undangan dengan mempertimbangkan prinsip efektivitas, efisiensi, transparansi, akuntabilitas, dan berkesinambungan. Penjelasan: Dalam melakukan pengelolaan sarana, prasarana, dan/atau fasilitas pelayanan, penyelenggara melaksanakan perencanaan, pengadaan, pemeliharaan serta inventarisasi sarana, prasarana, dan/atau fasilitas pelayanan secara sistematis, transparan, lengkap, dan akurat. Pelaksana yang wajib memberikan laporan adalah pejabat yang bertanggung jawab memberikan laporan kepada penyelenggara."
  },
  {
   "id": 63,
@@ -573,6 +636,7 @@
   "pasal": "26",
   "ayat": null,
   "label": "UU 25/2009 Pasal 26",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 26: Penyelenggara dilarang memberikan izin dan/atau membiarkan pihak lain menggunakan sarana, prasarana, dan/atau fasilitas pelayanan publik yang mengakibatkan sarana, prasarana, dan/atau fasilitas pelayanan publik tidak berfungsi atau tidak sesuai dengan peruntukannya."
  },
  {
@@ -582,6 +646,7 @@
   "pasal": "27",
   "ayat": null,
   "label": "UU 25/2009 Pasal 27",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 27: (1) Saham penyelenggara yang berbentuk badan usaha milik negara dan badan usaha milik daerah yang berkaitan dengan pelayanan publik dilarang dipindahtangankan dalam keadaan apa pun, baik langsung maupun tidak langsung melalui penjualan, penjaminan atau hal-hal yang mengakibatkan beralihnya kekuasaan menjalankan korporasi atau hilangnya hak-hak yang menjadi milik korporasi sebagaimana diatur dalam peraturan perundang-undangan. (2) Perbuatan sebagaimana dimaksud pada ayat (1) dinyatakan batal demi hukum. Penjelasan: Batal demi hukum merupakan perjanjian yang batal sejak awal diadakan atau tidak memiliki akibat hukum."
  },
  {
@@ -591,6 +656,7 @@
   "pasal": "28",
   "ayat": null,
   "label": "UU 25/2009 Pasal 28",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 28: (1) Penyelenggara yang bermaksud melakukan perbaikan sarana, prasarana, dan/atau fasilitas pelayanan publik wajib mengumumkan dan mencantumkan batas waktu penyelesaian pekerjaan secara jelas dan terbuka. (2) Perbaikan sarana, prasarana, dan/atau fasilitas pelayanan publik sebagaimana dimaksud pada ayat (1) dilarang mengakibatkan terhentinya kegiatan pelayanan publik. (3) Pengumuman oleh penyelenggara harus dilakukan selambat-lambatnya 30 (tiga puluh) hari kalender sebelum pelaksanaan pekerjaan dimulai dengan memasang tanda yang memuat nama kegiatan, nama dan alamat penanggung jawab, waktu kegiatan, alamat pengaduan berupa nomor telepon, nomor tujuan pesan layanan singkat ( short message service (sms)), laman ( website ), pos-el (email ), dan kotak pengaduan. (4) Penyelenggara dan pelaksana yang tidak melakukan kewajiban sebagaimana dimaksud pada ayat (1) dinyatakan telah melakukan kelalaian. Penjelasan: Ketentuan ini tidak berlaku dalam keadaan kuasa kahar (force majeure) , misalnya kerusuhan massa, huru-hara politik, perang, bencana alam, dan kendala lapangan yang tidak bisa diatasi."
  },
  {
@@ -600,6 +666,7 @@
   "pasal": "29",
   "ayat": null,
   "label": "UU 25/2009 Pasal 29",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 29: (1) Penyelenggara berkewajiban memberikan pelayanan dengan perlakuan khusus kepada anggota masyarakat tertentu sesuai dengan peraturan perundang-undangan. (2) Sarana, prasarana, dan/atau fasilitas pelayanan publik dengan perlakuan khusus sebagaimana dimaksud pada ayat (1) dilarang digunakan oleh orang yang tidak berhak. Penjelasan: Masyarakat tertentu merupakan kelompok rentan, antara lain penyandang cacat, lanjut usia, wanita hamil, anak-anak, korban bencana alam, dan korban bencana sosial. Perlakuan khusus kepada masyarakat tertentu diberikan tanpa tambahan biaya."
  },
  {
@@ -609,6 +676,7 @@
   "pasal": "30",
   "ayat": null,
   "label": "UU 25/2009 Pasal 30",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 30: (1) Penyelenggara dapat menyediakan pelayanan berjenjang secara transparan, akuntabel, dan sesuai dengan standar pelayanan serta peraturan perundang-undangan. (2) Pelayanan berjenjang sebagaimana dimaksud pada ayat (1), harus mematuhi ketentuan tentang proporsi akses dan pelayanan kepada kelompok masyarakat berdasarkan asas persamaan perlakuan, keterbukaan, serta keterjangkauan masyarakat. (3) Ketentuan mengenai proporsi akses dan kategori kelompok masyarakat sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dalam peraturan pemerintah. Penjelasan: Pelayanan berjenjang merupakan pelayanan yang diberikan kepada masyarakat sesuai dengan kemampuan ekonomi masyarakat agar pelayanan lebih nyaman, baik, dan adil. Proporsi akses merupakan perbandingan persentase penyediaan kelas pelayanan secara berjenjang kepada kelompok masyarakat pada setiap jenis pelayanan."
  },
  {
@@ -618,6 +686,7 @@
   "pasal": "31",
   "ayat": null,
   "label": "UU 25/2009 Pasal 31",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 31: (1) Biaya/tarif pelayanan publik pada dasarnya merupakan tanggung jawab negara dan/atau masyarakat. (2) Biaya/tarif pelayanan publik yang merupakan tanggung jawab negara sebagaimana dimaksud pada ayat (1) dibebankan kepada negara apabila diwajibkan dalam peraturan perundang-undangan. (3) Biaya/tarif pelayanan publik selain yang diwajibkan oleh peraturan perundang-undangan sebagaimana dimaksud pada ayat (2) dibebankan kepada penerima pelayanan publik. (4) Penentuan biaya/tarif pelayanan publik sebagaimana dimaksud pada ayat (2) dan ayat (3) ditetapkan dengan persetujuan Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dan berdasarkan peraturan perundang-undangan. Penjelasan: Pelayanan publik yang diwajibkan oleh peraturan perundang-undangan yang biaya/tarif pelayanannya dibebankan kepada negara, antara lain kartu tanda penduduk dan akta kelahiran."
  },
  {
@@ -627,6 +696,7 @@
   "pasal": "32",
   "ayat": null,
   "label": "UU 25/2009 Pasal 32",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 32: (1) Penyelenggara berhak mendapatkan alokasi anggaran sesuai dengan tingkat kebutuhan pelayanan. (2) Selain alokasi anggaran sebagaimana dimaksud pada ayat (1), penyelenggara dapat memperoleh anggaran dari pendapatan hasil pelayanan publik."
  },
  {
@@ -636,7 +706,8 @@
   "pasal": "33",
   "ayat": null,
   "label": "UU 25/2009 Pasal 33",
-  "text": "UU 25/2009 Pasal 33: (1) Dalam hal penyelenggaraan pelayanan publik dilakukan oleh institusi penyelenggara negara dan lembaga independen yang dibentuk berdasarkan undang-undang, negara wajib mengalokasikan anggaran yang memadai melalui anggaran pendapatan dan belanja negara atau anggaran pendapatan dan belanja daerah. (2) Korporasi dan/atau badan hukum yang menyelenggarakan pelayanan publik wajib mengalokasikan anggaran yang memadai secara proporsional untuk peningkatan kualitas pelayanan publik. (3) Penyelenggara dilarang membiayai kegiatan lain dengan menggunakan alokasi anggaran yang diperuntukkan pelayanan publik. Penjelasan: Lembaga independen merupakan lembaga yang dibentuk berdasarkan undang-undang, antara lain Komnas HAM, Komisi Perlindungan Anak, Komisi Pengawas Persaingan Usaha, Komisi Penyiaran Indonesia, Komisi Pemberantasan Korupsi, dan lembaga yang oleh peraturan perundang- undangan ditetapkan sebagai lembaga yang menyelenggarakan pelayanan publik."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
+  "text": "UU 25/2009 Pasal 33: (1) Dalam hal penyelenggaraan pelayanan publik dilakukan oleh institusi penyelenggara negara dan lembaga independen yang dibentuk berdasarkan undang-undang, negara wajib mengalokasikan anggaran yang memadai melalui anggaran pendapatan dan belanja negara atau anggaran pendapatan dan belanja daerah. (2) Korporasi dan/atau badan hukum yang menyelenggarakan pelayanan publik wajib mengalokasikan anggaran yang memadai secara proporsional untuk peningkatan kualitas pelayanan publik. (3) Penyelenggara dilarang membiayai kegiatan lain dengan menggunakan alokasi anggaran yang diperuntukkan pelayanan publik. Penjelasan: Lembaga independen merupakan lembaga yang dibentuk berdasarkan undang-undang, antara lain Komnas HAM, Komisi Perlindungan Anak, Komisi Pengawas Persaingan Usaha, Komisi Penyiaran Indonesia, Komisi Pemberantasan Korupsi, dan lembaga yang oleh peraturan perundang-undangan ditetapkan sebagai lembaga yang menyelenggarakan pelayanan publik."
  },
  {
   "id": 71,
@@ -645,6 +716,7 @@
   "pasal": "34",
   "ayat": null,
   "label": "UU 25/2009 Pasal 34",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 34: Pelaksana dalam menyelenggarakan pelayanan publik harus berperilaku sebagai berikut: a. adil dan tidak diskriminatif; b. cermat; c. santun dan ramah; d. tegas, andal, dan tidak memberikan putusan yang berlarut-larut; e. profesional; f. tidak mempersulit; g. patuh pada perintah atasan yang sah dan wajar; h. menjunjung tinggi nilai-nilai akuntabilitas dan integritas institusi penyelenggara; i. tidak membocorkan informasi atau dokumen yang wajib dirahasiakan sesuai dengan peraturan perundang-undangan; j. terbuka dan mengambil langkah yang tepat untuk menghindari benturan kepentingan; k. tidak menyalahgunakan sarana dan prasarana serta fasilitas pelayanan publik; l. tidak memberikan informasi yang salah atau menyesatkan dalam menanggapi permintaan informasi serta proaktif dalam memenuhi kepentingan masyarakat; m. tidak menyalahgunakan informasi, jabatan, dan/atau kewenangan yang dimiliki; n. sesuai dengan kepantasan; dan o. tidak menyimpang dari prosedur."
  },
  {
@@ -654,6 +726,7 @@
   "pasal": "35",
   "ayat": null,
   "label": "UU 25/2009 Pasal 35",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 35: (1) Pengawasan penyelenggaraan pelayanan publik dilakukan oleh pengawas internal dan pengawas eksternal. (2) Pengawasan internal penyelenggaraan pelayanan publik dilakukan melalui: a. pengawasan oleh atasan langsung sesuai dengan peraturan perundang-undangan; dan b. pengawasan oleh pengawas fungsional sesuai dengan peraturan perundang-undangan (3) Pengawasan eksternal penyelenggaraan pelayanan publik dilakukan melalui: a. pengawasan oleh masyarakat berupa laporan atau pengaduan masyarakat dalam penyelenggaraan pelayanan publik; b. pengawasan oleh ombudsman sesuai dengan peraturan perundang-undangan; dan c. pengawasan oleh Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota."
  },
  {
@@ -663,6 +736,7 @@
   "pasal": "36",
   "ayat": null,
   "label": "UU 25/2009 Pasal 36",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 36: (1) Penyelenggara berkewajiban menyediakan sarana pengaduan dan menugaskan pelaksana yang kompeten dalam pengelolaan pengaduan. (2) Penyelenggara berkewajiban mengelola pengaduan yang berasal dari penerima pelayanan, rekomendasi ombudsman, Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, dan Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dalam batas waktu tertentu. (3) Penyelenggara berkewajiban menindaklanjuti hasil pengelolaan pengaduan sebagaimana dimaksud pada ayat (2). (4) Penyelenggara berkewajiban mengumumkan nama dan alamat penanggung jawab pengelola pengaduan serta sarana pengaduan yang disediakan. Penjelasan: Mengelola pengaduan merupakan proses penanganan pengaduan mulai dari tahap penyeleksian, penelaahan, dan pengklasifikasian sampai dengan kepastian penyelesaian pengaduan. Menindaklanjuti merupakan penyelesaian pengaduan sampai tuntas, termasuk kejelasan hasil, seperti sanksi kepada pelaksana, pengubahan pengaturan, dan penerbitan dokumen yang diminta pengadu. Sarana pengaduan, antara lain nomor telepon, pesan layanan singkat ( short message service (sms)), laman (website ), pos-el (email), dan kotak pengaduan."
  },
  {
@@ -672,6 +746,7 @@
   "pasal": "37",
   "ayat": null,
   "label": "UU 25/2009 Pasal 37",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 37: (1) Penyelenggara berkewajiban menyusun mekanisme pengelolaan pengaduan dari penerima pelayanan dengan mengedepankan asas penyelesaian yang cepat dan tuntas. (2) Materi dan mekanisme pengelolaan pengaduan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut oleh penyelenggara. (3) Materi pengelolaan pengaduan sebagaimana dimaksud pada ayat (2) sekurang-kurangnya meliputi: a. identitas pengadu; b. prosedur pengelolaan pengaduan; c. penentuan pelaksana yang mengelola pengaduan; d. prioritas penyelesaian pengaduan; e. pelaporan proses dan hasil pengelolaan pengaduan kepada atasan pelaksana; f. rekomendasi pengelolaan pengaduan; g. penyampaian hasil pengelolaan pengaduan kepada pihak terkait; h. pemantauan dan evaluasi pengelolaan pengaduan; i. dokumentasi dan statistik pengelolaan pengaduan; dan j. pencantuman nama dan alamat penanggung jawab serta sarana pengaduan yang mudah diakses."
  },
  {
@@ -681,6 +756,7 @@
   "pasal": "38",
   "ayat": null,
   "label": "UU 25/2009 Pasal 38",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB V PENYELENGGARAAN PELAYANAN PUBLIK",
   "text": "UU 25/2009 Pasal 38: (1) Penyelenggara berkewajiban melakukan penilaian kinerja penyelenggaraan pelayanan publik secara berkala. (2) Penilaian kinerja sebagaimana dimaksud pada ayat (1) dilakukan dengan menggunakan indikator kinerja berdasarkan standar pelayanan. Penjelasan: Berkala adalah secara rutin, teratur, dan dalam jangka waktu tertentu sekurang-kurangnya 1 (satu) kali dalam setahun. Indikator kinerja merupakan ukuran atau alat penunjuk yang digunakan untuk menilai kinerja."
  },
  {
@@ -690,6 +766,7 @@
   "pasal": "39",
   "ayat": null,
   "label": "UU 25/2009 Pasal 39",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VI PERAN SERTA MASYARAKAT",
   "text": "UU 25/2009 Pasal 39: (1) Peran serta masyarakat dalam penyelenggaraan pelayanan publik dimulai sejak penyusunan standar pelayanan sampai dengan evaluasi dan pemberian penghargaan. (2) Peran serta masyarakat sebagaimana dimaksud pada ayat (1) diwujudkan dalam bentuk kerja sama, pemenuhan hak dan kewajiban masyarakat, serta peran aktif dalam penyusunan kebijakan pelayanan publik. (3) Masyarakat dapat membentuk lembaga pengawasan pelayanan publik. (4) Tata cara pengikutsertaan masyarakat dalam penyelenggaraan pelayanan publik diatur lebih lanjut dalam peraturan pemerintah. Penjelasan: Lembaga sebagaimana dimaksud ayat ini dapat dibentuk pada tingkat nasional maupun daerah."
  },
  {
@@ -699,7 +776,8 @@
   "pasal": "40",
   "ayat": null,
   "label": "UU 25/2009 Pasal 40",
-  "text": "UU 25/2009 Pasal 40: (1) Masyarakat berhak mengadukan penyelenggaraan pelayanan publik kepada penyelenggara, ombudsman, dan/atau Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota. (2) Masyarakat yang melakukan pengaduan sebagaimana dimaksud pada ayat (1) dijamin hak- haknya oleh peraturan perundang-undangan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dilakukan terhadap: a. penyelenggara yang tidak melaksanakan kewajiban dan/atau melanggar larangan; dan b. pelaksana yang memberi pelayanan yang tidak sesuai dengan standar pelayanan."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
+  "text": "UU 25/2009 Pasal 40: (1) Masyarakat berhak mengadukan penyelenggaraan pelayanan publik kepada penyelenggara, ombudsman, dan/atau Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota. (2) Masyarakat yang melakukan pengaduan sebagaimana dimaksud pada ayat (1) dijamin hak-haknya oleh peraturan perundang-undangan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dilakukan terhadap: a. penyelenggara yang tidak melaksanakan kewajiban dan/atau melanggar larangan; dan b. pelaksana yang memberi pelayanan yang tidak sesuai dengan standar pelayanan."
  },
  {
   "id": 78,
@@ -708,6 +786,7 @@
   "pasal": "41",
   "ayat": null,
   "label": "UU 25/2009 Pasal 41",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 41: (1) Atasan satuan kerja penyelenggara berwenang menjatuhkan sanksi kepada satuan kerja penyelenggara yang tidak memenuhi kewajiban dan/atau melanggar larangan sebagaimana dimaksud dalam Pasal 40 ayat (3) huruf a. (2) Atasan pelaksana menjatuhkan sanksi kepada pelaksana yang melakukan pelanggaran sebagaimana dimaksud dalam Pasal 40 ayat (3) huruf b. (3) Pemberian sanksi sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan berdasarkan aduan masyarakat dan/atau berdasarkan kewenangan yang dimiliki atasan sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -717,6 +796,7 @@
   "pasal": "42",
   "ayat": null,
   "label": "UU 25/2009 Pasal 42",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 42: (1) Pengaduan sebagaimana dimaksud dalam Pasal 40 diajukan oleh setiap orang yang dirugikan atau oleh pihak lain yang menerima kuasa untuk mewakilinya. (2) Pengaduan sebagaimana dimaksud pada ayat (1) dilakukan paling lambat 30 (tiga puluh) hari sejak pengadu menerima pelayanan. (3) Pengaduan disampaikan secara tertulis memuat: a. nama dan alamat lengkap; b. uraian pelayanan yang tidak sesuai dengan standar pelayanan dan uraian kerugian materiel atau immateriel yang diderita; c. permintaan penyelesaian yang diajukan; dan d. tempat, waktu penyampaian, dan tanda tangan. (4) Pengadu dapat memasukkan tuntutan ganti rugi dalam surat pengaduannya sebagaimana dimaksud pada ayat (3). (5) Dalam keadaan tertentu, nama dan identitas pengadu dapat dirahasiakan."
  },
  {
@@ -726,6 +806,7 @@
   "pasal": "43",
   "ayat": null,
   "label": "UU 25/2009 Pasal 43",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 43: (1) Pengaduan sebagaimana dimaksud dalam Pasal 42 ayat (3) dapat disertai dengan bukti-bukti sebagai pendukung pengaduannya. (2) Dalam hal pengadu membutuhkan dokumen terkait dengan pengaduannya dari penyelenggara dan/atau pelaksana untuk mendukung pembuktian sebagaimana dimaksud pada ayat (1), penyelenggara dan/atau pelaksana wajib memberikannya. Penjelasan: Dalam hal penyelenggara dapat membuktikan bahwa materi aduan tidak benar atau perbuatan penyelenggara tidak salah atau tidak melanggar, pengadu dapat diberi dokumen pembuktian."
  },
  {
@@ -735,6 +816,7 @@
   "pasal": "44",
   "ayat": null,
   "label": "UU 25/2009 Pasal 44",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 44: (1) Penyelenggara dan/atau ombudsman wajib memberikan tanda terima pengaduan. (2) Tanda terima pengaduan sebagaimana dimaksud pada ayat (1) sekurang-kurangnya memuat: a. identitas pengadu secara lengkap; b. uraian pelayanan yang tidak sesuai dengan standar pelayanan; c. tempat dan waktu penerimaan pengaduan; dan d. tanda tangan serta nama pejabat/pegawai yang menerima pengaduan. (3) Penyelenggara dan/atau ombudsman wajib menanggapi pengaduan masyarakat paling lambat 14 (empat belas) hari sejak pengaduan diterima yang sekurang-kurangnya berisi informasi lengkap atau tidak lengkapnya materi aduan sebagaimana dimaksud dalam Pasal 42 ayat (3). (4) Dalam hal materi aduan tidak lengkap, pengadu melengkapi materi aduannya selambat-lambatnya 30 (tiga puluh) hari terhitung sejak menerima tanggapan dari penyelenggara atau ombudsman sebagaimana diinformasikan oleh pihak penyelenggara dan/atau ombudsman. (5) Dalam hal berkas pengaduan tidak dilengkapi dalam waktu sebagaimana dimaksud pada ayat (4), pengadu dianggap mencabut pengaduannya. Penjelasan: Dalam hal pengadu tidak dapat melengkapi materi aduan dalam batas waktu yang ditentukan, pengaduan dinyatakan batal."
  },
  {
@@ -744,6 +826,7 @@
   "pasal": "45",
   "ayat": null,
   "label": "UU 25/2009 Pasal 45",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 45: (1) Pengaduan terhadap pelaksana ditujukan kepada atasan pelaksana. (2) Pengaduan terhadap penyelenggara sebagaimana dimaksud dalam Pasal 5 ayat (3) huruf a dan huruf b, ayat (4) huruf a dan huruf b, serta ayat (7) huruf a ditujukan kepada atasan satuan kerja penyelenggara. (3) Pengaduan terhadap penyelenggara yang berbentuk korporasi dan lembaga independen sebagaimana dimaksud dalam Pasal 5 ayat (3) huruf c, ayat (4) huruf c, dan ayat (7) huruf b ditujukan kepada pejabat yang bertanggung jawab pada instansi pemerintah yang memberikan misi atau penugasan. Penjelasan: Atasan pelaksana sebagai pihak yang bertanggung jawab dan sekaligus memiliki wewenang untuk menjatuhkan sanksi kepada pelaksana yang menjadi bawahannya. Atasan pelaksana sebagaimana dimaksud dalam ayat ini juga berlaku untuk korporasi."
  },
  {
@@ -753,6 +836,7 @@
   "pasal": "46",
   "ayat": null,
   "label": "UU 25/2009 Pasal 46",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 46: (1) Ombudsman wajib menerima dan berwenang memproses pengaduan dari masyarakat mengenai penyelenggaraan pelayanan publik sesuai dengan undang-undang ini. (2) Ombudsman wajib menyelesaikan pengaduan masyarakat apabila pengadu menghendaki penyelesaian pengaduan tidak dilakukan oleh penyelenggara. (3) Ombudsman wajib membentuk perwakilan di daerah yang bersifat hierarkis untuk mendukung tugas dan fungsi ombudsman dalam kegiatan pelayanan publik. (4) Pembentukan perwakilan ombudsman di daerah sebagaimana dimaksud pada ayat (3) dilakukan paling lambat 3 (tiga) tahun sejak undang-undang ini diundangkan. (5) Ombudsman wajib melakukan mediasi dan konsiliasi dalam menyelesaikan pengaduan atas permintaan para pihak. (6) Penyelesaian pengaduan sebagaimana dimaksud pada ayat (2) dapat dilakukan oleh perwakilan ombudsman di daerah. (7) Mekanisme dan tata cara penyelesaian pengaduan oleh ombudsman diatur lebih lanjut dalam peraturan ombudsman. Penjelasan: Kewajiban Ombudsman sebagaimana dimaksud dalam Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia juga meliputi bidang-bidang pelayanan publik yang dilaksanakan oleh korporasi yang pembiayaannya tidak bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah atau badan usaha yang modal pendiriannya sebagian atau seluruhnya bersumber dari kekayaan negara dan/atau kekayaan daerah yang dipisahkan, tetapi ketersediaannya menjadi misi negara yang ditetapkan dalam peraturan perundang-undangan. Perwakilan di daerah merupakan perwakilan yang dibentuk di ibukota provinsi atau ibukota kabupaten/kota yang dipandang perlu. Pembentukan dimaksud harus memperhatikan aspek efektivitas, efesiensi, kompleksitas dan beban kerja."
  },
  {
@@ -762,7 +846,8 @@
   "pasal": "47",
   "ayat": null,
   "label": "UU 25/2009 Pasal 47",
-  "text": "UU 25/2009 Pasal 47: (1) Penyelenggara wajib memeriksa pengaduan dari masyarakat mengenai pelayanan publik yang diselenggarakannya. (2) Proses pemeriksaan untuk memberikan tanggapan pengaduan sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan peraturan perundang- undangan yang berlaku bagi penyelenggara. Penjelasan: Yang dimaksud dengan peraturan perundang-undangan yang berlaku bagi penyelenggara adalah peraturan yang mengatur penyelenggara, misalnya pegawai negeri sipil diatur dalam Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 tentang Perubahan Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian atau anggota kepolisian diatur dalam Undang- Undang Nomor 2 Tahun 2002 tentang Kepolisian Negara Republik Indonesia. Penyelenggara dalam bentuk korporasi, diberlakukan peraturan di lingkungan korporasi yang bersangkutan."
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
+  "text": "UU 25/2009 Pasal 47: (1) Penyelenggara wajib memeriksa pengaduan dari masyarakat mengenai pelayanan publik yang diselenggarakannya. (2) Proses pemeriksaan untuk memberikan tanggapan pengaduan sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan peraturan perundang-undangan yang berlaku bagi penyelenggara. Penjelasan: Yang dimaksud dengan peraturan perundang-undangan yang berlaku bagi penyelenggara adalah peraturan yang mengatur penyelenggara, misalnya pegawai negeri sipil diatur dalam Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 tentang Perubahan Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian atau anggota kepolisian diatur dalam Undang- Undang Nomor 2 Tahun 2002 tentang Kepolisian Negara Republik Indonesia. Penyelenggara dalam bentuk korporasi, diberlakukan peraturan di lingkungan korporasi yang bersangkutan."
  },
  {
   "id": 85,
@@ -771,6 +856,7 @@
   "pasal": "48",
   "ayat": null,
   "label": "UU 25/2009 Pasal 48",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 48: (1) Dalam memeriksa materi pengaduan, penyelenggara wajib berpedoman pada prinsip independen, nondiskriminasi, tidak memihak, dan tidak memungut biaya. (2) Penyelenggara wajib menerima dan merespons pengaduan. (3) Dalam hal pengadu keberatan dipertemukan dengan pihak teradu karena alasan tertentu yang dapat mengancam atau merugikan kepentingan pengadu, dengar pendapat dapat dilakukan secara terpisah. (4) Dalam hal pengadu menuntut ganti rugi, pihak pengadu menguraikan kerugian yang ditimbulkan akibat pelayanan yang tidak sesuai dengan standar pelayanan. Penjelasan: Penerapan prinsip independen, nondiskriminasi, dan tidak memihak dimaksudkan untuk mencegah terjadinya keberpihakan dalam menyelesaikan materi aduan karena pihak teradu dan penyelenggara yang menyelesaikan aduan berada dalam instansi/lembaga yang sama. Kewajiban menerima dan merespons dimaksudkan untuk memperoleh objektivitas dalam memutuskan penanganan penyelesaian pengaduan. Dengar pendapat dapat dilakukan secara terpisah merupakan forum pertemuan antara pengadu dan teradu secara terbatas terhadap permintaan pengadu karena alasan tertentu yang dapat mengancamnya. Ganti rugi yang diajukan pengadu harus mempunyai hubungan sebab akibat (kausalitas) dari perbuatan penyelenggara yang merugikan."
  },
  {
@@ -780,6 +866,7 @@
   "pasal": "49",
   "ayat": null,
   "label": "UU 25/2009 Pasal 49",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 49: (1) Dalam melakukan pemeriksaan materi aduan, penyelenggara wajib menjaga kerahasiaan. (2) Kewajiban menjaga kerahasian sebagaimana dimaksud pada ayat (1) tidak gugur setelah pimpinan penyelenggara berhenti atau diberhentikan dari jabatannya."
  },
  {
@@ -789,6 +876,7 @@
   "pasal": "50",
   "ayat": null,
   "label": "UU 25/2009 Pasal 50",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 50: (1) Penyelenggara wajib memutuskan hasil pemeriksaan pengaduan paling lambat 60 (enam puluh) hari sejak berkas pengaduan dinyatakan lengkap. (2) Keputusan sebagaimana dimaksud pada ayat (1) wajib disampaikan kepada pihak pengadu paling lambat 14 (empat belas) hari sejak diputuskan. (3) Dalam hal pengadu menuntut ganti rugi, keputusan sebagaimana dimaksud pada ayat (1) memuat jumlah ganti rugi dan batas waktu pembayarannya. (4) Penyelenggara wajib menyediakan anggaran guna membayar ganti rugi. (5) Dalam hal penyelesaian ganti rugi, ombudsman dapat melakukan mediasi, konsiliasi, dan ajudikasi khusus. (6) Ajudikasi khusus sebagaimana dimaksud pada ayat (5) dilaksanakan paling lambat 5 (lima) tahun sejak undang-undang ini diundangkan. (7) Dalam melaksanakan ajudikasi khusus sebagaimana dimaksud pada ayat (5), mekanisme dan tata caranya diatur lebih lanjut oleh peraturan ombudsman. (8) Mekanisme dan ketentuan pembayaran ganti rugi sebagaimana dimaksud pada ayat (3) dan ayat (5) diatur lebih lanjut dalam peraturan presiden. (9) Penyelenggara berkewajiban memberikan tembusan keputusan kepada pengadu mengenai penyelesaian perkara yang diadukan. Penjelasan: Ajudikasi khusus adalah ajudikasi yang hanya terkait dengan penyelesaian ganti rugi. Penyelesaian ganti rugi dalam ketentuan ini dimaksudkan apabila tidak dapat diselesaikan dengan mediasi dan konsiliasi. Dalam peraturan presiden ini, antara lain diatur mengenai kewajiban penyelenggara membayar ganti rugi yang baru dapat dibayarkan oleh pimpinan penyelenggara setelah nilai kerugian dimaksud dapat dibuktikan besarannya oleh pengadu dan diterima oleh penyelenggara. Dengan dibayarkannya ganti rugi, aduan dinyatakan selesai. Pemberitahuan kepada pengadu dapat berupa tembusan surat, salinan, atau petikan."
  },
  {
@@ -798,6 +886,7 @@
   "pasal": "51",
   "ayat": null,
   "label": "UU 25/2009 Pasal 51",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 51: Masyarakat dapat menggugat penyelenggara atau pelaksana melalui peradilan tata usaha negara apabila pelayanan yang diberikan menimbulkan kerugian di bidang tata usaha negara."
  },
  {
@@ -807,6 +896,7 @@
   "pasal": "52",
   "ayat": null,
   "label": "UU 25/2009 Pasal 52",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 52: (1) Dalam hal penyelenggara melakukan perbuatan melawan hukum dalam penyelenggaraan pelayanan publik sebagaimana diatur dalam undang-undang ini, masyarakat dapat mengajukan gugatan terhadap penyelenggara ke pengadilan. (2) Pengajuan gugatan terhadap penyelenggara sebagaimana dimaksud pada ayat (1) tidak menghapus kewajiban penyelenggara untuk melaksanakan keputusan ombudsman dan/atau penyelenggara. (3) Pengajuan gugatan sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan peraturan perundang-undangan."
  },
  {
@@ -816,6 +906,7 @@
   "pasal": "53",
   "ayat": null,
   "label": "UU 25/2009 Pasal 53",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VII PENYELESAIAN PENGADUAN",
   "text": "UU 25/2009 Pasal 53: (1) Dalam hal penyelenggara diduga melakukan tindak pidana dalam penyelenggaraan pelayanan publik sebagaimana diatur dalam undang-undang ini, masyarakat dapat melaporkan penyelenggara kepada pihak berwenang. (2) Laporan sebagaimana dimaksud pada ayat (1) tidak menghapus kewajiban penyelenggara untuk melaksanakan keputusan ombudsman dan/atau penyelenggara. Penjelasan: Masyarakat yang melaporkan adalah masyarakat yang mengalami atau mengetahui tindak pidana yang dilakukan oleh penyelenggara pelayanan publik."
  },
  {
@@ -825,6 +916,7 @@
   "pasal": "54",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 54 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (1): (1) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 11 ayat (2) dan ayat (3), Pasal 15 huruf g, danPasal 17 huruf e dikenai sanksi teguran tertulis."
  },
  {
@@ -834,6 +926,7 @@
   "pasal": "54",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 54 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (2): (2) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 10 ayat (1) dan ayat (2), Pasal 13 ayat (1) huruf b dan huruf e, Pasal 15 huruf e dan huruf f, Pasal 16 huruf a, Pasal 17 huruf b dan huruf c, Pasal 25 ayat (2), Pasal 29 ayat (2), Pasal 44 ayat (1), Pasal 47 ayat (1), Pasal 48 ayat (1), dan Pasal 50 ayat (9) dikenai sanksi teguran tertulis, dan apabila dalam waktu 3 (tiga) bulan tidak melaksanakan ketentuan dimaksud dikenai sanksi pembebasan dari jabatan."
  },
  {
@@ -843,6 +936,7 @@
   "pasal": "54",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 54 ayat (3)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (3): (3) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 33 ayat (2) dikenai sanksi teguran tertulis, dan apabila dalam waktu 1 (satu) tahun tidak melaksanakan ketentuan dimaksud dikenai sanksi pembebasan dari jabatan."
  },
  {
@@ -852,6 +946,7 @@
   "pasal": "54",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 54 ayat (4)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (4): (4) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud Pasal 36 ayat (1) dan ayat (4) dikenai sanksi teguran tertulis, dan apabila dalam waktu 3 (tiga) bulan atau dalam masa pelaksanaan pekerjaan tidak melaksanakan ketentuan dimaksud dikenai sanksi pembebasan dari jabatan."
  },
  {
@@ -861,6 +956,7 @@
   "pasal": "54",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 54 ayat (5)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (5): (5) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 15 huruf c, huruf d, huruf h, dan huruf i, Pasal 23 ayat (4) dan ayat (5), Pasal 25 ayat (1), Pasal 28 ayat (1) dan ayat (2), Pasal 29 ayat (1), Pasal 36 ayat (2), Pasal 37 ayat (1), Pasal 43 ayat (2), Pasal 44 ayat (3), dan Pasal 50 ayat (2) dikenai sanksi penurunan gaji sebesar satu kali kenaikan gaji berkala untuk paling lama 1 (satu) tahun."
  },
  {
@@ -870,6 +966,7 @@
   "pasal": "54",
   "ayat": "6",
   "label": "UU 25/2009 Pasal 54 ayat (6)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (6): (6) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 38 ayat (1) dikenai sanksi penurunan pangkat pada pangkat yang setingkat lebih rendah untuk paling lama 1 (satu) tahun."
  },
  {
@@ -879,6 +976,7 @@
   "pasal": "54",
   "ayat": "7",
   "label": "UU 25/2009 Pasal 54 ayat (7)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (7): (7) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 11 ayat (1), Pasal 15 huruf b, huruf e, huruf j, huruf k, dan huruf l, Pasal 16 huruf b, huruf c, huruf d, dan huruf e, Pasal 17 huruf a dan huruf d, Pasal 20 ayat (2) dan ayat (3), Pasal 22, Pasal 28 ayat (4), Pasal 33 ayat (1), Pasal 36 ayat (3), Pasal 48 ayat (2), serta Pasal 50 ayat (1) dan ayat (4) dikenai sanksi pembebasan dari jabatan."
  },
  {
@@ -888,6 +986,7 @@
   "pasal": "54",
   "ayat": "8",
   "label": "UU 25/2009 Pasal 54 ayat (8)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (8): (8) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 15 huruf a, Pasal 20 ayat (1), Pasal 26, dan Pasal 33 ayat (3) dikenai sanksi pemberhentian dengan hormat tidak atas permintaan sendiri."
  },
  {
@@ -897,6 +996,7 @@
   "pasal": "54",
   "ayat": "9",
   "label": "UU 25/2009 Pasal 54 ayat (9)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (9): (9) Penyelenggara atau pelaksana yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 27 ayat (1) dan Pasal 49 ayat (1) dikenai sanksi pemberhentian tidak dengan hormat."
  },
  {
@@ -906,6 +1006,7 @@
   "pasal": "54",
   "ayat": "10",
   "label": "UU 25/2009 Pasal 54 ayat (10)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (10): (10) Penyelenggara sebagaimana dimaksud dalam Pasal 5 ayat (3) huruf c dan ayat (4) huruf c yang melanggar ketentuan Pasal 15 huruf a, Pasal 26, Pasal 33 ayat (3), dan Pasal 36 ayat (3) dikenai sanksi pembekuan misi dan/atau izin yang diterbitkan oleh instansi pemerintah."
  },
  {
@@ -915,6 +1016,7 @@
   "pasal": "54",
   "ayat": "11",
   "label": "UU 25/2009 Pasal 54 ayat (11)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54 ayat (11): (11) Penyelenggara yang dikenai sanksi sebagaimana dimaksud pada ayat (10), apabila dalam jangka waktu paling lama 6 (enam) bulan tidak melakukan perbaikan kinerja dikenai sanksi pencabutan izin yang diterbitkan oleh instansi pemerintah."
  },
  {
@@ -924,6 +1026,7 @@
   "pasal": "54",
   "ayat": null,
   "label": "UU 25/2009 Pasal 54",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 54: Penjelasan: Pemberhentian dengan hormat tidak atas permintaan sendiri diartikan bagi pegawai negeri adalah kehilangan statusnya sebagai pegawai negeri, bagi pelaksana di luar pegawai negeri pengenaan sanksi disamakan dengan pegawai negeri. Pemberhentian tidak dengan hormat bagi pegawai negeri diartikan kehilangan statusnya sebagai pegawai negeri, bagi pelaksana di luar pegawai negeri pengenaan sanksi disamakan dengan pegawai negeri."
  },
  {
@@ -933,6 +1036,7 @@
   "pasal": "55",
   "ayat": null,
   "label": "UU 25/2009 Pasal 55",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 55: (1) Penyelenggara atau pelaksana yang tidak melakukan kewajiban sebagaimana dimaksud dalam Pasal 25 ayat (1), Pasal 28 ayat (1) dan ayat (4), Pasal 29 ayat (1) dan ayat (2) dan atas perbuatan tersebut mengakibatkan timbulnya luka, cacat tetap, atau hilangnya nyawa bagi pihak lain dikenai sanksi pidana sebagaimana diatur dalam peraturan perundang-undangan. (2) Pengenaan sanksi pidana sebagaimana dimaksud pada ayat (1) tidak membebaskan dirinya membayar ganti rugi bagi korban. (3) Besaran ganti rugi bagi korban ditetapkan berdasarkan putusan pengadilan."
  },
  {
@@ -942,6 +1046,7 @@
   "pasal": "56",
   "ayat": null,
   "label": "UU 25/2009 Pasal 56",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 56: (1) Penyelenggara atau pelaksana yang tidak melakukan kewajiban sebagaimana dimaksud dalam Pasal 25 ayat (1), Pasal 28 ayat (1) dan ayat (4), dan atas perbuatan tersebut mengakibatkan kerugian negara dikenai denda. (2) Besaran denda ditetapkan berdasarkan putusan pengadilan."
  },
  {
@@ -951,6 +1056,7 @@
   "pasal": "57",
   "ayat": null,
   "label": "UU 25/2009 Pasal 57",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 57: (1) Sanksi bagi penyelenggara sebagaimana dimaksud dalam Pasal 54, Pasal 55, dan Pasal 56 dikenakan kepada pimpinan penyelenggara. (2) Pengenaan sanksi sebagaimana dimaksud pada ayat (1) dilakukan oleh atasan penyelenggara yang bertanggung jawab atas kegiatan pelayanan publik sesuai dengan peraturan perundang-undangan. (3) Pelanggaran yang dilakukan oleh penyelenggara sebagaimana diatur dalam Pasal 40 ayat (3) yang menimbulkan kerugian wajib dibayar oleh penyelenggara setelah dibuktikan nilai kerugiannya sesuai dengan peraturan perundang-undangan. Penjelasan: Pimpinan penyelenggara adalah orang yang bertanggung jawab terhadap keseluruhan tugas dan kewajiban pelayanan. Dalam hal penyelenggara berbentuk korporasi, pengenaan sanksi kepada penyelenggara tertinggi (direksi) diberikan oleh pemegang saham. Dalam hal penyelenggara berbentuk organisasi masyarakat berbadan hukum, pengenaan sanksi kepada penyelenggara tertinggi diberikan oleh pembina organisasi. Ketentuan ini memberikan kesempatan kepada penyelenggara untuk dibebaskan dari pembayaran ganti rugi apabila dapat membuktikan bahwa perbuatan yang dilakukannya tidak menimbulkan kerugian."
  },
  {
@@ -960,6 +1066,7 @@
   "pasal": "58",
   "ayat": null,
   "label": "UU 25/2009 Pasal 58",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB VIII KETENTUAN SANKSI",
   "text": "UU 25/2009 Pasal 58: Pimpinan penyelenggara dan/atau pelaksana yang dikenai sanksi sebagaimana dimaksud dalam Pasal 54, Pasal 55, dan Pasal 56 dapat dilanjutkan pemrosesan perkara ke lembaga peradilan umum apabila penyelenggara melakukan perbuatan melawan hukum dan/atau penyelenggara melakukan tindak pidana."
  },
  {
@@ -969,6 +1076,7 @@
   "pasal": "59",
   "ayat": null,
   "label": "UU 25/2009 Pasal 59",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB IX KETENTUAN PERALIHAN",
   "text": "UU 25/2009 Pasal 59: Pada saat Undang-Undang ini mulai berlaku, semua peraturan atau ketentuan mengenai penyelenggaraan pelayanan publik wajib disesuaikan dengan ketentuan dalam Undang-Undang ini paling lambat 2 (dua) tahun."
  },
  {
@@ -978,6 +1086,7 @@
   "pasal": "60",
   "ayat": "1",
   "label": "UU 25/2009 Pasal 60 ayat (1)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (1): (1) Peraturan pemerintah mengenai ruang lingkup pelayanan publik sebagaimana dimaksud dalam Pasal 5 ayat (6) harus ditetapkan paling lambat 6 (enam) bulan sejak Undang-Undang ini diundangkan."
  },
  {
@@ -987,6 +1096,7 @@
   "pasal": "60",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 60 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (2): (2) Peraturan pemerintah mengenai sistem pelayanan terpadu sebagaimana dimaksud dalam Pasal 9 ayat"
  },
  {
@@ -996,6 +1106,7 @@
   "pasal": "60",
   "ayat": "2",
   "label": "UU 25/2009 Pasal 60 ayat (2)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (2): (2) harus ditetapkan paling lambat 6 (enam) bulan sejak Undang-Undang ini diundangkan."
  },
  {
@@ -1005,6 +1116,7 @@
   "pasal": "60",
   "ayat": "3",
   "label": "UU 25/2009 Pasal 60 ayat (3)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (3): (3) Peraturan pemerintah mengenai pedoman penyusunan standar pelayanan sebagaimana dimaksud dalam Pasal 20 ayat (5) harus ditetapkan paling lambat 6 (enam) bulan sejak Undang- Undang ini diundangkan."
  },
  {
@@ -1014,6 +1126,7 @@
   "pasal": "60",
   "ayat": "4",
   "label": "UU 25/2009 Pasal 60 ayat (4)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (4): (4) Penyelenggara harus menyusun, menetapkan, dan menerapkan standar pelayanan paling lambat 6 (enam) bulan setelah peraturan pemerintah mengenai pedoman penyusunan standar pelayanan diundangkan sebagaimana dimaksud pada ayat (3)."
  },
  {
@@ -1023,6 +1136,7 @@
   "pasal": "60",
   "ayat": "5",
   "label": "UU 25/2009 Pasal 60 ayat (5)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (5): (5) Peraturan pemerintah mengenai proporsi akses dan kategori kelompok masyarakat sebagaimana dimaksud dalam Pasal 30 ayat (3) harus ditetapkan paling lambat 6 (enam) bulan sejak Undang- Undang ini diundangkan."
  },
  {
@@ -1032,6 +1146,7 @@
   "pasal": "60",
   "ayat": "6",
   "label": "UU 25/2009 Pasal 60 ayat (6)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (6): (6) Peraturan pemerintah mengenai tata cara pengikutsertaan masyarakat dalam penyelenggaraan pelayanan publik sebagaimana dimaksud dalam Pasal 39 ayat (4) harus ditetapkan paling lambat 6 (enam) bulan sejak Undang- Undang ini diundangkan."
  },
  {
@@ -1041,6 +1156,7 @@
   "pasal": "60",
   "ayat": "7",
   "label": "UU 25/2009 Pasal 60 ayat (7)",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60 ayat (7): (7) Peraturan presiden mengenai mekanisme dan ketentuan pemberian ganti rugi sebagaimana dimaksud dalam Pasal 50 ayat (8) harus ditetapkan paling lambat 6 (enam) bulan sejak Undang- Undang ini diundangkan."
  },
  {
@@ -1050,6 +1166,7 @@
   "pasal": "60",
   "ayat": null,
   "label": "UU 25/2009 Pasal 60",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 60: Penjelasan: Materi peraturan pemerintah berisi: a. keharusan bagi pemerintah untuk menetapkan pedoman penyusunan standar pelayanan dalam waktu 6 (enam) bulan; dan b. kewajiban setiap penyelenggara menyusun, menetapkan, dan menerapkan standar pelayanan paling lambat dalam waktu 6 (enam) bulan setelah pedoman selesai."
  },
  {
@@ -1059,6 +1176,7 @@
   "pasal": "61",
   "ayat": null,
   "label": "UU 25/2009 Pasal 61",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 61: Kewajiban negara menanggung beban pelayanan sebagaimana dimaksud dalam Pasal 31 ayat (2) harus dipenuhi selambat-lambatnya dimulai tahun anggaran 2011."
  },
  {
@@ -1068,537 +1186,607 @@
   "pasal": "62",
   "ayat": null,
   "label": "UU 25/2009 Pasal 62",
+  "konteks": "Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik | BAB X KETENTUAN PENUTUP",
   "text": "UU 25/2009 Pasal 62: Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Juli 2009 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 18 Juli 2009 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2009 NOMOR 112 Penjelasan: TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 5038"
  },
  {
   "id": 119,
   "uu": "UU 37/2008",
-  "bab": "I",
-  "pasal": "1",
+  "bab": null,
+  "pasal": "judul",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 1",
-  "text": "UU 37/2008 Pasal 1: Dalam Undang-Undang ini yang dimaksud dengan: 1. Ombudsman Republik Indonesia yang selanjutnya disebut Ombudsman adalah lembaga negara yang mempunyai kewenangan mengawasi penyelenggaraan pelayanan publik baik yang diselenggarakan oleh penyelenggara negara dan pemerintahan termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum Milik Negara serta badan swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah. 2. Penyelenggara Negara adalah pejabat yang menjalankan fungsi pelayanan publik yang tugas pokoknya berkaitan dengan penyelenggaraan negara sesuai dengan ketentuan peraturan perundang- undangan. 3. Maladministrasi adalah perilaku atau perbuatan melawan hukum, melampaui wewenang, menggunakan wewenang untuk tujuan lain dari yang menjadi tujuan wewenang tersebut, termasuk kelalaian atau pengabaian kewajiban hukum dalam penyelenggaraan pelayanan publik yang dilakukan oleh Penyelenggara Negara dan pemerintahan yang menimbulkan kerugian materiil dan/atau immateriil bagi masyarakat dan orang perseorangan . 4. Laporan adalah pengaduan atau penyampaian fakta yang diselesaikan atau ditindaklanjuti oleh Ombudsman yang disampaikan secara tertulis atau lisan oleh setiap orang yang telah menjadi korban Maladministrasi. 5. Pelapor adalah warga negara Indonesia atau penduduk yang memberikan Laporan kepada Ombudsman. 6. Terlapor adalah Penyelenggara Negara dan pemerintahan yang melakukan Maladministrasi yang dilaporkan kepada Ombudsman. 7. Rekomendasi adalah kesimpulan, pendapat, dan saran yang disusun berdasarkan hasil investigasi Ombudsman, kepada atasan Terlapor untuk dilaksanakan dan/atau ditindaklanjuti dalam rangka peningkatan mutu penyelenggaraan administrasi pemerintahan yang baik."
+  "label": "UU 37/2008 (judul dan konsiderans)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia",
+  "text": "UU 37/2008 (judul dan konsiderans): UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 37 TAHUN 2008 TENTANG OMBUDSMAN REPUBLIK INDONESIA DENGAN RAHMAT TUHAN YANG MAHA ESA PRESIDEN REPUBLIK INDONESIA, Menimbang : a. bahwa pelayanan kepada masyarakat dan penegakan hukum yang dilakukan dalam rangka penyelenggaraan negara dan pemerintahan merupakan bagian yang tidak terpisahkan dari upaya untuk menciptakan pemerintahan yang baik, bersih, dan efisien guna meningkatkan kesejahteraan serta menciptakan keadilan dan kepastian hukum bagi seluruh warga negara sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b. bahwa pengawasan pelayanan yang diselenggarakan oleh penyelenggara negara dan pemerintahan merupakan unsur penting dalam upaya menciptakan pemerintahan yang baik, bersih, dan efisien serta sekaligus merupakan implementasi prinsip demokrasi yang perlu ditumbuhkembangkan dan diaplikasikan guna mencegah dan menghapuskan penyalahgunaan wewenang oleh aparatur penyeleggara negara dan pemerintahan; c. bahwa dengan memperhatikan aspirasi yang berkembang dalam masyarakat agar terwujud aparatur penyelenggara negara dan pemerintahan yang efektif dan efisien, jujur, bersih, terbuka serta bebas dari korupsi, kolusi, dan nepotisme, perlu dibentuk lembaga Ombudsman Republik Indonesia; d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Undang-Undang tentang Ombudsman Republik Indonesia; Mengingat : 1. Pasal 20 dan Pasal 21 Undang-Undang Dasar Negara Re"
  },
  {
   "id": 120,
   "uu": "UU 37/2008",
-  "bab": "II",
-  "pasal": "2",
+  "bab": "I",
+  "pasal": "1",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 2",
-  "text": "UU 37/2008 Pasal 2: Ombudsman merupakan lembaga negara yang bersifat mandiri dan tidak memiliki hubungan organik dengan lembaga negara dan instansi pemerintahan lainnya, serta dalam menjalankan tugas dan wewenangnya bebas dari campur tangan kekuasaan lainnya. Penjelasan: Yang dimaksud dengan “hubungan organik” adalah hubungan yang bersifat struktural atau hierarkis dengan lembaga negara atau lembaga lain."
+  "label": "UU 37/2008 Pasal 1",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB I KETENTUAN UMUM",
+  "text": "UU 37/2008 Pasal 1: Dalam Undang-Undang ini yang dimaksud dengan: 1. Ombudsman Republik Indonesia yang selanjutnya disebut Ombudsman adalah lembaga negara yang mempunyai kewenangan mengawasi penyelenggaraan pelayanan publik baik yang diselenggarakan oleh penyelenggara negara dan pemerintahan termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum Milik Negara serta badan swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah. 2. Penyelenggara Negara adalah pejabat yang menjalankan fungsi pelayanan publik yang tugas pokoknya berkaitan dengan penyelenggaraan negara sesuai dengan ketentuan peraturan perundang-undangan. 3. Maladministrasi adalah perilaku atau perbuatan melawan hukum, melampaui wewenang, menggunakan wewenang untuk tujuan lain dari yang menjadi tujuan wewenang tersebut, termasuk kelalaian atau pengabaian kewajiban hukum dalam penyelenggaraan pelayanan publik yang dilakukan oleh Penyelenggara Negara dan pemerintahan yang menimbulkan kerugian materiil dan/atau immateriil bagi masyarakat dan orang perseorangan . 4. Laporan adalah pengaduan atau penyampaian fakta yang diselesaikan atau ditindaklanjuti oleh Ombudsman yang disampaikan secara tertulis atau lisan oleh setiap orang yang telah menjadi korban Maladministrasi. 5. Pelapor adalah warga negara Indonesia atau penduduk yang memberikan Laporan kepada Ombudsman. 6. Terlapor adalah Penyelenggara Negara dan pemerintahan yang melakukan Maladministrasi yang dilaporkan kepada Ombudsman. 7. Rekomendasi adalah kesimpulan, pendapat, dan saran yang disusun berdasarkan hasil investigasi Ombudsman, kepada atasan Terlapor untuk dilaksanakan dan/atau ditindaklanjuti dalam rangka peningkatan mutu penyelenggaraan administrasi pemerintahan yang baik."
  },
  {
   "id": 121,
   "uu": "UU 37/2008",
   "bab": "II",
-  "pasal": "3",
+  "pasal": "2",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 3",
-  "text": "UU 37/2008 Pasal 3: Ombudsman dalam menjalankan tugas dan wewenangnya berasaskan: a. kepatutan; b. keadilan; c. non-diskriminasi; d. tidak memihak; e. akuntabilitas; f. keseimbangan; g. keterbukaan; dan h. kerahasiaan."
+  "label": "UU 37/2008 Pasal 2",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB II SIFAT, ASAS, DAN TUJUAN",
+  "text": "UU 37/2008 Pasal 2: Ombudsman merupakan lembaga negara yang bersifat mandiri dan tidak memiliki hubungan organik dengan lembaga negara dan instansi pemerintahan lainnya, serta dalam menjalankan tugas dan wewenangnya bebas dari campur tangan kekuasaan lainnya. Penjelasan: Yang dimaksud dengan “hubungan organik” adalah hubungan yang bersifat struktural atau hierarkis dengan lembaga negara atau lembaga lain."
  },
  {
   "id": 122,
   "uu": "UU 37/2008",
   "bab": "II",
-  "pasal": "4",
+  "pasal": "3",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 4",
-  "text": "UU 37/2008 Pasal 4: Ombudsman bertujuan: a. mewujudkan negara hukum yang demokratis, adil, dan sejahtera; b. mendorong penyelenggaraan negara dan pemerintahan yang efektif dan efisien, jujur, terbuka, bersih, serta bebas dari korupsi, kolusi, dan nepotisme; c. meningkatkan mutu pelayanan negara di segala bidang agar setiap warga negara dan penduduk memperoleh keadilan, rasa aman, dan kesejahteraan yang semakin baik; d. membantu menciptakan dan meningkatkan upaya untuk pemberantasan dan pencegahan praktek- praktek Maladministrasi, diskriminasi, kolusi, korupsi, serta nepotisme; e. meningkatkan budaya hukum nasional, kesadaran hukum masyarakat, dan supremasi hukum yang berintikan kebenaran serta keadilan. Penjelasan: Yang dimaksud “negara hukum” adalah negara yang dalam segala aspek kehidupan bermasyarakat, berbangsa, dan bernegara, termasuk dalam penyelenggaraan pemerintahan harus berdasarkan hukum dan asas-asas umum pemerintahan yang baik yang bertujuan meningkatkan kehidupan demokratis yang sejahtera, berkeadilan, dan bertanggung jawab."
+  "label": "UU 37/2008 Pasal 3",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB II SIFAT, ASAS, DAN TUJUAN",
+  "text": "UU 37/2008 Pasal 3: Ombudsman dalam menjalankan tugas dan wewenangnya berasaskan: a. kepatutan; b. keadilan; c. non-diskriminasi; d. tidak memihak; e. akuntabilitas; f. keseimbangan; g. keterbukaan; dan h. kerahasiaan."
  },
  {
   "id": 123,
+  "uu": "UU 37/2008",
+  "bab": "II",
+  "pasal": "4",
+  "ayat": null,
+  "label": "UU 37/2008 Pasal 4",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB II SIFAT, ASAS, DAN TUJUAN",
+  "text": "UU 37/2008 Pasal 4: Ombudsman bertujuan: a. mewujudkan negara hukum yang demokratis, adil, dan sejahtera; b. mendorong penyelenggaraan negara dan pemerintahan yang efektif dan efisien, jujur, terbuka, bersih, serta bebas dari korupsi, kolusi, dan nepotisme; c. meningkatkan mutu pelayanan negara di segala bidang agar setiap warga negara dan penduduk memperoleh keadilan, rasa aman, dan kesejahteraan yang semakin baik; d. membantu menciptakan dan meningkatkan upaya untuk pemberantasan dan pencegahan praktek-praktek Maladministrasi, diskriminasi, kolusi, korupsi, serta nepotisme; e. meningkatkan budaya hukum nasional, kesadaran hukum masyarakat, dan supremasi hukum yang berintikan kebenaran serta keadilan. Penjelasan: Yang dimaksud “negara hukum” adalah negara yang dalam segala aspek kehidupan bermasyarakat, berbangsa, dan bernegara, termasuk dalam penyelenggaraan pemerintahan harus berdasarkan hukum dan asas-asas umum pemerintahan yang baik yang bertujuan meningkatkan kehidupan demokratis yang sejahtera, berkeadilan, dan bertanggung jawab."
+ },
+ {
+  "id": 124,
   "uu": "UU 37/2008",
   "bab": "III",
   "pasal": "5",
   "ayat": null,
   "label": "UU 37/2008 Pasal 5",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB III TEMPAT KEDUDUKAN",
   "text": "UU 37/2008 Pasal 5: (1) Ombudsman berkedudukan di ibu kota negara Republik Indonesia dengan wilayah kerja meliputi seluruh wilayah negara Republik Indonesia. (2) Ombudsman dapat mendirikan perwakilan Ombudsman di provinsi dan/atau kabupaten/kota. (3) Ketentuan lebih lanjut mengenai pembentukan, susunan, dan tata kerja perwakilan Ombudsman di daerah sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Pemerintah."
- },
- {
-  "id": 124,
-  "uu": "UU 37/2008",
-  "bab": "IV",
-  "pasal": "6",
-  "ayat": null,
-  "label": "UU 37/2008 Pasal 6",
-  "text": "UU 37/2008 Pasal 6: Ombudsman berfungsi mengawasi penyelenggaraan pelayanan publik yang diselenggarakan oleh Penyelenggara Negara dan pemerintahan baik di pusat maupun di daerah termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum Milik Negara serta badan swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu."
  },
  {
   "id": 125,
   "uu": "UU 37/2008",
   "bab": "IV",
-  "pasal": "7",
+  "pasal": "6",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 7",
-  "text": "UU 37/2008 Pasal 7: Ombudsman bertugas: a. menerima Laporan atas dugaan Maladministrasi dalam penyelenggaraan pelayanan publik; b. melakukan pemeriksaan substansi atas Laporan; c. menindaklanjuti Laporan yang tercakup dalam ruang lingkup kewenangan Ombudsman; d. melakukan investigasi atas prakarsa sendiri terhadap dugaan Maladministrasi dalam penyelenggaraan pelayanan publik; e. melakukan koordinasi dan kerja sama dengan lembaga negara atau lembaga pemerintahan lainnya serta lembaga kemasyarakatan dan perseorangan; f. membangun jaringan kerja; g. melakukan upaya pencegahan Maladministrasi dalam penyelenggaraan pelayanan publik; dan h. melakukan tugas lain yang diberikan oleh undang- undang."
+  "label": "UU 37/2008 Pasal 6",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 6: Ombudsman berfungsi mengawasi penyelenggaraan pelayanan publik yang diselenggarakan oleh Penyelenggara Negara dan pemerintahan baik di pusat maupun di daerah termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum Milik Negara serta badan swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu."
  },
  {
   "id": 126,
   "uu": "UU 37/2008",
   "bab": "IV",
-  "pasal": "8",
-  "ayat": "1",
-  "label": "UU 37/2008 Pasal 8 ayat (1)",
-  "text": "UU 37/2008 Pasal 8 ayat (1): (1) Dalam menjalankan fungsi dan tugas sebagaimana dimaksud dalam Pasal 6 dan Pasal 7, Ombudsman berwenang: a. meminta keterangan secara lisan dan/atau tertulis dari Pelapor, Terlapor, atau pihak lain yang terkait mengenai Laporan yang disampaikan kepada Ombudsman; b. memeriksa keputusan, surat-menyurat, atau dokumen lain yang ada pada Pelapor ataupun Terlapor untuk mendapatkan kebenaran suatu Laporan; c. meminta klarifikasi dan/atau salinan atau fotokopi dokumen yang diperlukan dari instansi mana pun untuk pemeriksaan Laporan dari instansi Terlapor; d. melakukan pemanggilan terhadap Pelapor, Terlapor, dan pihak lain yang terkait dengan Laporan; e. menyelesaikan laporan melalui mediasi dan konsiliasi atas permintaan para pihak; f. membuat Rekomendasi mengenai penyelesaian Laporan, termasuk Rekomendasi untuk membayar ganti rugi dan/atau rehabilitasi kepada pihak yang dirugikan; g. demi kepentingan umum mengumumkan hasil temuan, kesimpulan, dan Rekomendasi."
+  "pasal": "7",
+  "ayat": null,
+  "label": "UU 37/2008 Pasal 7",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 7: Ombudsman bertugas: a. menerima Laporan atas dugaan Maladministrasi dalam penyelenggaraan pelayanan publik; b. melakukan pemeriksaan substansi atas Laporan; c. menindaklanjuti Laporan yang tercakup dalam ruang lingkup kewenangan Ombudsman; d. melakukan investigasi atas prakarsa sendiri terhadap dugaan Maladministrasi dalam penyelenggaraan pelayanan publik; e. melakukan koordinasi dan kerja sama dengan lembaga negara atau lembaga pemerintahan lainnya serta lembaga kemasyarakatan dan perseorangan; f. membangun jaringan kerja; g. melakukan upaya pencegahan Maladministrasi dalam penyelenggaraan pelayanan publik; dan h. melakukan tugas lain yang diberikan oleh undang-undang."
  },
  {
   "id": 127,
   "uu": "UU 37/2008",
   "bab": "IV",
   "pasal": "8",
-  "ayat": "2",
-  "label": "UU 37/2008 Pasal 8 ayat (2)",
-  "text": "UU 37/2008 Pasal 8 ayat (2): (2) Selain wewenang sebagaimana dimaksud pada ayat (1), Ombudsman berwenang: a. menyampaikan saran kepada Presiden, kepala daerah, atau pimpinan Penyelenggara Negara lainnya guna perbaikan dan penyempurnaan organisasi dan/atau prosedur pelayanan publik; b. menyampaikan saran kepada Dewan Perwakilan Rakyat dan/atau Presiden, Dewan Perwakilan Rakyat Daerah dan/atau kepala daerah agar terhadap undang-undang dan peraturan perundang-undangan lainnya diadakan perubahan dalam rangka mencegah Maladministrasi."
+  "ayat": "1",
+  "label": "UU 37/2008 Pasal 8 ayat (1)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 8 ayat (1): (1) Dalam menjalankan fungsi dan tugas sebagaimana dimaksud dalam Pasal 6 dan Pasal 7, Ombudsman berwenang: a. meminta keterangan secara lisan dan/atau tertulis dari Pelapor, Terlapor, atau pihak lain yang terkait mengenai Laporan yang disampaikan kepada Ombudsman; b. memeriksa keputusan, surat-menyurat, atau dokumen lain yang ada pada Pelapor ataupun Terlapor untuk mendapatkan kebenaran suatu Laporan; c. meminta klarifikasi dan/atau salinan atau fotokopi dokumen yang diperlukan dari instansi mana pun untuk pemeriksaan Laporan dari instansi Terlapor; d. melakukan pemanggilan terhadap Pelapor, Terlapor, dan pihak lain yang terkait dengan Laporan; e. menyelesaikan laporan melalui mediasi dan konsiliasi atas permintaan para pihak; f. membuat Rekomendasi mengenai penyelesaian Laporan, termasuk Rekomendasi untuk membayar ganti rugi dan/atau rehabilitasi kepada pihak yang dirugikan; g. demi kepentingan umum mengumumkan hasil temuan, kesimpulan, dan Rekomendasi."
  },
  {
   "id": 128,
   "uu": "UU 37/2008",
   "bab": "IV",
   "pasal": "8",
-  "ayat": null,
-  "label": "UU 37/2008 Pasal 8",
-  "text": "UU 37/2008 Pasal 8: Penjelasan: Ketentuan mengenai pengumuman hasil temuan, kesimpulan, dan Rekomendasi bukan merupakan kewajiban bagi Ombudsman."
+  "ayat": "2",
+  "label": "UU 37/2008 Pasal 8 ayat (2)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 8 ayat (2): (2) Selain wewenang sebagaimana dimaksud pada ayat (1), Ombudsman berwenang: a. menyampaikan saran kepada Presiden, kepala daerah, atau pimpinan Penyelenggara Negara lainnya guna perbaikan dan penyempurnaan organisasi dan/atau prosedur pelayanan publik; b. menyampaikan saran kepada Dewan Perwakilan Rakyat dan/atau Presiden, Dewan Perwakilan Rakyat Daerah dan/atau kepala daerah agar terhadap undang-undang dan peraturan perundang-undangan lainnya diadakan perubahan dalam rangka mencegah Maladministrasi."
  },
  {
   "id": 129,
   "uu": "UU 37/2008",
   "bab": "IV",
-  "pasal": "9",
+  "pasal": "8",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 9",
-  "text": "UU 37/2008 Pasal 9: Dalam melaksanakan kewenangannya, Ombudsman dilarang mencampuri kebebasan hakim dalam memberikan putusan."
+  "label": "UU 37/2008 Pasal 8",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 8: Penjelasan: Ketentuan mengenai pengumuman hasil temuan, kesimpulan, dan Rekomendasi bukan merupakan kewajiban bagi Ombudsman."
  },
  {
   "id": 130,
   "uu": "UU 37/2008",
   "bab": "IV",
-  "pasal": "10",
+  "pasal": "9",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 10",
-  "text": "UU 37/2008 Pasal 10: Dalam rangka pelaksanaan tugas dan wewenangnya, Ombudsman tidak dapat ditangkap, ditahan, diinterogasi, dituntut, atau digugat di muka pengadilan. Penjelasan: Ketentuan ini tidak berlaku apabila Ombudsman melakukan pelanggaran hukum."
+  "label": "UU 37/2008 Pasal 9",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 9: Dalam melaksanakan kewenangannya, Ombudsman dilarang mencampuri kebebasan hakim dalam memberikan putusan."
  },
  {
   "id": 131,
   "uu": "UU 37/2008",
-  "bab": "V",
-  "pasal": "11",
+  "bab": "IV",
+  "pasal": "10",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 11",
-  "text": "UU 37/2008 Pasal 11: (1) Ombudsman terdiri atas: a. 1 (satu) orang Ketua merangkap anggota; b. 1 (satu) orang Wakil Ketua merangkap anggota; dan c. 7 (tujuh) orang anggota. (2) Dalam hal Ketua Ombudsman berhalangan, Wakil Ketua Ombudsman menjalankan tugas dan kewenangan Ketua Ombudsman."
+  "label": "UU 37/2008 Pasal 10",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IV FUNGSI, TUGAS, DAN WEWENANG",
+  "text": "UU 37/2008 Pasal 10: Dalam rangka pelaksanaan tugas dan wewenangnya, Ombudsman tidak dapat ditangkap, ditahan, diinterogasi, dituntut, atau digugat di muka pengadilan. Penjelasan: Ketentuan ini tidak berlaku apabila Ombudsman melakukan pelanggaran hukum."
  },
  {
   "id": 132,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "12",
+  "pasal": "11",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 12",
-  "text": "UU 37/2008 Pasal 12: (1) Dalam melaksanakan tugas dan wewenangnya, Ombudsman dibantu oleh asisten Ombudsman. (2) Asisten Ombudsman diangkat atau diberhentikan oleh Ketua Ombudsman berdasarkan persetujuan rapat anggota Ombudsman. (3) Ketentuan lebih lanjut mengenai syarat dan tata cara pengangkatan dan pemberhentian serta tugas dan tanggung jawab asisten Ombudsman diatur dengan Peraturan Ombudsman. Penjelasan: Dalam ketentuan ini mengenai asisten Ombudsman jumlahnya disesuaikan dengan kebutuhan."
+  "label": "UU 37/2008 Pasal 11",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 11: (1) Ombudsman terdiri atas: a. 1 (satu) orang Ketua merangkap anggota; b. 1 (satu) orang Wakil Ketua merangkap anggota; dan c. 7 (tujuh) orang anggota. (2) Dalam hal Ketua Ombudsman berhalangan, Wakil Ketua Ombudsman menjalankan tugas dan kewenangan Ketua Ombudsman."
  },
  {
   "id": 133,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "13",
+  "pasal": "12",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 13",
-  "text": "UU 37/2008 Pasal 13: (1) Ombudsman dibantu oleh sebuah sekretariat yang dipimpin oleh seorang Sekretaris Jenderal. (2) Sekretaris Jenderal diangkat dan diberhentikan oleh Presiden. (3) Syarat dan tata cara pengangkatan dan pemberhentian Sekretaris Jenderal dilaksanakan sesuai dengan ketentuan peraturan perundang- undangan di bidang kepegawaian. (4) Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, fungsi, tugas, wewenang, dan tanggung jawab Sekretariat Jenderal diatur dengan Peraturan Presiden. (5) Ketentuan mengenai sistem manajemen sumber daya manusia pada Ombudsman diatur dengan Peraturan Pemerintah."
+  "label": "UU 37/2008 Pasal 12",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 12: (1) Dalam melaksanakan tugas dan wewenangnya, Ombudsman dibantu oleh asisten Ombudsman. (2) Asisten Ombudsman diangkat atau diberhentikan oleh Ketua Ombudsman berdasarkan persetujuan rapat anggota Ombudsman. (3) Ketentuan lebih lanjut mengenai syarat dan tata cara pengangkatan dan pemberhentian serta tugas dan tanggung jawab asisten Ombudsman diatur dengan Peraturan Ombudsman. Penjelasan: Dalam ketentuan ini mengenai asisten Ombudsman jumlahnya disesuaikan dengan kebutuhan."
  },
  {
   "id": 134,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "14",
+  "pasal": "13",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 14",
-  "text": "UU 37/2008 Pasal 14: Ketua, Wakil Ketua, dan anggota Ombudsman dipilih oleh Dewan Perwakilan Rakyat berdasarkan calon yang diusulkan oleh Presiden."
+  "label": "UU 37/2008 Pasal 13",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 13: (1) Ombudsman dibantu oleh sebuah sekretariat yang dipimpin oleh seorang Sekretaris Jenderal. (2) Sekretaris Jenderal diangkat dan diberhentikan oleh Presiden. (3) Syarat dan tata cara pengangkatan dan pemberhentian Sekretaris Jenderal dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang kepegawaian. (4) Ketentuan lebih lanjut mengenai kedudukan, susunan organisasi, fungsi, tugas, wewenang, dan tanggung jawab Sekretariat Jenderal diatur dengan Peraturan Presiden. (5) Ketentuan mengenai sistem manajemen sumber daya manusia pada Ombudsman diatur dengan Peraturan Pemerintah."
  },
  {
   "id": 135,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "15",
-  "ayat": "1",
-  "label": "UU 37/2008 Pasal 15 ayat (1)",
-  "text": "UU 37/2008 Pasal 15 ayat (1): (1) Sebelum mengajukan calon anggota Ombudsman kepada Dewan Perwakilan Rakyat, Presiden membentuk panitia seleksi calon anggota Ombudsman."
+  "pasal": "14",
+  "ayat": null,
+  "label": "UU 37/2008 Pasal 14",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 14: Ketua, Wakil Ketua, dan anggota Ombudsman dipilih oleh Dewan Perwakilan Rakyat berdasarkan calon yang diusulkan oleh Presiden."
  },
  {
   "id": 136,
   "uu": "UU 37/2008",
   "bab": "V",
   "pasal": "15",
-  "ayat": "2",
-  "label": "UU 37/2008 Pasal 15 ayat (2)",
-  "text": "UU 37/2008 Pasal 15 ayat (2): (2) Panitia seleksi sebagaimana dimaksud pada ayat"
+  "ayat": "1",
+  "label": "UU 37/2008 Pasal 15 ayat (1)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 15 ayat (1): (1) Sebelum mengajukan calon anggota Ombudsman kepada Dewan Perwakilan Rakyat, Presiden membentuk panitia seleksi calon anggota Ombudsman."
  },
  {
   "id": 137,
   "uu": "UU 37/2008",
   "bab": "V",
   "pasal": "15",
-  "ayat": "1",
-  "label": "UU 37/2008 Pasal 15 ayat (1)",
-  "text": "UU 37/2008 Pasal 15 ayat (1): (1) terdiri atas unsur pemerintah, praktisi hukum, akademisi, dan anggota masyarakat."
+  "ayat": "2",
+  "label": "UU 37/2008 Pasal 15 ayat (2)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 15 ayat (2): (2) Panitia seleksi sebagaimana dimaksud pada ayat"
  },
  {
   "id": 138,
   "uu": "UU 37/2008",
   "bab": "V",
   "pasal": "15",
-  "ayat": "3",
-  "label": "UU 37/2008 Pasal 15 ayat (3)",
-  "text": "UU 37/2008 Pasal 15 ayat (3): (3) Panitia seleksi mempunyai tugas: a. mengumumkan pendaftaran penerimaan calon anggota Ombudsman; b. melakukan pendaftaran calon anggota Ombudsman dalam jangka waktu 15 (lima belas) hari kerja; c. melakukan seleksi administrasi calon anggota Ombudsman dalam jangka waktu 10 (sepuluh) hari kerja terhitung sejak tanggal pengumuman pendaftaran berakhir; d. mengumumkan daftar nama calon untuk mendapatkan tanggapan masyarakat; e. melakukan seleksi kualitas dan integritas calon anggota Ombudsman dalam jangka waktu 60 (enam puluh) hari kerja terhitung sejak tanggal seleksi administrasi berakhir; f. menentukan dan menyampaikan nama calon anggota Ombudsman sebanyak 18 (delapan belas) orang kepada Presiden dalam jangka waktu paling lama 30 (tiga puluh) hari kerja terhitung sejak tanggal seleksi kualitas dan integritas berakhir."
+  "ayat": "1",
+  "label": "UU 37/2008 Pasal 15 ayat (1)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 15 ayat (1): (1) terdiri atas unsur pemerintah, praktisi hukum, akademisi, dan anggota masyarakat."
  },
  {
   "id": 139,
   "uu": "UU 37/2008",
   "bab": "V",
   "pasal": "15",
-  "ayat": "4",
-  "label": "UU 37/2008 Pasal 15 ayat (4)",
-  "text": "UU 37/2008 Pasal 15 ayat (4): (4) Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (3), panitia seleksi bekerja secara terbuka dengan memperhatikan partisipasi masyarakat."
+  "ayat": "3",
+  "label": "UU 37/2008 Pasal 15 ayat (3)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 15 ayat (3): (3) Panitia seleksi mempunyai tugas: a. mengumumkan pendaftaran penerimaan calon anggota Ombudsman; b. melakukan pendaftaran calon anggota Ombudsman dalam jangka waktu 15 (lima belas) hari kerja; c. melakukan seleksi administrasi calon anggota Ombudsman dalam jangka waktu 10 (sepuluh) hari kerja terhitung sejak tanggal pengumuman pendaftaran berakhir; d. mengumumkan daftar nama calon untuk mendapatkan tanggapan masyarakat; e. melakukan seleksi kualitas dan integritas calon anggota Ombudsman dalam jangka waktu 60 (enam puluh) hari kerja terhitung sejak tanggal seleksi administrasi berakhir; f. menentukan dan menyampaikan nama calon anggota Ombudsman sebanyak 18 (delapan belas) orang kepada Presiden dalam jangka waktu paling lama 30 (tiga puluh) hari kerja terhitung sejak tanggal seleksi kualitas dan integritas berakhir."
  },
  {
   "id": 140,
   "uu": "UU 37/2008",
   "bab": "V",
   "pasal": "15",
-  "ayat": null,
-  "label": "UU 37/2008 Pasal 15",
-  "text": "UU 37/2008 Pasal 15: Penjelasan: Panitia seleksi yang terdiri dari unsur pemerintah, praktisi hukum, akademisi, dan anggota masyarakat, keanggotaannya dipilih berdasarkan kemampuan dan keahlian."
+  "ayat": "4",
+  "label": "UU 37/2008 Pasal 15 ayat (4)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 15 ayat (4): (4) Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (3), panitia seleksi bekerja secara terbuka dengan memperhatikan partisipasi masyarakat."
  },
  {
   "id": 141,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "16",
+  "pasal": "15",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 16",
-  "text": "UU 37/2008 Pasal 16: (1) Dalam waktu paling lambat 15 (lima belas) hari sejak menerima nama calon dari panitia seleksi, Presiden mengajukan 18 (delapan belas) nama calon anggota Ombudsman sebagaimana dimaksud dalam Pasal 15 ayat (3) huruf f kepada Dewan Perwakilan Rakyat. (2) Dewan Perwakilan Rakyat wajib memilih dan menetapkan 9 (sembilan) calon yang terdiri atas Ketua, Wakil Ketua, dan anggota Ombudsman dalam waktu paling lambat 30 (tiga puluh) hari kerja terhitung sejak tanggal diterimanya usul dari Presiden. (3) Calon Ketua, Wakil Ketua, dan anggota Ombudsman terpilih disampaikan oleh Pimpinan Dewan Perwakilan Rakyat kepada Presiden paling lambat 15 (lima belas) hari kerja terhitung sejak tanggal berakhirnya pemilihan untuk disahkan oleh Presiden. (4) Presiden wajib menetapkan pengangkatan calon terpilih sebagaimana dimaksud pada ayat (3) paling lambat 14 (empat belas) hari kerja terhitung sejak tanggal diterimanya surat Pimpinan Dewan Perwakilan Rakyat."
+  "label": "UU 37/2008 Pasal 15",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 15: Penjelasan: Panitia seleksi yang terdiri dari unsur pemerintah, praktisi hukum, akademisi, dan anggota masyarakat, keanggotaannya dipilih berdasarkan kemampuan dan keahlian."
  },
  {
   "id": 142,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "17",
+  "pasal": "16",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 17",
-  "text": "UU 37/2008 Pasal 17: Ketua, Wakil Ketua, dan anggota Ombudsman memegang jabatan selama masa 5 (lima) tahun dan dapat dipilih kembali hanya untuk 1 (satu) kali masa jabatan."
+  "label": "UU 37/2008 Pasal 16",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 16: (1) Dalam waktu paling lambat 15 (lima belas) hari sejak menerima nama calon dari panitia seleksi, Presiden mengajukan 18 (delapan belas) nama calon anggota Ombudsman sebagaimana dimaksud dalam Pasal 15 ayat (3) huruf f kepada Dewan Perwakilan Rakyat. (2) Dewan Perwakilan Rakyat wajib memilih dan menetapkan 9 (sembilan) calon yang terdiri atas Ketua, Wakil Ketua, dan anggota Ombudsman dalam waktu paling lambat 30 (tiga puluh) hari kerja terhitung sejak tanggal diterimanya usul dari Presiden. (3) Calon Ketua, Wakil Ketua, dan anggota Ombudsman terpilih disampaikan oleh Pimpinan Dewan Perwakilan Rakyat kepada Presiden paling lambat 15 (lima belas) hari kerja terhitung sejak tanggal berakhirnya pemilihan untuk disahkan oleh Presiden. (4) Presiden wajib menetapkan pengangkatan calon terpilih sebagaimana dimaksud pada ayat (3) paling lambat 14 (empat belas) hari kerja terhitung sejak tanggal diterimanya surat Pimpinan Dewan Perwakilan Rakyat."
  },
  {
   "id": 143,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "18",
+  "pasal": "17",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 18",
-  "text": "UU 37/2008 Pasal 18: Ketua, Wakil Ketua, dan anggota Ombudsman berhak atas penghasilan, uang kehormatan, dan hak-hak lain yang diatur dengan Peraturan Pemerintah."
+  "label": "UU 37/2008 Pasal 17",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 17: Ketua, Wakil Ketua, dan anggota Ombudsman memegang jabatan selama masa 5 (lima) tahun dan dapat dipilih kembali hanya untuk 1 (satu) kali masa jabatan."
  },
  {
   "id": 144,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "19",
+  "pasal": "18",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 19",
-  "text": "UU 37/2008 Pasal 19: Untuk dapat diangkat menjadi Ketua, Wakil Ketua, dan anggota Ombudsman seseorang harus memenuhi syarat-syarat: a. warga negara Republik Indonesia; b. bertakwa kepada Tuhan Yang Maha Esa; c. sehat jasmani dan rohani; d. sarjana hukum atau sarjana bidang lain yang memiliki keahlian dan pengalaman sekurang-kurangnya 15 (lima belas) tahun dalam bidang hukum atau pemerintahan yang menyangkut penyelenggaraan pelayanan publik; e. berusia paling rendah 40 (empat puluh) tahun dan paling tinggi 60 (enam puluh) tahun; f. cakap, jujur, memiliki integritas moral yang tinggi, dan memiliki reputasi yang baik; g. memiliki pengetahuan tentang Ombudsman; h. tidak pernah dijatuhi pidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih; i. tidak pernah melakukan perbuatan tercela; dan j. tidak menjadi pengurus partai politik. Penjelasan: Dalam ketentuan ini, usia dihitung sejak tanggal yang bersangkutan mendaftar. Yang dimaksud dengan “pengurus partai politik” adalah pengurus harian, baik di tingkat pusat maupun di tingkat daerah. Syarat tidak menjadi pengurus partai politik dilakukan dengan surat pernyataan kesediaan untuk mengundurkan diri apabila diangkat menjadi anggota Ombudsman."
+  "label": "UU 37/2008 Pasal 18",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 18: Ketua, Wakil Ketua, dan anggota Ombudsman berhak atas penghasilan, uang kehormatan, dan hak-hak lain yang diatur dengan Peraturan Pemerintah."
  },
  {
   "id": 145,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "20",
+  "pasal": "19",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 20",
-  "text": "UU 37/2008 Pasal 20: Ketua, Wakil Ketua, dan anggota Ombudsman dilarang merangkap menjadi: a. pejabat negara atau Penyelenggara Negara menurut peraturan perundang-undangan; b. pengusaha; c. pengurus atau karyawan Badan Usaha Milik Negara atau Badan Usaha Milik Daerah; d. pegawai negeri; e. pengurus partai politik; atau f. profesi lainnya. Penjelasan: Yang dimaksud dengan ”pengusaha” adalah orang yang mempunyai usaha yang bidang usahanya berpotensi menimbulkan konflik kepentingan dengan tugas dan wewenang Ombudsman. Yang dimaksud dengan “pegawai negeri” adalah pegawai negeri sebagaimana dimaksud dalam peraturan perundang-undang di bidang kepegawaian. Lihat penjelasan Pasal 19 huruf j. Yang dimaksud dengan ”profesi lainnya”, antara lain, dokter, akuntan, advokat, notaris, dan Pejabat Pembuat Akta Tanah."
+  "label": "UU 37/2008 Pasal 19",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 19: Untuk dapat diangkat menjadi Ketua, Wakil Ketua, dan anggota Ombudsman seseorang harus memenuhi syarat-syarat: a. warga negara Republik Indonesia; b. bertakwa kepada Tuhan Yang Maha Esa; c. sehat jasmani dan rohani; d. sarjana hukum atau sarjana bidang lain yang memiliki keahlian dan pengalaman sekurang-kurangnya 15 (lima belas) tahun dalam bidang hukum atau pemerintahan yang menyangkut penyelenggaraan pelayanan publik; e. berusia paling rendah 40 (empat puluh) tahun dan paling tinggi 60 (enam puluh) tahun; f. cakap, jujur, memiliki integritas moral yang tinggi, dan memiliki reputasi yang baik; g. memiliki pengetahuan tentang Ombudsman; h. tidak pernah dijatuhi pidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih; i. tidak pernah melakukan perbuatan tercela; dan j. tidak menjadi pengurus partai politik. Penjelasan: Dalam ketentuan ini, usia dihitung sejak tanggal yang bersangkutan mendaftar. Yang dimaksud dengan “pengurus partai politik” adalah pengurus harian, baik di tingkat pusat maupun di tingkat daerah. Syarat tidak menjadi pengurus partai politik dilakukan dengan surat pernyataan kesediaan untuk mengundurkan diri apabila diangkat menjadi anggota Ombudsman."
  },
  {
   "id": 146,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "21",
+  "pasal": "20",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 21",
-  "text": "UU 37/2008 Pasal 21: (1) Sebelum menduduki jabatannya, Ketua, Wakil Ketua, dan anggota Ombudsman harus mengangkat sumpah menurut agamanya atau mengucapkan janji di hadapan Presiden Republik Indonesia. (2) Bunyi sumpah/janji sebagaimana dimaksud pada ayat (1) sebagai berikut: “Saya bersumpah/berjanji bahwa saya untuk memperoleh jabatan ini, langsung atau tidak langsung, dengan menggunakan nama atau cara apa pun juga, tidak memberikan atau menjanjikan barang sesuatu kepada siapa pun”. “Saya bersumpah/berjanji akan memenuhi kewajiban saya sebagai Ketua Ombudsman/Wakil Ketua Ombudsman/anggota Ombudsman dengan sebaik-baiknya dan seadil-adilnya”. “Saya bersumpah/berjanji bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak sekali-kali akan menerima langsung atau tidak langsung dari siapapun suatu janji atau pemberian”. “Saya bersumpah/berjanji akan memegang teguh Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 serta peraturan perundang-undangan yang berlaku”. “Saya bersumpah/berjanji akan memelihara kerahasiaan mengenai hal-hal yang diketahui sewaktu memenuhi kewajiban saya.”"
+  "label": "UU 37/2008 Pasal 20",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 20: Ketua, Wakil Ketua, dan anggota Ombudsman dilarang merangkap menjadi: a. pejabat negara atau Penyelenggara Negara menurut peraturan perundang-undangan; b. pengusaha; c. pengurus atau karyawan Badan Usaha Milik Negara atau Badan Usaha Milik Daerah; d. pegawai negeri; e. pengurus partai politik; atau f. profesi lainnya. Penjelasan: Yang dimaksud dengan ”pengusaha” adalah orang yang mempunyai usaha yang bidang usahanya berpotensi menimbulkan konflik kepentingan dengan tugas dan wewenang Ombudsman. Yang dimaksud dengan “pegawai negeri” adalah pegawai negeri sebagaimana dimaksud dalam peraturan perundang-undang di bidang kepegawaian. Lihat penjelasan Pasal 19 huruf j. Yang dimaksud dengan ”profesi lainnya”, antara lain, dokter, akuntan, advokat, notaris, dan Pejabat Pembuat Akta Tanah."
  },
  {
   "id": 147,
   "uu": "UU 37/2008",
   "bab": "V",
-  "pasal": "22",
+  "pasal": "21",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 22",
-  "text": "UU 37/2008 Pasal 22: (1) Ketua, Wakil Ketua, dan anggota Ombusman berhenti dari jabatannya karena: a. berakhir masa jabatannya; b. mengundurkan diri; c. meninggal dunia. (2) Ketua, Wakil Ketua, dan anggota Ombudsman dapat diberhentikan dari jabatannya, karena : a. bertempat tinggal di luar wilayah Negara Kesatuan Republik Indonesia; b. tidak lagi memenuhi persyaratan jabatan sebagaimana dimaksud dalam Pasal 19; c. dinyatakan melanggar sumpah/janji; d. menyalahgunakan kewenangannya sebagai anggota Ombudsman, berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap; e. terkena larangan merangkap jabatan sebagaimana dimaksud dalam Pasal 20; f. dijatuhi pidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap; g. berhalangan tetap atau secara terus-menerus selama lebih dari 3 (tiga) bulan tidak dapat melaksanakan tugasnya. (3) Apabila Ketua Ombudsman berhenti atau diberhentikan, Wakil Ketua Ombudsman menjalankan tugas dan wewenang Ketua Ombudsman sampai masa jabatan berakhir. (4) Pemberhentian Ketua, Wakil Ketua, dan anggota Ombudsman dari jabatan berdasarkan ketentuan sebagaimana dimaksud pada ayat (2) dilakukan oleh Presiden. Penjelasan: Yang dimaksud dengan “berhalangan tetap”, antara lain, sakit atau melalaikan tugas."
+  "label": "UU 37/2008 Pasal 21",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 21: (1) Sebelum menduduki jabatannya, Ketua, Wakil Ketua, dan anggota Ombudsman harus mengangkat sumpah menurut agamanya atau mengucapkan janji di hadapan Presiden Republik Indonesia. (2) Bunyi sumpah/janji sebagaimana dimaksud pada ayat (1) sebagai berikut: “Saya bersumpah/berjanji bahwa saya untuk memperoleh jabatan ini, langsung atau tidak langsung, dengan menggunakan nama atau cara apa pun juga, tidak memberikan atau menjanjikan barang sesuatu kepada siapa pun”. “Saya bersumpah/berjanji akan memenuhi kewajiban saya sebagai Ketua Ombudsman/Wakil Ketua Ombudsman/anggota Ombudsman dengan sebaik-baiknya dan seadil-adilnya”. “Saya bersumpah/berjanji bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak sekali-kali akan menerima langsung atau tidak langsung dari siapapun suatu janji atau pemberian”. “Saya bersumpah/berjanji akan memegang teguh Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 serta peraturan perundang-undangan yang berlaku”. “Saya bersumpah/berjanji akan memelihara kerahasiaan mengenai hal-hal yang diketahui sewaktu memenuhi kewajiban saya.”"
  },
  {
   "id": 148,
   "uu": "UU 37/2008",
-  "bab": "VI",
-  "pasal": "23",
+  "bab": "V",
+  "pasal": "22",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 23",
-  "text": "UU 37/2008 Pasal 23: (1) Setiap warga negara Indonesia atau penduduk berhak menyampaikan Laporan kepada Ombudsman. (2) Penyampaian Laporan sebagaimana dimaksud pada ayat (1) tidak dipungut biaya atau imbalan dalam bentuk apa pun."
+  "label": "UU 37/2008 Pasal 22",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB V SUSUNAN DAN KEANGGOTAAN OMBUDSMAN",
+  "text": "UU 37/2008 Pasal 22: (1) Ketua, Wakil Ketua, dan anggota Ombusman berhenti dari jabatannya karena: a. berakhir masa jabatannya; b. mengundurkan diri; c. meninggal dunia. (2) Ketua, Wakil Ketua, dan anggota Ombudsman dapat diberhentikan dari jabatannya, karena : a. bertempat tinggal di luar wilayah Negara Kesatuan Republik Indonesia; b. tidak lagi memenuhi persyaratan jabatan sebagaimana dimaksud dalam Pasal 19; c. dinyatakan melanggar sumpah/janji; d. menyalahgunakan kewenangannya sebagai anggota Ombudsman, berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap; e. terkena larangan merangkap jabatan sebagaimana dimaksud dalam Pasal 20; f. dijatuhi pidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap; g. berhalangan tetap atau secara terus-menerus selama lebih dari 3 (tiga) bulan tidak dapat melaksanakan tugasnya. (3) Apabila Ketua Ombudsman berhenti atau diberhentikan, Wakil Ketua Ombudsman menjalankan tugas dan wewenang Ketua Ombudsman sampai masa jabatan berakhir. (4) Pemberhentian Ketua, Wakil Ketua, dan anggota Ombudsman dari jabatan berdasarkan ketentuan sebagaimana dimaksud pada ayat (2) dilakukan oleh Presiden. Penjelasan: Yang dimaksud dengan “berhalangan tetap”, antara lain, sakit atau melalaikan tugas."
  },
  {
   "id": 149,
   "uu": "UU 37/2008",
   "bab": "VI",
-  "pasal": "24",
+  "pasal": "23",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 24",
-  "text": "UU 37/2008 Pasal 24: (1) Laporan sebagaimana dimaksud dalam Pasal 23 ayat (1) harus memenuhi persyaratan sebagai berikut: a. memuat nama lengkap, tempat dan tanggal lahir, status perkawinan, pekerjaan, dan alamat lengkap Pelapor; b. memuat uraian peristiwa, tindakan, atau keputusan yang dilaporkan secara rinci; dan c. sudah menyampaikan Laporan secara langsung kepada pihak Terlapor atau atasannya, tetapi Laporan tersebut tidak mendapat penyelesaian sebagaimana mestinya. (2) Dalam keadaan tertentu, nama dan identitas Pelapor dapat dirahasiakan. (3) Peristiwa, tindakan atau keputusan yang dikeluhkan atau dilaporkan sebagaimana dimaksud pada ayat (1) belum lewat 2 (dua) tahun sejak peristiwa, tindakan, atau keputusan yang bersangkutan terjadi. (4) Dalam keadaan tertentu, penyampaian Laporan dapat dikuasakan kepada pihak lain. Penjelasan: Yang dimaksud dengan “sebagaimana mestinya” adalah pihak Terlapor memperlambat penyelesaian, tidak dilakukan penyelesaian menurut prosedur internal di instansi Terlapor, tanggapan atau tindak lanjut belum menyelesaikan Maladministrasi yang terjadi atau sama sekali tidak memperoleh tanggapan. Yang dimaksud dengan “dapat dikuasakan kepada pihak lain”, adalah dalam menyampaikan Laporan Pelapor dapat menguasakan kepada pihak lain dimana penerima kuasa tidak harus advokat atau orang mempunyai kualifikasi tertentu sebagaimana dipersyaratkan dalam beracara di pengadilan."
+  "label": "UU 37/2008 Pasal 23",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VI LAPORAN",
+  "text": "UU 37/2008 Pasal 23: (1) Setiap warga negara Indonesia atau penduduk berhak menyampaikan Laporan kepada Ombudsman. (2) Penyampaian Laporan sebagaimana dimaksud pada ayat (1) tidak dipungut biaya atau imbalan dalam bentuk apa pun."
  },
  {
   "id": 150,
   "uu": "UU 37/2008",
-  "bab": "VII",
-  "pasal": "25",
+  "bab": "VI",
+  "pasal": "24",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 25",
-  "text": "UU 37/2008 Pasal 25: (1) Ombudsman memeriksa Laporan sebagaimana dimaksud dalam Pasal 24. (2) Dalam hal Laporan sebagaimana dimaksud pada ayat (1) terdapat kekurangan, Ombudsman memberitahukan secara tertulis kepada Pelapor untuk melengkapi Laporan. (3) Pelapor dalam waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal Pelapor menerima pemberitahuan dari Ombudsman harus melengkapi berkas Laporan. (4) Dalam hal Laporan tidak dilengkapi dalam waktu sebagaimana dimaksud pada ayat (3), Pelapor dianggap mencabut Laporannya."
+  "label": "UU 37/2008 Pasal 24",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VI LAPORAN",
+  "text": "UU 37/2008 Pasal 24: (1) Laporan sebagaimana dimaksud dalam Pasal 23 ayat (1) harus memenuhi persyaratan sebagai berikut: a. memuat nama lengkap, tempat dan tanggal lahir, status perkawinan, pekerjaan, dan alamat lengkap Pelapor; b. memuat uraian peristiwa, tindakan, atau keputusan yang dilaporkan secara rinci; dan c. sudah menyampaikan Laporan secara langsung kepada pihak Terlapor atau atasannya, tetapi Laporan tersebut tidak mendapat penyelesaian sebagaimana mestinya. (2) Dalam keadaan tertentu, nama dan identitas Pelapor dapat dirahasiakan. (3) Peristiwa, tindakan atau keputusan yang dikeluhkan atau dilaporkan sebagaimana dimaksud pada ayat (1) belum lewat 2 (dua) tahun sejak peristiwa, tindakan, atau keputusan yang bersangkutan terjadi. (4) Dalam keadaan tertentu, penyampaian Laporan dapat dikuasakan kepada pihak lain. Penjelasan: Yang dimaksud dengan “sebagaimana mestinya” adalah pihak Terlapor memperlambat penyelesaian, tidak dilakukan penyelesaian menurut prosedur internal di instansi Terlapor, tanggapan atau tindak lanjut belum menyelesaikan Maladministrasi yang terjadi atau sama sekali tidak memperoleh tanggapan. Yang dimaksud dengan “dapat dikuasakan kepada pihak lain”, adalah dalam menyampaikan Laporan Pelapor dapat menguasakan kepada pihak lain dimana penerima kuasa tidak harus advokat atau orang mempunyai kualifikasi tertentu sebagaimana dipersyaratkan dalam beracara di pengadilan."
  },
  {
   "id": 151,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "26",
+  "pasal": "25",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 26",
-  "text": "UU 37/2008 Pasal 26: (1) Dalam hal berkas Laporan sebagaimana dimaksud dalam Pasal 25 dinyatakan lengkap, Ombudsman segera melakukan pemeriksaan substantif. (2) Berdasarkan hasil pemeriksaan substantif sebagaimana dimaksud pada ayat (1), Ombudsman dapat menetapkan bahwa Ombudsman: a. tidak berwenang melanjutkan pemeriksaan; atau b. berwenang melanjutkan pemeriksaan."
+  "label": "UU 37/2008 Pasal 25",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 25: (1) Ombudsman memeriksa Laporan sebagaimana dimaksud dalam Pasal 24. (2) Dalam hal Laporan sebagaimana dimaksud pada ayat (1) terdapat kekurangan, Ombudsman memberitahukan secara tertulis kepada Pelapor untuk melengkapi Laporan. (3) Pelapor dalam waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal Pelapor menerima pemberitahuan dari Ombudsman harus melengkapi berkas Laporan. (4) Dalam hal Laporan tidak dilengkapi dalam waktu sebagaimana dimaksud pada ayat (3), Pelapor dianggap mencabut Laporannya."
  },
  {
   "id": 152,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "27",
+  "pasal": "26",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 27",
-  "text": "UU 37/2008 Pasal 27: (1) Dalam hal Ombudsman tidak berwenang melanjutkan pemeriksaan sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf a, Ombudsman memberitahukan secara tertulis kepada Pelapor dalam waktu paling lambat 7 (tujuh) hari terhitung sejak tanggal hasil pemeriksaan ditandatangani oleh Ketua Ombudsman. (2) Pemberitahuan sebagaimana dimaksud pada ayat (1) dapat memuat saran kepada Pelapor untuk menyampaikan Laporannya kepada instansi lain yang berwenang."
+  "label": "UU 37/2008 Pasal 26",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 26: (1) Dalam hal berkas Laporan sebagaimana dimaksud dalam Pasal 25 dinyatakan lengkap, Ombudsman segera melakukan pemeriksaan substantif. (2) Berdasarkan hasil pemeriksaan substantif sebagaimana dimaksud pada ayat (1), Ombudsman dapat menetapkan bahwa Ombudsman: a. tidak berwenang melanjutkan pemeriksaan; atau b. berwenang melanjutkan pemeriksaan."
  },
  {
   "id": 153,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "28",
+  "pasal": "27",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 28",
-  "text": "UU 37/2008 Pasal 28: (1) Dalam hal Ombudsman berwenang melanjutkan pemeriksaan sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf b, Ombudsman dalam melakukan pemeriksaan dapat: a. memanggil secara tertulis Terlapor, saksi, ahli, dan/atau penerjemah untuk dimintai keterangan; b. meminta penjelasan secara tertulis kepada Terlapor; dan/atau c. melakukan pemeriksaan lapangan. (2) Ombudsman dalam melakukan pemeriksaan substantif sebagaimana dimaksud pada ayat (1) dapat melihat dokumen asli dan meminta salinan dokumen yang berkaitan dengan pemeriksaan."
+  "label": "UU 37/2008 Pasal 27",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 27: (1) Dalam hal Ombudsman tidak berwenang melanjutkan pemeriksaan sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf a, Ombudsman memberitahukan secara tertulis kepada Pelapor dalam waktu paling lambat 7 (tujuh) hari terhitung sejak tanggal hasil pemeriksaan ditandatangani oleh Ketua Ombudsman. (2) Pemberitahuan sebagaimana dimaksud pada ayat (1) dapat memuat saran kepada Pelapor untuk menyampaikan Laporannya kepada instansi lain yang berwenang."
  },
  {
   "id": 154,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "29",
+  "pasal": "28",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 29",
-  "text": "UU 37/2008 Pasal 29: (1) Dalam memeriksa Laporan, Ombudsman wajib berpedoman pada prinsip independen, non- diskriminasi, tidak memihak, dan tidak memungut biaya. (2) Selain prinsip sebagaimana dimaksud pada ayat (1), Ombudsman wajib mendengarkan dan mempertimbangkan pendapat para pihak serta mempermudah Pelapor dalam menyampaikan penjelasannya. Penjelasan: Yang dimaksud dengan “wajib mendengarkan dan mempertimbangkan pendapat para pihak” adalah dilakukan dengan seksama dan penuh perhatian, dengan mengutamakan pendekatan persuasif."
+  "label": "UU 37/2008 Pasal 28",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 28: (1) Dalam hal Ombudsman berwenang melanjutkan pemeriksaan sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf b, Ombudsman dalam melakukan pemeriksaan dapat: a. memanggil secara tertulis Terlapor, saksi, ahli, dan/atau penerjemah untuk dimintai keterangan; b. meminta penjelasan secara tertulis kepada Terlapor; dan/atau c. melakukan pemeriksaan lapangan. (2) Ombudsman dalam melakukan pemeriksaan substantif sebagaimana dimaksud pada ayat (1) dapat melihat dokumen asli dan meminta salinan dokumen yang berkaitan dengan pemeriksaan."
  },
  {
   "id": 155,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "30",
+  "pasal": "29",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 30",
-  "text": "UU 37/2008 Pasal 30: (1) Ombudsman dalam melakukan pemeriksaan wajib menjaga kerahasiaan, kecuali demi kepentingan umum. (2) Kewajiban menjaga kerahasiaan sebagaimana dimaksud pada ayat (1) tidak gugur setelah Ombudsman berhenti atau diberhentikan dari jabatannya. Penjelasan: Yang dimaksud dengan “kepentingan umum” adalah kepentingan bangsa dan negara dan/atau kepentingan masyarakat luas."
+  "label": "UU 37/2008 Pasal 29",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 29: (1) Dalam memeriksa Laporan, Ombudsman wajib berpedoman pada prinsip independen, non-diskriminasi, tidak memihak, dan tidak memungut biaya. (2) Selain prinsip sebagaimana dimaksud pada ayat (1), Ombudsman wajib mendengarkan dan mempertimbangkan pendapat para pihak serta mempermudah Pelapor dalam menyampaikan penjelasannya. Penjelasan: Yang dimaksud dengan “wajib mendengarkan dan mempertimbangkan pendapat para pihak” adalah dilakukan dengan seksama dan penuh perhatian, dengan mengutamakan pendekatan persuasif."
  },
  {
   "id": 156,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "31",
+  "pasal": "30",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 31",
-  "text": "UU 37/2008 Pasal 31: Dalam hal Terlapor dan saksi sebagaimana dimaksud dalam Pasal 28 ayat (1) huruf a telah dipanggil 3 (tiga) kali berturut-turut tidak memenuhi panggilan dengan alasan yang sah, Ombudsman dapat meminta bantuan Kepolisian Negara Republik Indonesia untuk menghadirkan yang bersangkutan secara paksa."
+  "label": "UU 37/2008 Pasal 30",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 30: (1) Ombudsman dalam melakukan pemeriksaan wajib menjaga kerahasiaan, kecuali demi kepentingan umum. (2) Kewajiban menjaga kerahasiaan sebagaimana dimaksud pada ayat (1) tidak gugur setelah Ombudsman berhenti atau diberhentikan dari jabatannya. Penjelasan: Yang dimaksud dengan “kepentingan umum” adalah kepentingan bangsa dan negara dan/atau kepentingan masyarakat luas."
  },
  {
   "id": 157,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "32",
+  "pasal": "31",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 32",
-  "text": "UU 37/2008 Pasal 32: (1) Ombudsman dapat memerintahkan kepada saksi, ahli, dan penerjemah mengucapkan sumpah atau janji sebelum memberikan kesaksian dan/atau menjalankan tugasnya. (2) Bunyi sumpah/janji yang diucapkan oleh saksi sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: “Demi Allah/Tuhan saya bersumpah/berjanji bahwa saya akan sungguh- sungguh menyatakan kebenaran yang sebenar-benarnya mengenai setiap dan seluruh keterangan yang saya berikan”. (3) Bunyi sumpah/janji yang diucapkan oleh ahli dan penerjemah sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: “Demi Allah/Tuhan saya bersumpah/berjanji bahwa saya akan melaksanakan tugas saya dengan tidak memihak dan bahwa saya akan melaksanakan tugas saya secara profesional dan dengan sejujur-jujurnya”."
+  "label": "UU 37/2008 Pasal 31",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 31: Dalam hal Terlapor dan saksi sebagaimana dimaksud dalam Pasal 28 ayat (1) huruf a telah dipanggil 3 (tiga) kali berturut-turut tidak memenuhi panggilan dengan alasan yang sah, Ombudsman dapat meminta bantuan Kepolisian Negara Republik Indonesia untuk menghadirkan yang bersangkutan secara paksa."
  },
  {
   "id": 158,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "33",
+  "pasal": "32",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 33",
-  "text": "UU 37/2008 Pasal 33: (1) Dalam hal Ombudsman meminta penjelasan secara tertulis kepada Terlapor sebagaimana dimaksud dalam Pasal 28 ayat (1) huruf b, Terlapor harus memberikan penjelasan secara tertulis dalam waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal diterimanya permintaan penjelasan. (2) Apabila dalam waktu paling lambat 14 (empat belas) hari sebagaimana dimaksud pada ayat (1) Terlapor tidak memberi penjelasan secara tertulis, Ombudsman untuk kedua kalinya meminta penjelasan secara tertulis kepada Terlapor. (3) Apabila permintaan penjelasan secara tertulis sebagaimana dimaksud pada ayat (2) dalam waktu paling lambat 14 (empat belas) hari tidak dipenuhi, Terlapor dianggap tidak menggunakan hak untuk menjawab."
+  "label": "UU 37/2008 Pasal 32",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 32: (1) Ombudsman dapat memerintahkan kepada saksi, ahli, dan penerjemah mengucapkan sumpah atau janji sebelum memberikan kesaksian dan/atau menjalankan tugasnya. (2) Bunyi sumpah/janji yang diucapkan oleh saksi sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: “Demi Allah/Tuhan saya bersumpah/berjanji bahwa saya akan sungguh-sungguh menyatakan kebenaran yang sebenar-benarnya mengenai setiap dan seluruh keterangan yang saya berikan”. (3) Bunyi sumpah/janji yang diucapkan oleh ahli dan penerjemah sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: “Demi Allah/Tuhan saya bersumpah/berjanji bahwa saya akan melaksanakan tugas saya dengan tidak memihak dan bahwa saya akan melaksanakan tugas saya secara profesional dan dengan sejujur-jujurnya”."
  },
  {
   "id": 159,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "34",
+  "pasal": "33",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 34",
-  "text": "UU 37/2008 Pasal 34: Dalam melaksanakan pemeriksaan lapangan sebagaimana dimaksud dalam Pasal 28 ayat (1) huruf c, Ombudsman dapat melakukan pemeriksaan ke objek pelayanan publik tanpa pemberitahuan terlebih dahulu kepada pejabat atau instansi yang dilaporkan dengan memperhatikan ketentuan peraturan perundang- undangan, ketertiban, dan kesusilaan."
+  "label": "UU 37/2008 Pasal 33",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 33: (1) Dalam hal Ombudsman meminta penjelasan secara tertulis kepada Terlapor sebagaimana dimaksud dalam Pasal 28 ayat (1) huruf b, Terlapor harus memberikan penjelasan secara tertulis dalam waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal diterimanya permintaan penjelasan. (2) Apabila dalam waktu paling lambat 14 (empat belas) hari sebagaimana dimaksud pada ayat (1) Terlapor tidak memberi penjelasan secara tertulis, Ombudsman untuk kedua kalinya meminta penjelasan secara tertulis kepada Terlapor. (3) Apabila permintaan penjelasan secara tertulis sebagaimana dimaksud pada ayat (2) dalam waktu paling lambat 14 (empat belas) hari tidak dipenuhi, Terlapor dianggap tidak menggunakan hak untuk menjawab."
  },
  {
   "id": 160,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "35",
+  "pasal": "34",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 35",
-  "text": "UU 37/2008 Pasal 35: Hasil pemeriksaan Ombudsman dapat berupa: a. menolak Laporan; atau b. menerima Laporan dan memberikan Rekomendasi."
+  "label": "UU 37/2008 Pasal 34",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 34: Dalam melaksanakan pemeriksaan lapangan sebagaimana dimaksud dalam Pasal 28 ayat (1) huruf c, Ombudsman dapat melakukan pemeriksaan ke objek pelayanan publik tanpa pemberitahuan terlebih dahulu kepada pejabat atau instansi yang dilaporkan dengan memperhatikan ketentuan peraturan perundang-undangan, ketertiban, dan kesusilaan."
  },
  {
   "id": 161,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "36",
+  "pasal": "35",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 36",
-  "text": "UU 37/2008 Pasal 36: (1) Ombudsman menolak Laporan sebagaimana dimaksud dalam Pasal 35 huruf a dalam hal: a. Pelapor belum pernah menyampaikan keberatan tersebut baik secara lisan maupun secara tertulis kepada pihak yang dilaporkan; b. substansi Laporan sedang dan telah menjadi objek pemeriksaan pengadilan, kecuali Laporan tersebut menyangkut tindakan Maladministrasi dalam proses pemeriksaan di pengadilan; c. Laporan tersebut sedang dalam proses penyelesaian oleh instansi yang dilaporkan dan menurut Ombudsman proses penyelesaiannya masih dalam tenggang waktu yang patut; d. Pelapor telah memperoleh penyelesaian dari instansi yang dilaporkan; e. substansi yang dilaporkan ternyata bukan wewenang Ombudsman; f. substansi yang dilaporkan telah diselesaikan dengan cara mediasi dan konsiliasi oleh Ombudsman berdasarkan kesepakatan para pihak; atau g. tidak ditemukan terjadinya Maladministrasi. (2) Penolakan sebagaimana dimaksud pada ayat (1) diberitahukan secara tertulis kepada Pelapor dan Terlapor dalam waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal hasil pemeriksaan ditandatangani oleh Ketua Ombudsman. Penjelasan: Yang dimaksud dengan “pihak” adalah pejabat dan/atau instansi yang bersangkutan. Ketentuan ini dimaksudkan untuk menghindari terjadinya penyampaian Laporan yang dilakukan oleh orang yang sama mengenai persoalan yang sama yang telah diselesaikan oleh Ombudsman, antara lain, dengan cara mediasi dan konsiliasi."
+  "label": "UU 37/2008 Pasal 35",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 35: Hasil pemeriksaan Ombudsman dapat berupa: a. menolak Laporan; atau b. menerima Laporan dan memberikan Rekomendasi."
  },
  {
   "id": 162,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "37",
+  "pasal": "36",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 37",
-  "text": "UU 37/2008 Pasal 37: (1) Ombudsman menerima Laporan dan memberikan Rekomendasi sebagaimana dimaksud dalam Pasal 35 huruf b dalam hal ditemukan Maladministrasi. (2) Rekomendasi sebagaimana dimaksud pada ayat (1) memuat sekurang-kurangnya: a. uraian tentang Laporan yang disampaikan kepada Ombudsman; b. uraian tentang hasil pemeriksaan; c. bentuk Maladministrasi yang telah terjadi; dan d. kesimpulan dan pendapat Ombudsman mengenai hal-hal yang perlu dilaksanakan Terlapor dan atasan Terlapor. (3) Rekomendasi sebagaimana dimaksud pada ayat (2) disampaikan kepada Pelapor, Terlapor, dan atasan Terlapor dalam waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal Rekomendasi ditandatangani oleh Ketua Ombudsman."
+  "label": "UU 37/2008 Pasal 36",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 36: (1) Ombudsman menolak Laporan sebagaimana dimaksud dalam Pasal 35 huruf a dalam hal: a. Pelapor belum pernah menyampaikan keberatan tersebut baik secara lisan maupun secara tertulis kepada pihak yang dilaporkan; b. substansi Laporan sedang dan telah menjadi objek pemeriksaan pengadilan, kecuali Laporan tersebut menyangkut tindakan Maladministrasi dalam proses pemeriksaan di pengadilan; c. Laporan tersebut sedang dalam proses penyelesaian oleh instansi yang dilaporkan dan menurut Ombudsman proses penyelesaiannya masih dalam tenggang waktu yang patut; d. Pelapor telah memperoleh penyelesaian dari instansi yang dilaporkan; e. substansi yang dilaporkan ternyata bukan wewenang Ombudsman; f. substansi yang dilaporkan telah diselesaikan dengan cara mediasi dan konsiliasi oleh Ombudsman berdasarkan kesepakatan para pihak; atau g. tidak ditemukan terjadinya Maladministrasi. (2) Penolakan sebagaimana dimaksud pada ayat (1) diberitahukan secara tertulis kepada Pelapor dan Terlapor dalam waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal hasil pemeriksaan ditandatangani oleh Ketua Ombudsman. Penjelasan: Yang dimaksud dengan “pihak” adalah pejabat dan/atau instansi yang bersangkutan. Ketentuan ini dimaksudkan untuk menghindari terjadinya penyampaian Laporan yang dilakukan oleh orang yang sama mengenai persoalan yang sama yang telah diselesaikan oleh Ombudsman, antara lain, dengan cara mediasi dan konsiliasi."
  },
  {
   "id": 163,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "38",
+  "pasal": "37",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 38",
-  "text": "UU 37/2008 Pasal 38: (1) Terlapor dan atasan Terlapor wajib melaksanakan Rekomendasi Ombudsman. (2) Atasan Terlapor wajib menyampaikan laporan kepada Ombudsman tentang pelaksanaan Rekomendasi yang telah dilakukannya disertai hasil pemeriksaannya dalam waktu paling lambat 60 (enam puluh) hari terhitung sejak tanggal diterimanya Rekomendasi. (3) Ombudsman dapat meminta keterangan Terlapor dan/atau atasannya dan melakukan pemeriksaan lapangan untuk memastikan pelaksanaan Rekomendasi. (4) Dalam hal Terlapor dan atasan Terlapor tidak melaksanakan Rekomendasi atau hanya melaksanakan sebagian Rekomendasi dengan alasan yang tidak dapat diterima oleh Ombudsman, Ombudsman dapat mempublikasikan atasan Terlapor yang tidak melaksanakan Rekomendasi dan menyampaikan laporan kepada Dewan Perwakilan Rakyat dan Presiden. Penjelasan: Yang dimaksud dengan ”mempublikasikan” dalam ketentuan ini dilakukan melalui media masa baik cetak maupun elektronik."
+  "label": "UU 37/2008 Pasal 37",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 37: (1) Ombudsman menerima Laporan dan memberikan Rekomendasi sebagaimana dimaksud dalam Pasal 35 huruf b dalam hal ditemukan Maladministrasi. (2) Rekomendasi sebagaimana dimaksud pada ayat (1) memuat sekurang-kurangnya: a. uraian tentang Laporan yang disampaikan kepada Ombudsman; b. uraian tentang hasil pemeriksaan; c. bentuk Maladministrasi yang telah terjadi; dan d. kesimpulan dan pendapat Ombudsman mengenai hal-hal yang perlu dilaksanakan Terlapor dan atasan Terlapor. (3) Rekomendasi sebagaimana dimaksud pada ayat (2) disampaikan kepada Pelapor, Terlapor, dan atasan Terlapor dalam waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal Rekomendasi ditandatangani oleh Ketua Ombudsman."
  },
  {
   "id": 164,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "39",
+  "pasal": "38",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 39",
-  "text": "UU 37/2008 Pasal 39: Terlapor dan atasan Terlapor yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 38 ayat (1), ayat (2), atau ayat (4) dikenai sanksi administrasi sesuai dengan ketentuan peraturan perundang-undangan."
+  "label": "UU 37/2008 Pasal 38",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 38: (1) Terlapor dan atasan Terlapor wajib melaksanakan Rekomendasi Ombudsman. (2) Atasan Terlapor wajib menyampaikan laporan kepada Ombudsman tentang pelaksanaan Rekomendasi yang telah dilakukannya disertai hasil pemeriksaannya dalam waktu paling lambat 60 (enam puluh) hari terhitung sejak tanggal diterimanya Rekomendasi. (3) Ombudsman dapat meminta keterangan Terlapor dan/atau atasannya dan melakukan pemeriksaan lapangan untuk memastikan pelaksanaan Rekomendasi. (4) Dalam hal Terlapor dan atasan Terlapor tidak melaksanakan Rekomendasi atau hanya melaksanakan sebagian Rekomendasi dengan alasan yang tidak dapat diterima oleh Ombudsman, Ombudsman dapat mempublikasikan atasan Terlapor yang tidak melaksanakan Rekomendasi dan menyampaikan laporan kepada Dewan Perwakilan Rakyat dan Presiden. Penjelasan: Yang dimaksud dengan ”mempublikasikan” dalam ketentuan ini dilakukan melalui media masa baik cetak maupun elektronik."
  },
  {
   "id": 165,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "40",
+  "pasal": "39",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 40",
-  "text": "UU 37/2008 Pasal 40: Ketua, Wakil Ketua, dan anggota Ombudsman dilarang turut serta memeriksa suatu Laporan atau informasi yang mengandung atau dapat menimbulkan konflik kepentingan dengan dirinya."
+  "label": "UU 37/2008 Pasal 39",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 39: Terlapor dan atasan Terlapor yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 38 ayat (1), ayat (2), atau ayat (4) dikenai sanksi administrasi sesuai dengan ketentuan peraturan perundang-undangan."
  },
  {
   "id": 166,
   "uu": "UU 37/2008",
   "bab": "VII",
-  "pasal": "41",
+  "pasal": "40",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 41",
-  "text": "UU 37/2008 Pasal 41: Ketentuan lebih lanjut mengenai tata cara pemeriksaan dan penyelesaian Laporan diatur dengan Peraturan Ombudsman. Penjelasan: Dalam ketentuan ini pengaturan mengenai tata cara pemeriksaan dan penyelesaian Laporan yang diatur dengan peraturan Ombudsman termasuk pengaturan pelaksanaan Rekomendasi."
+  "label": "UU 37/2008 Pasal 40",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 40: Ketua, Wakil Ketua, dan anggota Ombudsman dilarang turut serta memeriksa suatu Laporan atau informasi yang mengandung atau dapat menimbulkan konflik kepentingan dengan dirinya."
  },
  {
   "id": 167,
   "uu": "UU 37/2008",
-  "bab": "VIII",
-  "pasal": "42",
-  "ayat": "1",
-  "label": "UU 37/2008 Pasal 42 ayat (1)",
-  "text": "UU 37/2008 Pasal 42 ayat (1): (1) Ombudsman menyampaikan laporan berkala dan laporan tahunan kepada Dewan Perwakilan Rakyat dan Presiden."
+  "bab": "VII",
+  "pasal": "41",
+  "ayat": null,
+  "label": "UU 37/2008 Pasal 41",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VII TATA CARA PEMERIKSAAN DAN PENYELESAIAN LAPORAN",
+  "text": "UU 37/2008 Pasal 41: Ketentuan lebih lanjut mengenai tata cara pemeriksaan dan penyelesaian Laporan diatur dengan Peraturan Ombudsman. Penjelasan: Dalam ketentuan ini pengaturan mengenai tata cara pemeriksaan dan penyelesaian Laporan yang diatur dengan peraturan Ombudsman termasuk pengaturan pelaksanaan Rekomendasi."
  },
  {
   "id": 168,
   "uu": "UU 37/2008",
   "bab": "VIII",
   "pasal": "42",
-  "ayat": "2",
-  "label": "UU 37/2008 Pasal 42 ayat (2)",
-  "text": "UU 37/2008 Pasal 42 ayat (2): (2) Laporan berkala disampaikan setiap 3 (tiga) bulan sekali dan laporan tahunan disampaikan pada bulan pertama tahun berikutnya."
+  "ayat": "1",
+  "label": "UU 37/2008 Pasal 42 ayat (1)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VIII LAPORAN BERKALA DAN LAPORAN TAHUNAN",
+  "text": "UU 37/2008 Pasal 42 ayat (1): (1) Ombudsman menyampaikan laporan berkala dan laporan tahunan kepada Dewan Perwakilan Rakyat dan Presiden."
  },
  {
   "id": 169,
   "uu": "UU 37/2008",
   "bab": "VIII",
   "pasal": "42",
-  "ayat": "3",
-  "label": "UU 37/2008 Pasal 42 ayat (3)",
-  "text": "UU 37/2008 Pasal 42 ayat (3): (3) Ombudsman dapat menyampaikan laporan khusus kepada Dewan Perwakilan Rakyat dan Presiden selain laporan berkala dan laporan tahunan sebagaimana dimaksud pada ayat (2)."
+  "ayat": "2",
+  "label": "UU 37/2008 Pasal 42 ayat (2)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VIII LAPORAN BERKALA DAN LAPORAN TAHUNAN",
+  "text": "UU 37/2008 Pasal 42 ayat (2): (2) Laporan berkala disampaikan setiap 3 (tiga) bulan sekali dan laporan tahunan disampaikan pada bulan pertama tahun berikutnya."
  },
  {
   "id": 170,
   "uu": "UU 37/2008",
   "bab": "VIII",
   "pasal": "42",
-  "ayat": "4",
-  "label": "UU 37/2008 Pasal 42 ayat (4)",
-  "text": "UU 37/2008 Pasal 42 ayat (4): (4) Laporan tahunan sebagaimana dimaksud pada ayat (1) dipublikasikan setelah disampaikan kepada Dewan Perwakilan Rakyat dan Presiden oleh Ombudsman."
+  "ayat": "3",
+  "label": "UU 37/2008 Pasal 42 ayat (3)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VIII LAPORAN BERKALA DAN LAPORAN TAHUNAN",
+  "text": "UU 37/2008 Pasal 42 ayat (3): (3) Ombudsman dapat menyampaikan laporan khusus kepada Dewan Perwakilan Rakyat dan Presiden selain laporan berkala dan laporan tahunan sebagaimana dimaksud pada ayat (2)."
  },
  {
   "id": 171,
   "uu": "UU 37/2008",
   "bab": "VIII",
   "pasal": "42",
-  "ayat": "5",
-  "label": "UU 37/2008 Pasal 42 ayat (5)",
-  "text": "UU 37/2008 Pasal 42 ayat (5): (5) Laporan tahunan sebagaimana dimaksud pada ayat (4) sekurang-kurangnya memuat mengenai: a. jumlah dan macam Laporan yang diterima dan ditangani selama 1 (satu) tahun; b. pejabat atau instansi yang tidak bersedia memenuhi permintaan dan/atau melaksanakan Rekomendasi; c. pejabat atau instansi yang tidak bersedia atau lalai melakukan pemeriksaan terhadap pejabat yang dilaporkan, tidak mengambil tindakan administratif, atau tindakan hukum terhadap pejabat yang terbukti bersalah; d. pembelaan atau sanggahan dari atasan pejabat yang mendapat Laporan atau dari pejabat yang mendapat Laporan itu sendiri; e. jumlah dan macam Laporan yang ditolak untuk diperiksa karena tidak memenuhi persyaratan sebagaimana dimaksud dalam Pasal 24 ayat (1) dan Pasal 36 ayat (1); f. laporan keuangan; dan g. kegiatan yang sudah atau yang belum terlaksana dan hal-hal lain yang dianggap perlu."
+  "ayat": "4",
+  "label": "UU 37/2008 Pasal 42 ayat (4)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VIII LAPORAN BERKALA DAN LAPORAN TAHUNAN",
+  "text": "UU 37/2008 Pasal 42 ayat (4): (4) Laporan tahunan sebagaimana dimaksud pada ayat (1) dipublikasikan setelah disampaikan kepada Dewan Perwakilan Rakyat dan Presiden oleh Ombudsman."
  },
  {
   "id": 172,
   "uu": "UU 37/2008",
   "bab": "VIII",
   "pasal": "42",
-  "ayat": null,
-  "label": "UU 37/2008 Pasal 42",
-  "text": "UU 37/2008 Pasal 42: Penjelasan: Laporan yang disampaikan Ombudsman bukan merupakan bentuk pertanggungjawaban baik kepada Dewan Perwakilan Rakyat maupun Presiden. Namun, dapat dijadikan bahan baik bagi Dewan Perwakilan Rakyat maupun Presiden untuk mengambil kebijakan dalam membangun pelayanan publik yang lebih baik. Yang dimaksud dengan “laporan khusus”, antara lain, Laporan yang menjadi perhatian masyarakat dan laporan yang disampaikan kepada Dewan Perwakilan Rakyat dan Presiden yang segera ditindak lanjuti."
+  "ayat": "5",
+  "label": "UU 37/2008 Pasal 42 ayat (5)",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VIII LAPORAN BERKALA DAN LAPORAN TAHUNAN",
+  "text": "UU 37/2008 Pasal 42 ayat (5): (5) Laporan tahunan sebagaimana dimaksud pada ayat (4) sekurang-kurangnya memuat mengenai: a. jumlah dan macam Laporan yang diterima dan ditangani selama 1 (satu) tahun; b. pejabat atau instansi yang tidak bersedia memenuhi permintaan dan/atau melaksanakan Rekomendasi; c. pejabat atau instansi yang tidak bersedia atau lalai melakukan pemeriksaan terhadap pejabat yang dilaporkan, tidak mengambil tindakan administratif, atau tindakan hukum terhadap pejabat yang terbukti bersalah; d. pembelaan atau sanggahan dari atasan pejabat yang mendapat Laporan atau dari pejabat yang mendapat Laporan itu sendiri; e. jumlah dan macam Laporan yang ditolak untuk diperiksa karena tidak memenuhi persyaratan sebagaimana dimaksud dalam Pasal 24 ayat (1) dan Pasal 36 ayat (1); f. laporan keuangan; dan g. kegiatan yang sudah atau yang belum terlaksana dan hal-hal lain yang dianggap perlu."
  },
  {
   "id": 173,
+  "uu": "UU 37/2008",
+  "bab": "VIII",
+  "pasal": "42",
+  "ayat": null,
+  "label": "UU 37/2008 Pasal 42",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB VIII LAPORAN BERKALA DAN LAPORAN TAHUNAN",
+  "text": "UU 37/2008 Pasal 42: Penjelasan: Laporan yang disampaikan Ombudsman bukan merupakan bentuk pertanggungjawaban baik kepada Dewan Perwakilan Rakyat maupun Presiden. Namun, dapat dijadikan bahan baik bagi Dewan Perwakilan Rakyat maupun Presiden untuk mengambil kebijakan dalam membangun pelayanan publik yang lebih baik. Yang dimaksud dengan “laporan khusus”, antara lain, Laporan yang menjadi perhatian masyarakat dan laporan yang disampaikan kepada Dewan Perwakilan Rakyat dan Presiden yang segera ditindak lanjuti."
+ },
+ {
+  "id": 174,
   "uu": "UU 37/2008",
   "bab": "IX",
   "pasal": "43",
   "ayat": null,
   "label": "UU 37/2008 Pasal 43",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB IX PERWAKILAN OMBUDSMAN DI DAERAH",
   "text": "UU 37/2008 Pasal 43: (1) Apabila dipandang perlu, Ombudsman dapat mendirikan perwakilan Ombudsman di daerah provinsi atau kabupaten/kota. (2) Perwakilan Ombudsman sebagaimana dimaksud pada ayat (1) mempunyai hubungan hierarkis dengan Ombudsman dan dipimpin oleh seorang kepala perwakilan. (3) Kepala perwakilan sebagaimana dimaksud pada ayat (2) dibantu oleh asisten Ombudsman. (4) Ketentuan mengenai fungsi, tugas, dan wewenang Ombudsman secara mutatis mutandis berlaku bagi perwakilan Ombudsman. Penjelasan: Yang dimaksud dengan “mutatis mutandis” adalah ketentuan mengenai fungsi, tugas, dan wewenang Ombudsman yang berlaku bagi Ombudsman juga berlaku bagi perwakilan Ombudsman dengan melakukan perubahan-perubahan seperlunya."
  },
  {
-  "id": 174,
+  "id": 175,
   "uu": "UU 37/2008",
   "bab": "X",
   "pasal": "44",
   "ayat": null,
   "label": "UU 37/2008 Pasal 44",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB X KETENTUAN PIDANA",
   "text": "UU 37/2008 Pasal 44: Setiap orang yang menghalangi Ombudsman dalam melakukan pemeriksaan sebagaimana dimaksud dalam Pasal 28 dipidana dengan pidana penjara paling lama 2 (dua) tahun atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah)."
- },
- {
-  "id": 175,
-  "uu": "UU 37/2008",
-  "bab": "XI",
-  "pasal": "45",
-  "ayat": null,
-  "label": "UU 37/2008 Pasal 45",
-  "text": "UU 37/2008 Pasal 45: Pada saat Undang-Undang ini mulai berlaku: a. Komisi Ombudsman Nasional yang dibentuk berdasarkan Keputusan Presiden Nomor 44 Tahun 2000 tentang Komisi Ombudsman Nasional dinyatakan sebagai Ombudsman menurut Undang- Undang ini; b. Ketua, Wakil Ketua, dan anggota Komisi Ombudsman Nasional yang dibentuk dengan Keputusan Presiden Nomor 44 Tahun 2000 tentang Komisi Ombudsman Nasional tetap menjalankan fungsi, tugas, dan wewenangnya berdasarkan Undang-Undang ini sampai ditetapkannya keanggotaan Ombudsman yang baru; c. semua Laporan yang sedang diperiksa oleh Komisi Ombudsman Nasional tetap dilanjutkan penyelesaiannya berdasarkan Undang-Undang ini; d. dalam waktu paling lama 1 (satu) tahun sejak mulai berlakunya Undang-Undang ini, susunan organisasi, keanggotaan, tugas, dan wewenang serta ketentuan prosedur pemeriksaan dan penyelesaian Laporan Komisi Ombudsman Nasional harus disesuaikan dengan Undang-Undang ini."
  },
  {
   "id": 176,
   "uu": "UU 37/2008",
   "bab": "XI",
-  "pasal": "46",
+  "pasal": "45",
   "ayat": null,
-  "label": "UU 37/2008 Pasal 46",
-  "text": "UU 37/2008 Pasal 46: (1) Pada saat Undang-Undang ini mulai berlaku, nama “Ombudsman” yang telah digunakan sebagai nama oleh institusi, lembaga, badan hukum, terbitan atau lainnya yang bukan merupakan lembaga Ombudsman yang melaksanakan fungsi dan tugas berdasarkan Undang-Undang ini harus diganti dalam waktu paling lambat 2 (dua) tahun sejak mulai berlakunya Undang-Undang ini. (2) Institusi, lembaga, badan hukum, terbitan atau lainnya yang tidak melaksanakan ketentuan sebagaimana dimaksud pada ayat (1), dianggap menggunakan nama “Ombudsman” secara tidak sah."
+  "label": "UU 37/2008 Pasal 45",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB XI KETENTUAN PERALIHAN",
+  "text": "UU 37/2008 Pasal 45: Pada saat Undang-Undang ini mulai berlaku: a. Komisi Ombudsman Nasional yang dibentuk berdasarkan Keputusan Presiden Nomor 44 Tahun 2000 tentang Komisi Ombudsman Nasional dinyatakan sebagai Ombudsman menurut Undang- Undang ini; b. Ketua, Wakil Ketua, dan anggota Komisi Ombudsman Nasional yang dibentuk dengan Keputusan Presiden Nomor 44 Tahun 2000 tentang Komisi Ombudsman Nasional tetap menjalankan fungsi, tugas, dan wewenangnya berdasarkan Undang-Undang ini sampai ditetapkannya keanggotaan Ombudsman yang baru; c. semua Laporan yang sedang diperiksa oleh Komisi Ombudsman Nasional tetap dilanjutkan penyelesaiannya berdasarkan Undang-Undang ini; d. dalam waktu paling lama 1 (satu) tahun sejak mulai berlakunya Undang-Undang ini, susunan organisasi, keanggotaan, tugas, dan wewenang serta ketentuan prosedur pemeriksaan dan penyelesaian Laporan Komisi Ombudsman Nasional harus disesuaikan dengan Undang-Undang ini."
  },
  {
   "id": 177,
+  "uu": "UU 37/2008",
+  "bab": "XI",
+  "pasal": "46",
+  "ayat": null,
+  "label": "UU 37/2008 Pasal 46",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB XI KETENTUAN PERALIHAN",
+  "text": "UU 37/2008 Pasal 46: (1) Pada saat Undang-Undang ini mulai berlaku, nama “Ombudsman” yang telah digunakan sebagai nama oleh institusi, lembaga, badan hukum, terbitan atau lainnya yang bukan merupakan lembaga Ombudsman yang melaksanakan fungsi dan tugas berdasarkan Undang-Undang ini harus diganti dalam waktu paling lambat 2 (dua) tahun sejak mulai berlakunya Undang-Undang ini. (2) Institusi, lembaga, badan hukum, terbitan atau lainnya yang tidak melaksanakan ketentuan sebagaimana dimaksud pada ayat (1), dianggap menggunakan nama “Ombudsman” secara tidak sah."
+ },
+ {
+  "id": 178,
   "uu": "UU 37/2008",
   "bab": "XII",
   "pasal": "47",
   "ayat": null,
   "label": "UU 37/2008 Pasal 47",
+  "konteks": "Undang-Undang Nomor 37 Tahun 2008 tentang Ombudsman Republik Indonesia | BAB XII KETENTUAN PENUTUP",
   "text": "UU 37/2008 Pasal 47: Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Oktober 2008 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 7 Oktober 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 139 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan Penjelasan: TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4899"
  }
 ]

@@ -19,7 +19,7 @@ def fixed_chunks(main, uu, size=600, overlap=100):
 
 if __name__ == '__main__':
     chunks = []
-    for path, uu in SOURCES:
+    for path, uu, _ in SOURCES:
         main_t, _ = split_main_penjelasan(clean(load_text(path)))
         for c in fixed_chunks(parse_pasal(main_t), uu):
             c['id'] = len(chunks)

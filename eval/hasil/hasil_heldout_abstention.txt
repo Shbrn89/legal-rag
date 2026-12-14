@@ -1,0 +1,4 @@
+True | Berapa denda pelanggaran lalu lintas? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Apa isi UU Cipta Kerja? | Tidak ditemukan dalam dokumen yang tersedia.
+True | Bagaimana cara mendaftar BPJS Kesehatan? | Tidak ditemukan dalam dokumen yang tersedia.
+Abstention: 3/3

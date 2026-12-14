@@ -1,0 +1,537 @@
+[
+ {
+  "question": "Berapa lama paling lambat saya bisa mengadu setelah menerima layanan?",
+  "gold": [
+   "UU 25/2009:42"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 60 ayat (2)",
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 60 ayat (4)",
+   "UU 25/2009 Pasal 60 ayat (1)",
+   "UU 25/2009 Pasal 60 ayat (6)",
+   "UU 25/2009 Pasal 60"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Pengaduan harus diajukan paling lambat 30 (tiga puluh) hari sejak pengadu menerima pelayanan [UU 25/2009 Pasal 42 ayat (2)]."
+ },
+ {
+  "question": "Dalam berapa hari instansi harus menanggapi pengaduan?",
+  "gold": [
+   "UU 25/2009:44"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 43",
+   "UU 25/2009 Pasal 45",
+   "UU 25/2009 Pasal 47",
+   "UU 25/2009 Pasal 36"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Penyelenggara dan/atau ombudsman wajib menanggapi pengaduan masyarakat paling lambat 14 (empat belas) hari sejak pengaduan diterima [UU 25/2009 Pasal 44]."
+ },
+ {
+  "question": "Berapa lama instansi harus memutuskan hasil pemeriksaan pengaduan?",
+  "gold": [
+   "UU 25/2009:50"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 47",
+   "UU 37/2008 Pasal 27",
+   "UU 25/2009 Pasal 49",
+   "UU 25/2009 Pasal 36",
+   "UU 37/2008 Pasal 36"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Penyelenggara wajib memutuskan hasil pemeriksaan pengaduan paling lambat 60 hari sejak berkas pengaduan dinyatakan lengkap [UU 25/2009 Pasal 50 ayat (1)]."
+ },
+ {
+  "question": "Apakah warga bisa menggugat ke PTUN?",
+  "gold": [
+   "UU 25/2009:51"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 51",
+   "UU 25/2009 Pasal 4",
+   "UU 25/2009 Pasal 1 ayat (6)",
+   "UU 25/2009 Pasal 60 ayat (5)",
+   "UU 25/2009 Pasal 52",
+   "UU 37/2008 Pasal 10",
+   "UU 25/2009 Pasal 5",
+   "UU 25/2009 Pasal 28"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Masyarakat dapat menggugat penyelenggara atau pelaksana melalui peradilan tata usaha negara apabila pelayanan yang diberikan menimbulkan kerugian di bidang tata usaha negara [UU 25/2009 Pasal 51]."
+ },
+ {
+  "question": "Apa yang dimaksud maklumat pelayanan?",
+  "gold": [
+   "UU 25/2009:1"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 1 ayat (8)",
+   "UU 25/2009 Pasal 22",
+   "UU 25/2009 Pasal 23",
+   "UU 25/2009 Pasal 13",
+   "UU 25/2009 Pasal 4",
+   "UU 25/2009 Pasal 1 ayat (1)",
+   "UU 25/2009 Pasal 15",
+   "UU 25/2009 Pasal 8"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Maklumat pelayanan adalah pernyataan tertulis yang berisi keseluruhan rincian kewajiban dan janji yang terdapat dalam standar pelayanan [UU 25/2009 Pasal 1 ayat (8)]."
+ },
+ {
+  "question": "Apa saja komponen yang harus ada dalam standar pelayanan?",
+  "gold": [
+   "UU 25/2009:21"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 21",
+   "UU 25/2009 Pasal 20",
+   "UU 25/2009 Pasal 18",
+   "UU 25/2009 Pasal 60 ayat (4)",
+   "UU 25/2009 Pasal 1 ayat (7)",
+   "UU 25/2009 Pasal 19",
+   "UU 25/2009 Pasal 1 ayat (8)",
+   "UU 25/2009 Pasal 15"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Komponen standar pelayanan sekurang-kurangnya meliputi:\n1. Dasar hukum.\n2. Persyaratan.\n3. Sistem, mekanisme, dan prosedur.\n4. Jangka waktu penyelesaian.\n5. Biaya/tarif.\n6. Produk pelayanan.\n7. Sarana, prasarana, dan/atau fasilitas.\n8. Kompetensi pelaksana.\n9. Pengawasan internal.\n10. Penanganan pengaduan, saran, dan masukan.\n11. Jumlah pelaksana.\n12. Jaminan pelayanan yang memberikan kepastian pelayanan dilaksanakan sesuai dengan standar pelayanan.\n13. Jaminan keamanan dan keselamatan pelayanan dalam bentuk komitmen untuk memberikan rasa aman, bebas dari bahaya, dan risiko keragu-raguan.\n14. Evaluasi kinerja pelaksana [UU 25/2009 Pasal 21]."
+ },
+ {
+  "question": "Apakah maklumat pelayanan harus diumumkan ke publik?",
+  "gold": [
+   "UU 25/2009:22"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 22",
+   "UU 25/2009 Pasal 1 ayat (8)",
+   "UU 25/2009 Pasal 23",
+   "UU 25/2009 Pasal 1 ayat (1)",
+   "UU 25/2009 Pasal 24",
+   "UU 25/2009 Pasal 8",
+   "UU 25/2009 Pasal 3",
+   "UU 25/2009 Pasal 35"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ya, maklumat pelayanan wajib dipublikasikan secara jelas dan luas agar mudah diketahui, dilihat, dibaca, dan diakses oleh khalayak [UU 25/2009 Pasal 22]."
+ },
+ {
+  "question": "Berapa lama batas kerja sama tertentu dengan pihak lain?",
+  "gold": [
+   "UU 25/2009:13"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 13",
+   "UU 25/2009 Pasal 13 ayat (4)",
+   "UU 25/2009 Pasal 13 ayat (1)",
+   "UU 25/2009 Pasal 13 ayat (5)",
+   "UU 25/2009 Pasal 13 ayat (3)",
+   "UU 25/2009 Pasal 17",
+   "UU 25/2009 Pasal 12",
+   "UU 25/2009 Pasal 5"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Kerja sama tertentu dengan pihak lain tidak boleh lebih dari 14 (empat belas) hari dan tidak boleh dilakukan pengulangan [UU 25/2009 Pasal 13 ayat (5)]."
+ },
+ {
+  "question": "Berapa hari sebelum perbaikan fasilitas, instansi harus mengumumkannya?",
+  "gold": [
+   "UU 25/2009:28"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 28",
+   "UU 25/2009 Pasal 54 ayat (11)",
+   "UU 37/2008 Pasal 27",
+   "UU 25/2009 Pasal 10",
+   "UU 25/2009 Pasal 25",
+   "UU 25/2009 Pasal 44",
+   "UU 37/2008 Pasal 36",
+   "UU 37/2008 Pasal 25"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Penyelenggara wajib mengumumkan perbaikan sarana, prasarana, dan/atau fasilitas pelayanan publik selambat-lambatnya 30 (tiga puluh) hari kalender sebelum pelaksanaan pekerjaan dimulai [UU 25/2009 Pasal 28]."
+ },
+ {
+  "question": "Kalau berkas pengaduan saya kurang lengkap, berapa lama waktu melengkapinya?",
+  "gold": [
+   "UU 25/2009:44"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 36",
+   "UU 25/2009 Pasal 50",
+   "UU 37/2008 Pasal 25",
+   "UU 25/2009 Pasal 37",
+   "UU 25/2009 Pasal 23",
+   "UU 25/2009 Pasal 43"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Dalam hal berkas pengaduan atau materi aduan tidak lengkap, pengadu wajib melengkapinya selambat-lambatnya 30 hari terhitung sejak menerima tanggapan atau pemberitahuan dari penyelenggara atau ombudsman [UU 25/2009 Pasal 44 ayat (4) dan UU 37/2008 Pasal 25 ayat (3)]."
+ },
+ {
+  "question": "Apa yang terjadi kalau berkas pengaduan tidak dilengkapi tepat waktu?",
+  "gold": [
+   "UU 25/2009:44"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 36",
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 42",
+   "UU 37/2008 Pasal 25",
+   "UU 25/2009 Pasal 28",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 21"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Jika berkas pengaduan tidak dilengkapi dalam batas waktu yang ditentukan, pengadu dianggap mencabut pengaduannya [UU 25/2009 Pasal 44]."
+ },
+ {
+  "question": "Apa saja yang harus ditulis dalam surat pengaduan?",
+  "gold": [
+   "UU 25/2009:42"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 43",
+   "UU 25/2009 Pasal 36",
+   "UU 25/2009 Pasal 37",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 40"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Surat pengaduan harus ditulis secara tertulis dan memuat:\na. nama dan alamat lengkap;\nb. uraian pelayanan yang tidak sesuai dengan standar pelayanan dan uraian kerugian materiel atau immateriel yang diderita;\nc. permintaan penyelesaian yang diajukan; dan\nd. tempat, waktu penyampaian, dan tanda tangan [UU 25/2009 Pasal 42 ayat (3)]."
+ },
+ {
+  "question": "Bolehkah identitas pengadu dirahasiakan?",
+  "gold": [
+   "UU 25/2009:42"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 43",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 37",
+   "UU 37/2008 Pasal 24",
+   "UU 25/2009 Pasal 36"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Boleh, dalam keadaan tertentu nama dan identitas pengadu dapat dirahasiakan [UU 25/2009 Pasal 42 ayat (5)]."
+ },
+ {
+  "question": "Apa saja hak masyarakat dalam pelayanan publik?",
+  "gold": [
+   "UU 25/2009:18"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 40",
+   "UU 25/2009 Pasal 19",
+   "UU 25/2009 Pasal 39",
+   "UU 25/2009 Pasal 18",
+   "UU 25/2009 Pasal 14",
+   "UU 25/2009 Pasal 3",
+   "UU 25/2009 Pasal 29",
+   "UU 25/2009 Pasal 4"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Masyarakat berhak: mengetahui kebenaran isi standar pelayanan; mengawasi pelaksanaan standar pelayanan; mendapat tanggapan terhadap pengaduan yang diajukan; mendapat advokasi, perlindungan, dan/atau pemenuhan pelayanan; memberitahukan kepada pimpinan penyelenggara untuk memperbaiki pelayanan apabila pelayanan yang diberikan tidak sesuai dengan standar pelayanan; memberitahukan kepada pelaksana untuk memperbaiki pelayanan apabila pelayanan yang diberikan tidak sesuai dengan standar pelayanan; mengadukan pelaksana yang melakukan penyimpangan standar pelayanan dan/atau tidak memperbaiki pelayanan kepada penyelenggara dan ombudsman; mengadukan penyelenggara yang melakukan penyimpangan standar pelayanan dan/atau tidak memperbaiki pelayanan kepada pembina penyelenggara dan ombudsman; dan mendapat pelayanan yang berkualitas sesuai dengan asas dan tujuan pelayanan [UU 25/2009 Pasal 18]. Selain itu, masyarakat berhak mengadukan penyelenggaraan pelayanan publik kepada penyelenggara, ombudsman, dan/atau Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, serta dijamin hak-haknya oleh peraturan perundang-undangan [UU 25/2009 Pasal 40 ayat (1) dan (2)]."
+ },
+ {
+  "question": "Apa saja larangan bagi pelaksana pelayanan publik?",
+  "gold": [
+   "UU 25/2009:17"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 17",
+   "UU 25/2009 Pasal 41",
+   "UU 25/2009 Pasal 14",
+   "UU 25/2009 Pasal 40",
+   "UU 25/2009 Pasal 1 ayat (5)",
+   "UU 25/2009 Pasal 25",
+   "UU 25/2009 Pasal 29",
+   "UU 25/2009 Pasal 26"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Pelaksana pelayanan publik dilarang:\na. merangkap sebagai komisaris atau pengurus organisasi usaha bagi pelaksana yang berasal dari lingkungan instansi pemerintah, badan usaha milik negara, dan badan usaha milik daerah;\nb. meninggalkan tugas dan kewajiban, kecuali mempunyai alasan yang jelas, rasional, dan sah sesuai dengan peraturan perundang-undangan;\nc. menambah pelaksana tanpa persetujuan penyelenggara;\nd. membuat perjanjian kerja sama dengan pihak lain tanpa persetujuan penyelenggara; dan\ne. melanggar asas penyelenggaraan pelayanan publik [UU 25/2009 Pasal 17]."
+ },
+ {
+  "question": "Pihak swasta yang diberi sebagian tugas pelayanan harus berbentuk apa?",
+  "gold": [
+   "UU 25/2009:13"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 13",
+   "UU 25/2009 Pasal 13 ayat (1)",
+   "UU 25/2009 Pasal 5 ayat (4)",
+   "UU 37/2008 Pasal 6",
+   "UU 25/2009 Pasal 20",
+   "UU 25/2009 Pasal 5 ayat (3)",
+   "UU 25/2009 Pasal 1 ayat (13)",
+   "UU 25/2009 Pasal 5 ayat (7)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Berdasarkan konteks yang tersedia, tidak disebutkan secara spesifik mengenai bentuk badan hukum atau susunan organisasi yang harus dimiliki oleh pihak swasta yang diberi sebagian tugas pelayanan, namun pihak lain tersebut dapat berupa penunjukan operator pelaksana atau kontraktor yang diberi hak menjalankan fungsi penyelenggara [UU 25/2009 Pasal 13]."
+ },
+ {
+  "question": "Apakah anggaran pelayanan publik boleh dipakai untuk kegiatan lain?",
+  "gold": [
+   "UU 25/2009:33"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 33",
+   "UU 25/2009 Pasal 32",
+   "UU 25/2009 Pasal 5",
+   "UU 25/2009 Pasal 5 ayat (1)",
+   "UU 25/2009 Pasal 5 ayat (3)",
+   "UU 25/2009 Pasal 1 ayat (1)",
+   "UU 25/2009 Pasal 5 ayat (4)",
+   "UU 25/2009 Pasal 13 ayat (1)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Penyelenggara dilarang membiayai kegiatan lain dengan menggunakan alokasi anggaran yang diperuntukkan pelayanan publik [UU 25/2009 Pasal 33 ayat (3)]."
+ },
+ {
+  "question": "Bagaimana pelayanan untuk kelompok rentan?",
+  "gold": [
+   "UU 25/2009:29"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 29",
+   "UU 25/2009 Pasal 4",
+   "UU 25/2009 Pasal 21",
+   "UU 25/2009 Pasal 30",
+   "UU 25/2009 Pasal 5",
+   "UU 25/2009 Pasal 18",
+   "UU 25/2009 Pasal 1 ayat (6)",
+   "UU 25/2009 Pasal 12"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Pelayanan untuk kelompok rentan diberikan dengan perlakuan khusus tanpa tambahan biaya, dan sarana, prasarana, serta fasilitasnya dilarang digunakan oleh orang yang tidak berhak [UU 25/2009 Pasal 29]. Selain itu, pemberian fasilitas dan perlakuan khusus bagi kelompok rentan merupakan salah satu asas penyelenggaraan pelayanan publik untuk menciptakan keadilan dalam pelayanan [UU 25/2009 Pasal 4]."
+ },
+ {
+  "question": "Siapa yang menetapkan biaya atau tarif pelayanan publik?",
+  "gold": [
+   "UU 25/2009:31"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 31",
+   "UU 25/2009 Pasal 5 ayat (1)",
+   "UU 25/2009 Pasal 9",
+   "UU 25/2009 Pasal 1 ayat (2)",
+   "UU 25/2009 Pasal 20",
+   "UU 25/2009 Pasal 1 ayat (4)",
+   "UU 25/2009 Pasal 33",
+   "UU 25/2009 Pasal 1 ayat (1)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Biaya atau tarif pelayanan publik ditetapkan dengan persetujuan Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, Dewan Perwakilan Rakyat Daerah Kabupaten/Kota dan berdasarkan peraturan perundang-undangan [UU 25/2009 Pasal 31 ayat (4)]."
+ },
+ {
+  "question": "Seberapa sering penilaian kinerja pelayanan publik dilakukan?",
+  "gold": [
+   "UU 25/2009:38"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 38",
+   "UU 25/2009 Pasal 10",
+   "UU 25/2009 Pasal 7 ayat (4)",
+   "UU 25/2009 Pasal 6 ayat (5)",
+   "UU 25/2009 Pasal 35",
+   "UU 25/2009 Pasal 6 ayat (6)",
+   "UU 25/2009 Pasal 1 ayat (7)",
+   "UU 25/2009 Pasal 6 ayat (4)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Penyelenggara berkewajiban melakukan penilaian kinerja penyelenggaraan pelayanan publik secara berkala, yang dilakukan secara rutin, teratur, dan dalam jangka waktu tertentu sekurang-kurangnya 1 (satu) kali dalam setahun [UU 25/2009 Pasal 38]."
+ },
+ {
+  "question": "Apa tujuan dibentuknya Ombudsman?",
+  "gold": [
+   "UU 37/2008:4"
+  ],
+  "retrieved": [
+   "UU 37/2008 Pasal 2",
+   "UU 37/2008 Pasal 4",
+   "UU 37/2008 Pasal 3",
+   "UU 37/2008 Pasal 11",
+   "UU 37/2008 Pasal 14",
+   "UU 37/2008 Pasal 6",
+   "UU 25/2009 Pasal 1 ayat (13)",
+   "UU 37/2008 Pasal 15 ayat (1)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ombudsman bertujuan untuk:\na. mewujudkan negara hukum yang demokratis, adil, dan sejahtera;\nb. mendorong penyelenggaraan negara dan pemerintahan yang efektif dan efisien, jujur, terbuka, bersih, serta bebas dari korupsi, kolusi, dan nepotisme;\nc. meningkatkan mutu pelayanan negara di segala bidang agar setiap warga negara dan penduduk memperoleh keadilan, rasa aman, dan kesejahteraan yang semakin baik;\nd. membantu menciptakan dan meningkatkan upaya untuk pemberantasan dan pencegahan praktek-praktek Maladministrasi, diskriminasi, kolusi, korupsi, serta nepotisme;\ne. meningkatkan budaya hukum nasional, kesadaran hukum masyarakat, dan supremasi hukum yang berintikan kebenaran serta keadilan [UU 37/2008 Pasal 4]."
+ },
+ {
+  "question": "Di mana Ombudsman berkedudukan?",
+  "gold": [
+   "UU 37/2008:5"
+  ],
+  "retrieved": [
+   "UU 37/2008 Pasal 5",
+   "UU 37/2008 Pasal 43",
+   "UU 37/2008 Pasal 11",
+   "UU 37/2008 Pasal 12",
+   "UU 37/2008 Pasal 14",
+   "UU 37/2008 Pasal 17",
+   "UU 37/2008 Pasal 18",
+   "UU 37/2008 Pasal 10"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ombudsman berkedudukan di ibu kota negara Republik Indonesia dengan wilayah kerja meliputi seluruh wilayah negara Republik Indonesia [UU 37/2008 Pasal 5]."
+ },
+ {
+  "question": "Apa fungsi Ombudsman?",
+  "gold": [
+   "UU 37/2008:6"
+  ],
+  "retrieved": [
+   "UU 37/2008 Pasal 6",
+   "UU 37/2008 Pasal 8 ayat (2)",
+   "UU 37/2008 Pasal 43",
+   "UU 37/2008 Pasal 13",
+   "UU 37/2008 Pasal 12",
+   "UU 37/2008 Pasal 7",
+   "UU 37/2008 Pasal 11",
+   "UU 37/2008 Pasal 46"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ombudsman berfungsi mengawasi penyelenggaraan pelayanan publik yang diselenggarakan oleh Penyelenggara Negara dan pemerintahan baik di pusat maupun di daerah termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum Milik Negara serta badan swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu [UU 37/2008 Pasal 6]."
+ },
+ {
+  "question": "Apa saja tugas Ombudsman?",
+  "gold": [
+   "UU 37/2008:7"
+  ],
+  "retrieved": [
+   "UU 37/2008 Pasal 12",
+   "UU 37/2008 Pasal 6",
+   "UU 37/2008 Pasal 7",
+   "UU 37/2008 Pasal 2",
+   "UU 37/2008 Pasal 3",
+   "UU 37/2008 Pasal 43",
+   "UU 37/2008 Pasal 11",
+   "UU 37/2008 Pasal 10"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ombudsman bertugas:\na. menerima Laporan atas dugaan Maladministrasi dalam penyelenggaraan pelayanan publik;\nb. melakukan pemeriksaan substansi atas Laporan;\nc. menindaklanjuti Laporan yang tercakup dalam ruang lingkup kewenangan Ombudsman;\nd. melakukan investigasi atas prakarsa sendiri terhadap dugaan Maladministrasi dalam penyelenggaraan pelayanan publik;\ne. melakukan koordinasi dan kerja sama dengan lembaga negara atau lembaga pemerintahan lainnya serta lembaga kemasyarakatan dan perseorangan;\nf. membangun jaringan kerja;\ng. melakukan upaya pencegahan Maladministrasi dalam penyelenggaraan pelayanan publik; dan\nh. melakukan tugas lain yang diberikan oleh undang-undang [UU 37/2008 Pasal 7]."
+ },
+ {
+  "question": "Kalau instansi tidak menanggapi pengaduan saya, bisa lapor ke mana?",
+  "gold": [
+   "UU 25/2009:40",
+   "UU 25/2009:46"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 44",
+   "UU 37/2008 Pasal 36",
+   "UU 37/2008 Pasal 34",
+   "UU 25/2009 Pasal 43",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 54 ayat (11)",
+   "UU 37/2008 Pasal 8 ayat (1)"
+  ],
+  "gold_retrieved": false,
+  "refused": false,
+  "answer": "Berdasarkan dokumen yang tersedia, informasi mengenai ke mana harus melapor jika instansi tidak menanggapi pengaduan tidak tercantum secara lengkap, namun disebutkan bahwa penyelenggara dan/atau ombudsman wajib menanggapi pengaduan masyarakat [UU 25/2009 Pasal 44]."
+ },
+ {
+  "question": "Apa dasar kewenangan Ombudsman menerima pengaduan pelayanan publik?",
+  "gold": [
+   "UU 25/2009:46",
+   "UU 37/2008:7"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 1 ayat (13)",
+   "UU 25/2009 Pasal 46",
+   "UU 37/2008 Pasal 7",
+   "UU 25/2009 Pasal 40",
+   "UU 37/2008 Pasal 1",
+   "UU 37/2008 Pasal 6",
+   "UU 37/2008 Pasal 8 ayat (2)",
+   "UU 37/2008 Pasal 12"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ombudsman memiliki kewenangan menerima pengaduan dari masyarakat mengenai penyelenggaraan pelayanan publik berdasarkan ketentuan yang diatur dalam undang-undang [UU 25/2009 Pasal 46 ayat (1)]."
+ },
+ {
+  "question": "Siapa yang mengawasi pelayanan publik dari luar instansi?",
+  "gold": [
+   "UU 25/2009:35",
+   "UU 37/2008:6"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 1 ayat (13)",
+   "UU 37/2008 Pasal 6",
+   "UU 25/2009 Pasal 5 ayat (4)",
+   "UU 25/2009 Pasal 5 ayat (3)",
+   "UU 25/2009 Pasal 18",
+   "UU 25/2009 Pasal 5 ayat (7)",
+   "UU 25/2009 Pasal 35",
+   "UU 25/2009 Pasal 33"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Pengawasan eksternal atau pengawasan dari luar penyelenggara pelayanan publik dilakukan melalui pengawasan oleh masyarakat berupa laporan atau pengaduan masyarakat, pengawasan oleh ombudsman, serta pengawasan oleh Dewan Perwakilan Rakyat, Dewan Perwakilan Rakyat Daerah Provinsi, dan Dewan Perwakilan Rakyat Daerah Kabupaten/Kota [UU 25/2009 Pasal 35]."
+ },
+ {
+  "question": "Kalau saya tidak mau pengaduan diselesaikan instansi itu sendiri, ke lembaga mana?",
+  "gold": [
+   "UU 25/2009:46"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 6",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 45",
+   "UU 25/2009 Pasal 36",
+   "UU 25/2009 Pasal 33",
+   "UU 25/2009 Pasal 50",
+   "UU 37/2008 Pasal 36",
+   "UU 25/2009 Pasal 44"
+  ],
+  "gold_retrieved": false,
+  "refused": false,
+  "answer": "Pengaduan terhadap penyelenggara yang berbentuk korporasi dan lembaga independen ditujukan kepada pejabat yang bertanggung jawab pada instansi pemerintah yang memberikan misi atau penugasan, sedangkan pengaduan terhadap penyelenggara lainnya ditujukan kepada atasan satuan kerja penyelenggara atau atasan pelaksana [UU 25/2009 Pasal 45]. Dalam penyelesaian ganti rugi, ombudsman dapat melakukan mediasi, konsiliasi, dan ajudikasi khusus [UU 25/2009 Pasal 50]."
+ }
+]

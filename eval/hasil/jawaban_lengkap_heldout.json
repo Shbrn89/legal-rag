@@ -1,0 +1,174 @@
+[
+ {
+  "question": "Siapa yang berwenang menghukum pelaksana yang melanggar standar pelayanan?",
+  "gold": [
+   "UU 25/2009:41"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 18",
+   "UU 25/2009 Pasal 17",
+   "UU 25/2009 Pasal 41",
+   "UU 25/2009 Pasal 20",
+   "UU 25/2009 Pasal 54 ayat (8)",
+   "UU 25/2009 Pasal 54 ayat (1)",
+   "UU 25/2009 Pasal 21",
+   "UU 25/2009 Pasal 16"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Atasan pelaksana berwenang menjatuhkan sanksi kepada pelaksana yang melakukan pelanggaran berdasarkan aduan masyarakat dan/atau berdasarkan kewenangan yang dimiliki atasan sesuai dengan peraturan perundang-undangan [UU 25/2009 Pasal 41]."
+ },
+ {
+  "question": "Apakah orang yang mengadu boleh menuntut ganti rugi?",
+  "gold": [
+   "UU 25/2009:42",
+   "UU 25/2009:50"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 55",
+   "UU 25/2009 Pasal 60 ayat (7)",
+   "UU 25/2009 Pasal 57",
+   "UU 37/2008 Pasal 8 ayat (1)",
+   "UU 37/2008 Pasal 44"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ya, orang yang mengadu boleh menuntut ganti rugi dengan cara menguraikan kerugian yang ditimbulkan akibat pelayanan yang tidak sesuai dengan standar pelayanan dan dapat memasukkannya dalam surat pengaduan [UU 25/2009 Pasal 42 ayat (4) dan Pasal 48 ayat (4)]."
+ },
+ {
+  "question": "Apa yang dimaksud dengan ajudikasi?",
+  "gold": [
+   "UU 25/2009:1"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 1 ayat (11)",
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 1 ayat (10)",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 52",
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 47",
+   "UU 25/2009 Pasal 43"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Ajudikasi adalah proses penyelesaian sengketa pelayanan publik antarpara pihak yang diputus oleh ombudsman [UU 25/2009 Pasal 1 ayat (11)]."
+ },
+ {
+  "question": "Siapa pembina pelayanan publik di tingkat kabupaten?",
+  "gold": [
+   "UU 25/2009:6"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 6 ayat (2)",
+   "UU 25/2009 Pasal 6 ayat (1)",
+   "UU 25/2009 Pasal 6 ayat (6)",
+   "UU 25/2009 Pasal 7",
+   "UU 25/2009 Pasal 6 ayat (3)",
+   "UU 25/2009 Pasal 6 ayat (5)",
+   "UU 25/2009 Pasal 7 ayat (2)",
+   "UU 25/2009 Pasal 6 ayat (4)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Pembina pelayanan publik di tingkat kabupaten adalah bupati [UU 25/2009 Pasal 6 ayat (2)]."
+ },
+ {
+  "question": "Bolehkah saham BUMN penyelenggara pelayanan publik dijual?",
+  "gold": [
+   "UU 25/2009:27"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 27",
+   "UU 25/2009 Pasal 1 ayat (2)",
+   "UU 25/2009 Pasal 13 ayat (4)",
+   "UU 25/2009 Pasal 13 ayat (1)",
+   "UU 25/2009 Pasal 6 ayat (1)",
+   "UU 25/2009 Pasal 1 ayat (4)",
+   "UU 25/2009 Pasal 32",
+   "UU 25/2009 Pasal 53"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Saham penyelenggara yang berbentuk badan usaha milik negara yang berkaitan dengan pelayanan publik dilarang dipindahtangankan dalam keadaan apa pun, baik langsung maupun tidak langsung melalui penjualan, penjaminan, atau hal-hal yang mengakibatkan beralihnya kekuasaan menjalankan korporasi atau hilangnya hak-hak yang menjadi milik korporasi [UU 25/2009 Pasal 27 ayat (1)]. Perbuatan tersebut dinyatakan batal demi hukum [UU 25/2009 Pasal 27 ayat (2)]."
+ },
+ {
+  "question": "Berapa hari setelah diputuskan, hasil pemeriksaan pengaduan harus disampaikan ke pengadu?",
+  "gold": [
+   "UU 25/2009:50"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 50",
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 42",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 49",
+   "UU 25/2009 Pasal 43",
+   "UU 25/2009 Pasal 36",
+   "UU 37/2008 Pasal 27"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Hasil pemeriksaan pengaduan wajib disampaikan kepada pihak pengadu paling lambat 14 (empat belas) hari sejak diputuskan [UU 25/2009 Pasal 50 ayat (2)]."
+ },
+ {
+  "question": "Apa kewajiban instansi soal sarana pengaduan?",
+  "gold": [
+   "UU 25/2009:36"
+  ],
+  "retrieved": [
+   "UU 25/2009 Pasal 36",
+   "UU 25/2009 Pasal 37",
+   "UU 25/2009 Pasal 25",
+   "UU 25/2009 Pasal 48",
+   "UU 25/2009 Pasal 44",
+   "UU 25/2009 Pasal 40",
+   "UU 25/2009 Pasal 45",
+   "UU 25/2009 Pasal 26"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Penyelenggara berkewajiban menyediakan sarana pengaduan, menugaskan pelaksana yang kompeten dalam pengelolaan pengaduan, serta mengumumkan nama dan alamat penanggung jawab pengelola pengaduan beserta sarana pengaduan yang disediakan [UU 25/2009 Pasal 36]."
+ },
+ {
+  "question": "Kalau instansi melakukan perbuatan melawan hukum, bisa digugat ke mana?",
+  "gold": [
+   "UU 25/2009:52"
+  ],
+  "retrieved": [
+   "UU 37/2008 Pasal 10",
+   "UU 25/2009 Pasal 52",
+   "UU 25/2009 Pasal 58",
+   "UU 25/2009 Pasal 54 ayat (11)",
+   "UU 25/2009 Pasal 55",
+   "UU 25/2009 Pasal 56",
+   "UU 25/2009 Pasal 17",
+   "UU 25/2009 Pasal 51"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Masyarakat dapat mengajukan gugatan terhadap penyelenggara yang melakukan perbuatan melawan hukum dalam penyelenggaraan pelayanan publik ke pengadilan [UU 25/2009 Pasal 52 ayat (1)]. Selain itu, masyarakat dapat menggugat penyelenggara atau pelaksana melalui peradilan tata usaha negara apabila pelayanan yang diberikan menimbulkan kerugian di bidang tata usaha negara [UU 25/2009 Pasal 51]."
+ },
+ {
+  "question": "Dalam berapa tahun perwakilan Ombudsman di daerah harus dibentuk?",
+  "gold": [
+   "UU 25/2009:46"
+  ],
+  "retrieved": [
+   "UU 37/2008 Pasal 43",
+   "UU 25/2009 Pasal 46",
+   "UU 37/2008 Pasal 5",
+   "UU 37/2008 Pasal 14",
+   "UU 37/2008 Pasal 8 ayat (2)",
+   "UU 37/2008 Pasal 45",
+   "UU 37/2008 Pasal 17",
+   "UU 37/2008 Pasal 15 ayat (1)"
+  ],
+  "gold_retrieved": true,
+  "refused": false,
+  "answer": "Perwakilan Ombudsman di daerah harus dibentuk paling lambat 3 (tiga) tahun sejak undang-undang ini diundangkan [UU 25/2009 Pasal 46 ayat (4)]."
+ }
+]

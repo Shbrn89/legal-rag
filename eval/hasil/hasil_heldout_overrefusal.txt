@@ -1,0 +1,11 @@
+ok | gold terambil: True | Siapa yang berwenang menghukum pelaksana yang melanggar standar pelayanan?
+ok | gold terambil: True | Apakah orang yang mengadu boleh menuntut ganti rugi?
+ok | gold terambil: True | Apa yang dimaksud dengan ajudikasi?
+ok | gold terambil: True | Siapa pembina pelayanan publik di tingkat kabupaten?
+ok | gold terambil: True | Bolehkah saham BUMN penyelenggara pelayanan publik dijual?
+ok | gold terambil: True | Berapa hari setelah diputuskan, hasil pemeriksaan pengaduan harus disampaikan ke pengadu?
+ok | gold terambil: True | Apa kewajiban instansi soal sarana pengaduan?
+ok | gold terambil: True | Kalau instansi melakukan perbuatan melawan hukum, bisa digugat ke mana?
+ok | gold terambil: True | Dalam berapa tahun perwakilan Ombudsman di daerah harus dibentuk?
+Salah menolak / error: 0/9
+Gold tidak terambil di top-8: 0/9

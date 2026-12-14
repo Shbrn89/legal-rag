@@ -1,0 +1,30 @@
+ok | gold terambil: True | Berapa lama paling lambat saya bisa mengadu setelah menerima layanan?
+ok | gold terambil: True | Dalam berapa hari instansi harus menanggapi pengaduan?
+ok | gold terambil: True | Berapa lama instansi harus memutuskan hasil pemeriksaan pengaduan?
+ok | gold terambil: True | Apakah warga bisa menggugat ke PTUN?
+ok | gold terambil: True | Apa yang dimaksud maklumat pelayanan?
+ok | gold terambil: True | Apa saja komponen yang harus ada dalam standar pelayanan?
+ok | gold terambil: True | Apakah maklumat pelayanan harus diumumkan ke publik?
+ok | gold terambil: True | Berapa lama batas kerja sama tertentu dengan pihak lain?
+ok | gold terambil: True | Berapa hari sebelum perbaikan fasilitas, instansi harus mengumumkannya?
+ok | gold terambil: True | Kalau berkas pengaduan saya kurang lengkap, berapa lama waktu melengkapinya?
+ok | gold terambil: True | Apa yang terjadi kalau berkas pengaduan tidak dilengkapi tepat waktu?
+ok | gold terambil: True | Apa saja yang harus ditulis dalam surat pengaduan?
+ok | gold terambil: True | Bolehkah identitas pengadu dirahasiakan?
+ok | gold terambil: True | Apa saja hak masyarakat dalam pelayanan publik?
+ok | gold terambil: True | Apa saja larangan bagi pelaksana pelayanan publik?
+ok | gold terambil: True | Pihak swasta yang diberi sebagian tugas pelayanan harus berbentuk apa?
+ok | gold terambil: True | Apakah anggaran pelayanan publik boleh dipakai untuk kegiatan lain?
+ok | gold terambil: True | Bagaimana pelayanan untuk kelompok rentan?
+ok | gold terambil: True | Siapa yang menetapkan biaya atau tarif pelayanan publik?
+ok | gold terambil: True | Seberapa sering penilaian kinerja pelayanan publik dilakukan?
+ok | gold terambil: True | Apa tujuan dibentuknya Ombudsman?
+ok | gold terambil: True | Di mana Ombudsman berkedudukan?
+ok | gold terambil: True | Apa fungsi Ombudsman?
+ok | gold terambil: True | Apa saja tugas Ombudsman?
+ok | gold terambil: False | Kalau instansi tidak menanggapi pengaduan saya, bisa lapor ke mana?
+ok | gold terambil: True | Apa dasar kewenangan Ombudsman menerima pengaduan pelayanan publik?
+ok | gold terambil: True | Siapa yang mengawasi pelayanan publik dari luar instansi?
+ok | gold terambil: False | Kalau saya tidak mau pengaduan diselesaikan instansi itu sendiri, ke lembaga mana?
+Salah menolak / error: 0/28
+Gold tidak terambil di top-8: 2/28

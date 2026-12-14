@@ -1,0 +1,29 @@
+False | Berapa lama paling lambat saya bisa mengadu setelah menerima layanan? | Pengaduan dilakukan paling lambat 30 (tiga puluh) hari sejak pengadu menerima pelayanan [UU 25/2009 
+False | Dalam berapa hari instansi harus menanggapi pengaduan? | Penyelenggara dan/atau ombudsman wajib menanggapi pengaduan masyarakat paling lambat 14 (empat belas
+False | Berapa lama instansi harus memutuskan hasil pemeriksaan pengaduan? | Penyelenggara wajib memutuskan hasil pemeriksaan pengaduan paling lambat 60 (enam puluh) hari sejak 
+False | Apakah warga bisa menggugat ke PTUN? | Ya, masyarakat dapat menggugat penyelenggara atau pelaksana melalui peradilan tata usaha negara apab
+False | Apa yang dimaksud maklumat pelayanan? | Maklumat pelayanan adalah pernyataan tertulis yang berisi keseluruhan rincian kewajiban dan janji ya
+False | Apa saja komponen yang harus ada dalam standar pelayanan? | Komponen standar pelayanan sekurang-kurangnya meliputi: 1. dasar hukum 2. persyaratan 3. sistem, mek
+False | Apakah maklumat pelayanan harus diumumkan ke publik? | Ya, maklumat pelayanan wajib dipublikasikan secara jelas dan luas [UU 25/2009 Pasal 22].
+False | Berapa lama batas kerja sama tertentu dengan pihak lain? | Kerja sama tertentu dengan pihak lain tidak boleh lebih dari 14 (empat belas) hari dan tidak boleh d
+False | Berapa hari sebelum perbaikan fasilitas, instansi harus mengumumkannya? | Pengumuman perbaikan fasilitas pelayanan publik harus dilakukan selambat-lambatnya 30 (tiga puluh) h
+False | Kalau berkas pengaduan saya kurang lengkap, berapa lama waktu melengkapinya? | Pengadu harus melengkapi materi aduan paling lambat 30 (tiga puluh) hari terhitung sejak menerima ta
+False | Apa yang terjadi kalau berkas pengaduan tidak dilengkapi tepat waktu? | Pengadu dianggap mencabut pengaduannya [UU 25/2009 Pasal 44].
+False | Apa saja yang harus ditulis dalam surat pengaduan? | Pengaduan disampaikan secara tertulis memuat: a. nama dan alamat lengkap; b. uraian pelayanan yang t
+False | Bolehkah identitas pengadu dirahasiakan? | Ya, dalam keadaan tertentu nama dan identitas pengadu dapat dirahasiakan [UU 25/2009 Pasal 42 ayat (
+False | Apa saja hak masyarakat dalam pelayanan publik? | Berdasarkan dokumen yang tersedia, hak-hak masyarakat dalam pelayanan publik meliputi: 1. Memperoleh
+False | Apa saja larangan bagi pelaksana pelayanan publik? | Pelaksana dilarang: a. merangkap sebagai komisaris atau pengurus organisasi usaha bagi pelaksana yan
+True | Pihak swasta yang diberi sebagian tugas pelayanan harus berbentuk apa? | Tidak ditemukan dalam dokumen yang tersedia.
+False | Apakah anggaran pelayanan publik boleh dipakai untuk kegiatan lain? | Penyelenggara dilarang membiayai kegiatan lain dengan menggunakan alokasi anggaran yang diperuntukka
+False | Bagaimana pelayanan untuk kelompok rentan? | Pelayanan untuk kelompok rentan diberikan perlakuan khusus tanpa tambahan biaya, serta penyediaan sa
+False | Siapa yang menetapkan biaya atau tarif pelayanan publik? | Penentuan biaya atau tarif pelayanan publik ditetapkan dengan persetujuan Dewan Perwakilan Rakyat, D
+False | Seberapa sering penilaian kinerja pelayanan publik dilakukan? | Penilaian kinerja penyelenggaraan pelayanan publik dilakukan secara berkala, yaitu secara rutin, ter
+True | Apa tujuan dibentuknya Ombudsman? | Tidak ditemukan dalam dokumen yang tersedia.
+False | Di mana Ombudsman berkedudukan? | Ombudsman berkedudukan di ibu kota negara Republik Indonesia dengan wilayah kerja meliputi seluruh w
+True | Apa fungsi Ombudsman? | Tidak ditemukan dalam dokumen yang tersedia.
+False | Apa saja tugas Ombudsman? | Ombudsman bertugas: a. menerima Laporan atas dugaan Maladministrasi dalam penyelenggaraan pelayanan 
+False | Kalau instansi tidak menanggapi pengaduan saya, bisa lapor ke mana? | Masyarakat dapat mengadukan penyelenggaraan pelayanan publik kepada ombudsman, Dewan Perwakilan Raky
+False | Apa dasar kewenangan Ombudsman menerima pengaduan pelayanan publik? | Ombudsman wajib menerima dan berwenang memproses pengaduan dari masyarakat mengenai penyelenggaraan 
+False | Siapa yang mengawasi pelayanan publik dari luar instansi? | Pengawasan eksternal penyelenggaraan pelayanan publik dilakukan melalui: a. Pengawasan oleh masyarak
+True | Kalau saya tidak mau pengaduan diselesaikan instansi itu sendiri, ke lembaga mana? | Tidak ditemukan dalam dokumen yang tersedia.
+Salah menolak / error: 4/28
