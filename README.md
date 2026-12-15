@@ -1,14 +1,3 @@
----
-title: Indonesian Legal RAG
-emoji: ⚖️
-colorFrom: yellow
-colorTo: gray
-sdk: gradio
-app_file: app.py
-pinned: false
-short_description: Cited Q&A over two Indonesian public-service laws
----
-
 # Indonesian Legal RAG
 
 Question answering over Indonesian public-service law. Answers are drawn only from the text of the statutes, cite the exact article, and the system refuses to answer when the documents do not cover the question.
