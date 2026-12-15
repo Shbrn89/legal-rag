@@ -4,8 +4,8 @@ Question answering over Indonesian public-service law. Answers are drawn only fr
 
 **Documents:** Law No. 25 of 2009 on Public Service (UU 25/2009) and Law No. 37 of 2008 on the Ombudsman of the Republic of Indonesia (UU 37/2008).
 
-![Answer with source panel](docs/screenshot-answer.png)
-![Refusal on an out-of-scope question](docs/screenshot-refusal.png)
+![Answer with source panel](screenshot-answer.png)
+![Refusal on an out-of-scope question](screenshot-refusal.png)
 
 > Information tool, not legal advice.
 
